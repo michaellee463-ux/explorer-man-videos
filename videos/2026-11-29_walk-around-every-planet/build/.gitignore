@@ -1,0 +1,7 @@
+assets/*/
+aud_*.wav
+mix.wav
+mixn.wav
+seg*.mp4
+*.log
+__pycache__/

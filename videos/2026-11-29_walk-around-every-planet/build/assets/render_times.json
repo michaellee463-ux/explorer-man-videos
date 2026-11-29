@@ -1,0 +1,66 @@
+{
+ "moon": {
+  "bake_s": 40.9,
+  "frames_rendered": 48,
+  "first_frame_s": 3.06,
+  "avg_frame_s": 2.58,
+  "total_s": 125.9,
+  "samples": 8,
+  "denoised": true
+ },
+ "mars": {
+  "bake_s": 28.4,
+  "frames_rendered": 48,
+  "first_frame_s": 3.68,
+  "avg_frame_s": 2.99,
+  "total_s": 145.6,
+  "samples": 8,
+  "denoised": true
+ },
+ "earth": {
+  "bake_s": 64.2,
+  "frames_rendered": 48,
+  "first_frame_s": 6.31,
+  "avg_frame_s": 5.99,
+  "total_s": 291.2,
+  "samples": 8,
+  "denoised": true
+ },
+ "jupiter": {
+  "bake_s": 22.5,
+  "frames_rendered": 48,
+  "first_frame_s": 2.6,
+  "avg_frame_s": 2.16,
+  "total_s": 105.9,
+  "samples": 8,
+  "denoised": true
+ },
+ "saturn": {
+  "bake_s": 8.3,
+  "frames_rendered": 48,
+  "first_frame_s": 3.63,
+  "avg_frame_s": 2.99,
+  "total_s": 145.4,
+  "samples": 8,
+  "denoised": true
+ },
+ "sun": {
+  "frames_rendered": 48,
+  "first_frame_s": 3.02,
+  "avg_frame_s": 3.02,
+  "total_s": 147.0,
+  "samples": 6,
+  "denoised": false
+ },
+ "sun_limb": {
+  "frames_rendered": 1,
+  "first_frame_s": 41.72,
+  "avg_frame_s": 41.72,
+  "total_s": 56.5,
+  "samples": 16,
+  "denoised": false
+ },
+ "_total_s": 1181.8,
+ "_last_run_s": 153.8,
+ "_note": "per asset: bake_s = one-off procedural bake (cold cache), total_s = scene build + all frames; _total_s = sum over the assets listed (a full cold run)"
+}
