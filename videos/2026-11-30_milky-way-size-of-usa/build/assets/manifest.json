@@ -1,0 +1,42 @@
+{
+ "assets": {
+  "earth": {
+   "size": [
+    640,
+    640
+   ],
+   "frames": 48,
+   "path": "earth/%04d.png",
+   "body_radius_px": 307.84,
+   "body_centre_px": [
+    320.0,
+    320.0
+   ],
+   "equator": "horizontal through the centre",
+   "note": "blue atmosphere glow extends ~2 % beyond the solid radius"
+  },
+  "sun": {
+   "size": [
+    640,
+    640
+   ],
+   "frames": 48,
+   "path": "sun/%04d.png",
+   "body_radius_px": 256.0,
+   "body_centre_px": [
+    320.0,
+    320.0
+   ],
+   "note": "disc is 80 % of the frame; the rest is a soft glow that fades to zero alpha at the frame edge. No rotation: 48-frame seamless granulation loop."
+  }
+ },
+ "lighting": {
+  "phase_angle_deg": 66.0,
+  "lit_fraction": 0.703,
+  "light_from": "front-left, 14 deg above the equator"
+ },
+ "turntable": {
+  "frames": 48,
+  "rotation": "360 deg, prograde (left to right), loops"
+ }
+}

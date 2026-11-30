@@ -1,0 +1,154 @@
+[
+ {
+  "key": "hook",
+  "say": "Shrink the Milky Way to the width of the United States... and the Sun is smaller than one of your red blood cells.",
+  "pause": 0.55,
+  "screen": "MILKY WAY = AS WIDE AS THE USA\nSUN < 1 RED BLOOD CELL",
+  "sub": "≈100,000 light-years shrunk to ≈4,500 km, coast to coast",
+  "visual": "FRAME 1, no fade-in: lower-48 US map with a barred-spiral galaxy illustration laid across it edge to edge, coast to coast (only the width is to scale, the disk spills over Canada and Mexico; small tag 'galaxy: illustration'), a bold coast-to-coast arrow carrying the sub text, and both big lines already on screen (line 2 biggest). At 'and the Sun' (about 3.1 s in) dive into a magnified inset: Sun disc 6.6 µm beside one red blood cell ≈7.7 µm, drawn to scale with the magnification stated."
+ },
+ {
+  "key": "earth",
+  "say": "And Earth... is smaller than a flu virus.",
+  "pause": 0.35,
+  "screen": "EARTH < 1 FLU VIRUS",
+  "sub": "to scale: Earth ≈61 nm · flu virus 85–120 nm",
+  "visual": "Dive deeper into a second magnified inset, drawn to scale with its magnification stated: Earth (61 nm) beside one flu virus particle (85–120 nm); Earth is clearly the smaller one."
+ },
+ {
+  "key": "gap",
+  "say": "It orbits less than one millimeter from the Sun.",
+  "pause": 0.35,
+  "screen": "EARTH: < 1 mm FROM THE SUN",
+  "sub": "0.71 mm at this scale",
+  "visual": "Start pulling back: millimeter-ruler close-up with Sun and Earth markers 0.71 mm apart and Earth's orbit drawn as a ring of radius 0.71 mm (spacing to scale; the two dots are enlarged to be visible and tagged 'dots not to scale')."
+ },
+ {
+  "key": "golf",
+  "say": "The solar system, out to Neptune... is about as wide as a golf ball.",
+  "pause": 0.4,
+  "screen": "SOLAR SYSTEM (TO NEPTUNE) ≈ 1 GOLF BALL",
+  "sub": "to scale: Neptune's orbit ≈4.3 cm · golf ball 4.27 cm",
+  "visual": "Pull back to a golf ball (4.27 cm) with the planets' orbits drawn across it to scale: Neptune's orbit is a 4.3 cm ring sitting right on the ball's outline (about 1% wider); the 0.71 mm Earth-Sun gap is a speck at the center."
+ },
+ {
+  "key": "scale",
+  "say": "At this scale, light takes a whole year... to cross about forty-five meters.",
+  "pause": 0.35,
+  "screen": "1 LIGHT-YEAR = 45 m",
+  "sub": "light takes a whole year to cross it",
+  "visual": "Keep pulling back: the golf ball sits on the goal line of a football field and a 45 m bar runs along the turf (drawn to scale) with a light pulse crawling down it under a '1 YEAR' timer; the badge '1 LIGHT-YEAR = 45 m' then pins to a corner for the rest of the video."
+ },
+ {
+  "key": "star",
+  "say": "The nearest star to our Sun is about two football fields away.",
+  "pause": 0.45,
+  "screen": "NEAREST STAR ≈ 2 FOOTBALL FIELDS AWAY",
+  "sub": "Proxima Centauri · 4.2 light-years away (≈190 m at this scale)",
+  "visual": "Pull back to a top-down view of two 100-yard football fields end to end: Sun pin where the golf ball was, on the first goal line; Proxima Centauri pin about 190 m away, just past the second field (2.1 field lengths, distance drawn to scale); star pins not to scale."
+ },
+ {
+  "key": "tease",
+  "say": "But the craziest part comes when we zoom all the way out.",
+  "pause": 0.45,
+  "screen": "CRAZIEST PART: ZOOM ALL THE WAY OUT",
+  "sub": "the whole observable universe = ?",
+  "visual": "Hold above the two fields; a zoom-out ladder HUD slides in (SUN ✓ · EARTH ✓ · SOLAR SYSTEM ✓ · NEAREST STAR ✓ · RADIO BUBBLE · MILKY WAY · ANDROMEDA · OBSERVABLE UNIVERSE ?) with the last rung pulsing; it stays pinned as a progress bar until the reveal."
+ },
+ {
+  "key": "radio",
+  "say": "Every radio signal humanity has ever sent... is still inside a bubble about ten kilometers across.",
+  "pause": 0.3,
+  "screen": "EVERY RADIO SIGNAL EVER SENT: ≈10 km",
+  "sub": "a bubble ≈100–125 light-years in every direction",
+  "visual": "Resume the pull-back to a translucent bubble about 10 km across centered on the Sun pin, radio ripples spreading out to its edge; the two football fields shrink to a speck inside it."
+ },
+ {
+  "key": "dot",
+  "say": "One dot on the map.",
+  "pause": 0.4,
+  "screen": "1 DOT ON THE MAP",
+  "sub": "≈10 km in ≈4,500 km",
+  "visual": "Pull all the way back to the full US map and galaxy: the 10 km bubble is one tiny ringed dot (about 0.2% of the map's width), roughly 1,100–1,200 km from the galaxy's center, with an arrow pointing at it."
+ },
+ {
+  "key": "cross",
+  "say": "To cross the galaxy, light needs about a hundred thousand years.",
+  "pause": 0.4,
+  "screen": "COAST TO COAST ≈ 100,000 LIGHT-YEARS",
+  "sub": "light needs ≈100,000 years to cross the Milky Way",
+  "visual": "On the full map, a light pulse sets off from one coast toward the other while a year counter races up to about 100,000; the radio dot shows how little of that trip our signals have covered."
+ },
+ {
+  "key": "andromeda",
+  "say": "Line up about twenty-five United States, coast to coast... and you reach Andromeda, the nearest big galaxy.",
+  "pause": 0.35,
+  "screen": "ANDROMEDA ≈ 25 USA-WIDTHS AWAY",
+  "sub": "nearest big galaxy · ≈2.5 million light-years away (≈112,000 km at this scale)",
+  "visual": "Fast pull-back: the US map with its galaxy repeats in a row while a counter ticks 1 to 25, until an Andromeda illustration appears at the far end (spacing to scale: 25 widths; both galaxy pictures are illustrations, Andromeda's own size not to scale)."
+ },
+ {
+  "key": "neighbor",
+  "say": "That's just our neighbor.",
+  "pause": 0.4,
+  "screen": "JUST OUR NEIGHBOR",
+  "sub": "",
+  "visual": "Hold on the 25-map row with small labels 'MILKY WAY' and 'ANDROMEDA: nearest big galaxy'; the whole row starts to shrink toward a point."
+ },
+ {
+  "key": "setup",
+  "say": "Now... the entire observable universe.",
+  "pause": 0.6,
+  "screen": "ENTIRE OBSERVABLE UNIVERSE = ?",
+  "sub": "≈93 billion light-years across",
+  "visual": "The row collapses to a single point on black; the ladder's last rung 'OBSERVABLE UNIVERSE = ?' fills the frame; half a second of stillness before the reveal."
+ },
+ {
+  "key": "reveal",
+  "say": "Even shrunk this far, it would stretch from the real Sun... almost to the real Neptune.",
+  "pause": 0.6,
+  "screen": "OBSERVABLE UNIVERSE: REAL SUN TO ALMOST NEPTUNE",
+  "sub": "≈4.2 billion km wide · 93% of the real Sun–Neptune distance",
+  "visual": "Cut to the REAL solar system with distances to scale along one line (Sun, Saturn 9.58 AU, Uranus 19.2 AU, Neptune 30.07 AU): a glowing bar tagged 'observable universe at this scale' grows out from the Sun and stops just short of Neptune (28 of 30 AU = 93%; the bar is the model universe's full width laid from the Sun, not centered on it); planet dots enlarged and tagged not to scale."
+ },
+ {
+  "key": "real",
+  "say": "Not the golf-ball version. The real thing.",
+  "pause": 0.35,
+  "screen": "NOT THE GOLF BALL. THE REAL THING.",
+  "sub": "the real, full-size Sun-to-Neptune distance",
+  "visual": "The golf ball from earlier pops in beside the real Sun-Neptune line and gets crossed out; the bar stays lit, still ending just short of Neptune."
+ },
+ {
+  "key": "billion",
+  "say": "Over four billion kilometers.",
+  "pause": 0.5,
+  "screen": "≈ 4.2 BILLION km",
+  "sub": "the observable universe, at 1 light-year = 45 m",
+  "visual": "The number counts up along the bar and lands big on '≈ 4.2 BILLION km'; the ladder HUD's last rung flips from '?' to a check mark."
+ },
+ {
+  "key": "share",
+  "say": "Send this to someone who needs a little perspective.",
+  "pause": 0.35,
+  "screen": "SEND THIS TO SOMEONE WHO NEEDS PERSPECTIVE",
+  "sub": "",
+  "visual": "Back to the galaxy over the US map with the tiny ringed dot; share-arrow icon beside the text."
+ },
+ {
+  "key": "ask",
+  "say": "Which blew your mind: virus... or universe? Comment one word.",
+  "pause": 0.5,
+  "screen": "VIRUS or UNIVERSE?",
+  "sub": "comment one word",
+  "visual": "Split screen: left, Earth beside the flu virus (the to-scale inset); right, the universe bar reaching almost to Neptune; the two words huge, one per side."
+ },
+ {
+  "key": "loop",
+  "say": "It all starts when you...",
+  "pause": 0.3,
+  "screen": "VIRUS or UNIVERSE?",
+  "sub": "comment one word",
+  "visual": "Camera settles into the exact frame-1 composition (galaxy over the US map, same framing) so the cut back to the hook is seamless; no fade, no end card."
+ }
+]
