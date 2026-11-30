@@ -2,6 +2,9 @@
 
 Updated every run from vidIQ (YouTube) and Metricool (TikTok) data. Judge only videos 3+ days old.
 
+## Standing rule (Michael, Nov 30, 2026)
+- NO whoosh / swoosh / swish / riser / transition sound effects, anywhere in any video. Audio = narration + music bed (and an occasional impact on a big reveal at most). Do not copy the whoosh() helper from older videos' build/audio.py.
+
 ## Current playbook (as of 2026-11-29)
 
 1. **Size/scale LADDERS are the channel's biggest format on both platforms (CONFIRMED).** The asteroid size ladder long-form has ~14.6K YouTube views (142× breakout) and **15,742 TikTok views / 56 shares**, ~15× any other TikTok post (grain of sand 1,078, Voyager 1,071, Starship size 845, Jupiter What If 676). Build every Wednesday long-form and many Shorts as rung-by-rung, to-scale ladders.
