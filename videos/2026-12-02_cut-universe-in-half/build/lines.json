@@ -1,0 +1,332 @@
+[
+{
+"say": "",
+"cap": "Take the ENTIRE observable universe…",
+"cut": 0.14,
+"kind": "hook",
+"chapter": "The whole universe",
+"dur": 3.0
+},
+{
+"say": "",
+"cap": "93 billion light-years across.",
+"cut": 0.14,
+"dur": 2.6
+},
+{
+"say": "",
+"cap": "Cut it in half. Again and again.",
+"cut": 0.95,
+"dur": 2.6
+},
+{
+"say": "",
+"cap": "How many cuts until you hit the smallest length in physics?",
+"cut": 0.95,
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "Take a guess now: 1,000? A million?",
+"cut": 0.98,
+"dur": 3.0,
+"pause": 0.5
+},
+{
+"say": "",
+"cap": "Cut 1: 46.5 billion light-years.",
+"cut": 1.0,
+"chapter": "The first cuts",
+"dur": 2.8
+},
+{
+"say": "",
+"cap": "Every cut throws half away.",
+"cut": 4,
+"dur": 5.0
+},
+{
+"say": "",
+"cap": "Cut 8: our home supercluster, Laniakea…",
+"cut": 7.54,
+"chapter": "Laniakea",
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "about 500 million light-years wide, ~100,000 galaxies.",
+"cut": 7.54,
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "Keep cutting…",
+"cut": 14,
+"dur": 4.5
+},
+{
+"say": "",
+"cap": "Cut 20: the Milky Way, about 100,000 light-years across.",
+"cut": 19.83,
+"chapter": "The Milky Way",
+"kind": "reveal",
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "Only 20 cuts from everything we can see… to our galaxy.",
+"cut": 19.83,
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "Cut 28: the piece is now ~350 light-years wide.",
+"cut": 28.0,
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "Cut 34: the gap to the nearest star, 4.24 light-years.",
+"cut": 34.35,
+"chapter": "The nearest star",
+"dur": 3.8
+},
+{
+"say": "",
+"cap": "Cut 46: the planets' orbits, all the way out to Neptune.",
+"cut": 46.47,
+"chapter": "The Solar System",
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "Cutting through the Solar System…",
+"cut": 53,
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "Cut 59: the Sun.",
+"cut": 59.13,
+"chapter": "The Sun and Earth",
+"dur": 2.6
+},
+{
+"say": "",
+"cap": "Cut 66: Earth.",
+"cut": 65.9,
+"dur": 2.6
+},
+{
+"say": "",
+"cap": "Cut 74: about 47 km. Smaller than many countries.",
+"cut": 74.0,
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "You must be near the bottom by now, right?",
+"cut": 78,
+"kind": "tease",
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "Cut 89: YOU. About 1.7 meters.",
+"cut": 88.74,
+"chapter": "You",
+"kind": "reveal",
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "And you're not even HALFWAY.",
+"cut": 88.74,
+"dur": 3.0,
+"pause": 0.6
+},
+{
+"say": "",
+"cap": "In powers of ten, you're closer to the size of the universe…",
+"cut": 88.74,
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "…than to the smallest length.",
+"cut": 88.74,
+"dur": 2.8
+},
+{
+"say": "",
+"cap": "Keep cutting.",
+"cut": 97,
+"chapter": "Into your body",
+"dur": 4.0
+},
+{
+"say": "",
+"cap": "Cut 101: under half a millimeter.",
+"cut": 101.0,
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "Cut 106: a red blood cell, about 7.8 micrometers.",
+"cut": 106.48,
+"dur": 3.4
+},
+{
+"say": "",
+"cap": "Cut 110: under 1 micrometer.",
+"cut": 109.9,
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "Cut 113: a flu virus, about 100 nanometers.",
+"cut": 112.76,
+"chapter": "Viruses and atoms",
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "Cut 123: a hydrogen atom, about 0.1 nanometers.",
+"cut": 122.64,
+"dur": 3.4
+},
+{
+"say": "",
+"cap": "Its nucleus is like a marble in a football field.",
+"cut": 128,
+"dur": 3.4
+},
+{
+"say": "",
+"cap": "Cut 139: a single proton.",
+"cut": 138.59,
+"chapter": "The proton",
+"kind": "reveal",
+"dur": 3.0
+},
+{
+"say": "",
+"cap": "That's about two-thirds of all the cuts.",
+"cut": 138.59,
+"dur": 3.0
+},
+{
+"say": "",
+"cap": "Below this, nothing has a measured size.",
+"cut": 145,
+"chapter": "The unknown",
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "No more things to compare it to.",
+"cut": 147.5,
+"dur": 3.0
+},
+{
+"say": "",
+"cap": "Quarks and electrons look like points.",
+"cut": 150,
+"dur": 3.0
+},
+{
+"say": "",
+"cap": "Cut 156: the deepest our colliders have looked, ~10⁻²⁰ m.",
+"cut": 155.9,
+"dur": 4.0
+},
+{
+"say": "",
+"cap": "After that, about 49 cuts nobody has ever looked at.",
+"cut": 160,
+"dur": 4.4
+},
+{
+"say": "",
+"cap": "Here's the crazy part…",
+"cut": 166,
+"kind": "tease",
+"dur": 2.4
+},
+{
+"say": "",
+"cap": "Proton to smallest length: about 66 cuts.",
+"cut": 172,
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "The WHOLE universe to Earth: also about 66 cuts.",
+"cut": 180,
+"dur": 3.4
+},
+{
+"say": "",
+"cap": "Same number of cuts… in the dark.",
+"cut": 192,
+"dur": 4.0
+},
+{
+"say": "",
+"cap": "Cut after cut after cut…",
+"cut": 200,
+"dur": 4.0
+},
+{
+"say": "",
+"cap": "Almost there…",
+"cut": 204.0,
+"dur": 2.6,
+"pause": 0.2
+},
+{
+"say": "",
+"cap": "205 CUTS.",
+"cut": 205.08,
+"chapter": "205 cuts",
+"kind": "reveal",
+"dur": 3.2,
+"pause": 0.5
+},
+{
+"say": "",
+"cap": "The Planck length: 1.6 × 10⁻³⁵ meters.",
+"cut": 205.08,
+"dur": 3.4
+},
+{
+"say": "",
+"cap": "Not proven to be the smallest possible length…",
+"cut": 205.08,
+"dur": 3.0
+},
+{
+"say": "",
+"cap": "…but it's where today's physics stops working.",
+"cut": 205.08,
+"dur": 3.2
+},
+{
+"say": "",
+"cap": "205 halvings take you from the whole universe to here.",
+"cut": 205.08,
+"dur": 3.6
+},
+{
+"say": "",
+"cap": "What did you guess? Comment your number",
+"cut": 205.08,
+"dur": 3.4
+},
+{
+"say": "",
+"cap": "Send this to someone who'd say a million.",
+"cut": 205.08,
+"dur": 3.2
+}
+]

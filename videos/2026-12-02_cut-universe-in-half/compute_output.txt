@@ -34,3 +34,9 @@ U 90000000000.0 cuts 205.03
 U 94000000000.0 cuts 205.1
 probe 1.00e-20 m  cuts = 155.9   cuts left to Planck = 49.1
 probe 1.68e-18 m  cuts = 148.6   cuts left to Planck = 56.5
+waypoint cut 28: 3.278e+18 m  = 346.5 ly
+waypoint cut 53: 9.768e+10 m
+waypoint cut 74: 4.658e+04 m
+waypoint cut 101: 3.470e-04 m
+waypoint cut 110: 6.778e-07 m
+universe->Earth cuts 65.9  proton->Planck cuts 66.5

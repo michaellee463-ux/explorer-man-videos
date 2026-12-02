@@ -45,3 +45,7 @@ for g in (90e9, 94e9):
 # deepest probe: CMS/LHC, quarks not larger than ~1e-20 m (CERN); Fermilab: < ~0.001 proton size
 for probe in (1e-20, 0.001 * 2 * 0.8408e-15):
     print(f"probe {probe:.2e} m  cuts = {cuts(probe):.1f}   cuts left to Planck = {cuts(PL)-cuts(probe):.1f}")
+# on-screen waypoints (piece width after N cuts)
+for N in (28, 53, 74, 101, 110):
+    print(f"waypoint cut {N}: {U/2**N:.3e} m  = {U/2**N/LY:.1f} ly" if N < 40 else f"waypoint cut {N}: {U/2**N:.3e} m")
+print("universe->Earth cuts", round(cuts(2*6371e3),1), " proton->Planck cuts", round(math.log2(2*0.8408e-15/PL),1))

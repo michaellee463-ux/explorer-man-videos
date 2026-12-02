@@ -19,7 +19,11 @@ TOTAL = t + 1.2
 T1 = [T0[i] + AUD[i]['dur'] for i in range(len(AUD))]
 KEYS = [(0.0, 0.14)]  # frame 0: first blade already half-way through the universe
 for i, l in enumerate(LINES):
-    c = float(l['cut']); KEYS.append((T1[i] + AUD[i]['pause'] * 0.5, max(c, KEYS[-1][1])))
+    c = max(float(l['cut']), KEYS[-1][1])
+    if l['cap'].startswith('Cut ') and c > KEYS[-1][1]:
+        KEYS.append((T0[i] + 0.4 * AUD[i]['dur'], c)); KEYS.append((T1[i] + AUD[i]['pause'] * 0.5, c))
+    else:
+        KEYS.append((T1[i] + AUD[i]['pause'] * 0.5, c))
 REVEAL_T = next((T0[i] for i, l in enumerate(LINES) if l.get('kind') == 'reveal' and float(l['cut']) >= 205), T0[-3])
 def cut_at(t):
     if t <= KEYS[0][0]: return KEYS[0][1]
@@ -37,7 +41,7 @@ def line_at(t):
     return None
 # ---------------------------------------------------------------- style
 BLACK = '/usr/share/fonts/opentype/inter/Inter-Black.otf'; BOLD = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
-POP_B = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'; POP_M = '/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf'
+POP_B = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'; POP_M = '/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf'
 _fc = {}
 def F(p, s):
     k = (p, s)
@@ -99,7 +103,7 @@ MS = [
  ('universe', U, 'universe', 'THE OBSERVABLE UNIVERSE', 'img'),
  ('laniakea', 500e6 * LY, 'laniakea', 'LANIAKEA SUPERCLUSTER', 'img'),
  ('milkyway', 100_000 * LY, 'milkyway', 'THE MILKY WAY', 'img'),
- ('proxima', 4.24 * LY, None, 'SUN → NEAREST STAR', 'gap'),
+ ('proxima', 4.24 * LY, None, 'SUN TO NEAREST STAR', 'gap'),
  ('solar', 2 * 30.07 * AU, None, "THE PLANETS' ORBITS", 'orbits'),
  ('sun', 2 * 695_700e3, 'sun', 'THE SUN', 'img'),
  ('earth', 2 * 6_371e3, 'earth', 'EARTH', 'img'),
@@ -167,6 +171,38 @@ def draw_object(layer, d, m, ppm, fx, fy, clip):
         r = im.resize((sz, sz), Image.BICUBIC)
         if a < 1: r.putalpha(r.getchannel('A').point(lambda v: int(v * a)))
         layer.alpha_composite(r, (int(fx - sz / 2), int(fy - sz / 2)))
+def _tile(seed, n_dots, rmax):
+    r = np.random.default_rng(seed); T = Image.new('L', (512, 512), 0); dd = ImageDraw.Draw(T)
+    for _ in range(n_dots):
+        x, y = r.integers(0, 512, 2); rr = r.uniform(0.6, rmax); b = int(r.uniform(60, 255))
+        for ox in (-512, 0, 512):
+            for oy in (-512, 0, 512): dd.ellipse((x + ox - rr, y + oy - rr, x + ox + rr, y + oy + rr), fill=b)
+    return T.filter(ImageFilter.GaussianBlur(0.7))
+TILE = _tile(9, 700, 3.4)
+REGIMES = [(0, (120, 160, 255)), (60, (120, 160, 255)), (64, (150, 200, 170)), (95, (220, 190, 140)), (100, (255, 110, 110)), (116, (255, 120, 140)),
+           (120, (110, 220, 255)), (138, (255, 170, 110)), (146, (170, 120, 255)), (206, (170, 120, 255))]
+def regime_col(c):
+    for (a, ca), (b, cb) in zip(REGIMES, REGIMES[1:]):
+        if c <= b:
+            x = (c - a) / (b - a) if b > a else 0; return tuple(int(ca[i] + (cb[i] - ca[i]) * x) for i in range(3))
+    return REGIMES[-1][1]
+def zoom_texture(layer, cnow, rect, fx, fy, strength):
+    x0, y0, x1, y1 = [int(v) for v in rect]; w, h = x1 - x0, y1 - y0
+    if w < 4 or strength <= 0.01: return
+    col = regime_col(cnow); fr = cnow - math.floor(cnow)
+    acc = Image.new('L', (w, h), 0)
+    for k, wgt in ((0, 1 - fr), (1, fr), (-1, 0.0)):
+        z = 2 ** (fr + k) * 0.5            # scale of this octave
+        sz = max(8, int(512 * z))
+        t = TILE.resize((sz, sz), Image.BILINEAR)
+        if wgt <= 0.01: continue
+        t = t.point(lambda v, g=wgt: int(v * g))
+        ox = int((fx - x0) % sz) - sz; oy = int((fy - y0) % sz) - sz
+        for xx_ in range(ox, w, sz):
+            for yy_ in range(oy, h, sz):
+                acc.paste(Image.composite(t, acc.crop((xx_, yy_, xx_ + sz, yy_ + sz)), t), (xx_, yy_))
+    rgba = Image.new('RGBA', (w, h), col + (0,)); rgba.putalpha(acc.point(lambda v: min(255, int(v * strength * 1.6))))
+    layer.alpha_composite(rgba, (x0, y0))
 def piece_content(c_int, s, keep_rect, focus_rel):
     """Return an RGBA image (W x H) with the grid + objects for piece state c_int expanding by s, clipped to keep_rect."""
     x0, y0, x1, y1 = keep_rect
@@ -184,6 +220,9 @@ def piece_content(c_int, s, keep_rect, focus_rel):
         y = y0 + gy + k * g
         if y0 <= y <= y1: d.line((x0, y, x1, y), fill=(80, 120, 200, 26), width=1)
     cnow = c_int + math.log2(1 + s)
+    # decorative self-similar zoom texture (dims near each milestone so the to-scale object reads clearly)
+    near = min(abs(m['c'] - cnow) for m in MS if m['kind'] != 'probe' and not (m['key'] == 'universe' and cnow > 0.6))
+    zoom_texture(layer, cnow, (x0, y0, x1, y1), fx, fy, 0.55 * ease(ramp(near, 1.0, 3.0)) * (0 if cnow > 203.5 else 1))
     # unknown territory (below the proton): a purple haze and a big question mark, drawn BEHIND the objects
     if cnow > 140:
         a = ease(ramp(cnow, 140, 156))
@@ -196,7 +235,7 @@ def piece_content(c_int, s, keep_rect, focus_rel):
         if abs(m['c'] - cnow) < 9 or m['key'] == 'planck' and cnow > 150:
             draw_object(layer, d, m, ppm, fx, fy, keep_rect)
     mask = Image.new('L', (W, H), 0); ImageDraw.Draw(mask).rectangle((x0, y0, x1, y1), fill=255)
-    out = Image.new('RGBA', (W, H), (0, 0, 0, 0)); out.paste(layer, (0, 0), Image.composite(layer.getchannel('A'), Image.new('L', (W, H), 0), mask))
+    out = Image.composite(layer, Image.new('RGBA', (W, H), (0, 0, 0, 0)), mask)
     return out
 def slab(d, rect, alpha=1.0, glow=GOLD):
     x0, y0, x1, y1 = rect; dx, dy = DEP; a = int(255 * alpha)
@@ -270,8 +309,9 @@ def hud(d, t, c):
     text(d, (X, 500), pretty(fmt_len(L)), 52, WHITE, BLACK, anchor='lm')
     # nearest milestone label
     best = min(MS, key=lambda m: abs(m['c'] - c))
-    if abs(best['c'] - c) < 2.2 or (best['key'] == 'planck' and c > 203):
-        a = 1 - ease(ramp(abs(best['c'] - c), 1.4, 2.2))
+    dc = c - best['c']
+    if -2.2 < dc < 1.3 or (best['key'] == 'planck' and c > 203):
+        a = 1 - ease(ramp(abs(dc), 0.8 if dc > 0 else 1.4, 1.3 if dc > 0 else 2.2))
         col = VIOLET if best['key'] in ('probe', 'planck') else CYAN
         pill(d, (X, 590), ('≈ ' if best['key'] not in ('probe', 'planck') else '') + best['label'], 30, col, alpha=a, anchor='l')
     elif 157 < c < 203:
@@ -313,11 +353,11 @@ def wrap(s, font, maxw):
     return out
 def caption(d, s):
     if not s: return
-    f = F(POP_B, 42); lines = wrap(s, f, 1500); y0 = H - 62 - (len(lines) - 1) * 54
+    f = F(POP_B, 50); lines = wrap(s, f, 1600); y0 = H - 66 - (len(lines) - 1) * 62
     for i, ln in enumerate(lines):
         bw = f.getlength(ln) + 44
-        d.rounded_rectangle((W / 2 - bw / 2, y0 + i * 54 - 28, W / 2 + bw / 2, y0 + i * 54 + 28), 12, fill=(0, 0, 0, 160))
-        d.text((W / 2, y0 + i * 54), ln, font=f, fill=(255, 255, 255, 255), anchor='mm', stroke_width=2, stroke_fill=(0, 0, 0, 255))
+        d.rounded_rectangle((W / 2 - bw / 2, y0 + i * 62 - 33, W / 2 + bw / 2, y0 + i * 62 + 33), 14, fill=(0, 0, 0, 170))
+        d.text((W / 2, y0 + i * 62), ln, font=f, fill=(255, 255, 255, 255), anchor='mm', stroke_width=2, stroke_fill=(0, 0, 0, 255))
 if __name__ == '__main__':
     if sys.argv[1] == 'still':
         frame(float(sys.argv[2])).save(sys.argv[3]); print('ok')
