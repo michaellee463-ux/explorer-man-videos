@@ -40,3 +40,4 @@ waypoint cut 74: 4.658e+04 m
 waypoint cut 101: 3.470e-04 m
 waypoint cut 110: 6.778e-07 m
 universe->Earth cuts 65.9  proton->Planck cuts 66.5
+hydrogen atom / proton = 62,937; on a 100 m field the nucleus = 1.59 mm (grain of sand ~0.06-2 mm)

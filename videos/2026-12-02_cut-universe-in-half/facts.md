@@ -20,7 +20,7 @@ Test: requested-format remake (halving ladder) + live CUT counter HUD with the t
 | Red blood cell | about 7.8 µm across | Britannica "blood: red cells" (≈7.8 µm) ; BioNumbers 108239 (7.7 µm) |
 | Flu virus | about 80–120 nm (≈100 nm) | Boston University influenza agent sheet (80–120 nm) ; BioNumbers 101585 (85–120 nm) |
 | Atom | hydrogen ≈ 0.1 nm wide (2 × Bohr radius 0.0529 nm); typical atoms 1–2 Å radius | Britannica "atom" (radius 1–2 Å) ; CODATA Bohr radius |
-| Nucleus vs atom | like a marble in a football field | Britannica "atom" |
+| Nucleus vs atom (hydrogen) | like a grain of sand in a football field (ratio ≈63,000 → 1.6 mm on 100 m; fact-check corrected Britannica's marble, which is for heavier atoms) | derived (compute.py) |
 | Proton | charge radius 0.841 fm (≈1.7 fm wide) | PDG 2024 (0.84075 fm, CODATA 2022) https://pdglive.lbl.gov/view/S016CR ; Physics World (0.8406 fm) |
 | Planck length | 1.616 × 10⁻³⁵ m | CODATA 2018 1.616255e-35 ; Caltech constants table (1.61605e-35) ; OEIS A078300 (1.6162e-35) ; Fermilab Today 2013 (1.6e-35) |
 | Planck length is not proven to be the smallest length; current laws may not hold there; it is the best estimate of a minimum length until a theory of quantum gravity | — | Fermilab Today, "Planck length, minimal length?" (Nov 1, 2013) ; Big Think "What is the smallest possible distance in the universe?" |
@@ -35,3 +35,4 @@ Test: requested-format remake (halving ladder) + live CUT counter HUD with the t
 | Quarks and electrons have no measured size (point-like); collider limits: quarks not larger than ~10⁻²⁰ m (CMS/LHC); quarks and leptons smaller than ~0.001 of a proton | ~10⁻²⁰ m | CERN "CMS looks deep inside quarks" https://home.cern/cms-looks-deep-inside-quarks/ ; Fermilab Today "Smallest of the small" (Mar 9, 2012) |
 
 - Deepest look by colliders ≈ 10⁻²⁰ m → cut ≈ 155.8 (≈156); ≈49 cuts are left below that, down to the Planck length (with Fermilab's 0.001-proton limit: cut ≈148.6).
+| Sun's distance from the Milky Way's centre | about 26,000 light-years | NASA ; ESA (Gaia) — added from the fact-check |

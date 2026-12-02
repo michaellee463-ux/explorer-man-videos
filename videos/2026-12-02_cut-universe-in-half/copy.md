@@ -21,21 +21,19 @@ The Planck length is not proven to be the smallest possible length; it's where t
 
 Chapters:
 0:00 The whole universe
-0:17 The first cuts
-0:25 Laniakea
+0:17 The first cuts and Laniakea
 0:38 The Milky Way
 0:50 The nearest star and the planets
 1:02 The Sun and Earth
 1:15 You
 1:30 Into your body
-1:45 Viruses and atoms
-1:56 The proton
+1:45 Viruses, atoms and the proton
 2:03 The unknown
 2:45 205 cuts
 
 What did you guess before the answer? Comment your number 👇
 
-How it works: piece width after N cuts = 93 billion light-years ÷ 2^N; log2(observable universe ÷ Planck length) ≈ 205.1. Cut numbers are rounded. Objects are drawn to scale against the piece; the proton and the Planck-scale "foam" are illustrations, and the background texture is decorative.
+How it works: piece width after N cuts = 93 billion light-years ÷ 2^N; log2(observable universe ÷ Planck length) ≈ 205.1. Cut numbers are rounded. Objects are drawn to scale against the piece, but every picture is a computer-drawn illustration, not a photo (the proton, the Planck-scale "foam" and the Earth's continents are artistic); the dots for the Sun, Proxima Centauri and the planets are markers; the background texture is decorative. Things are centred only to compare sizes; this is not a map (the Milky Way is in the outskirts of Laniakea, and the Sun is about 26,000 light-years from the Milky Way's centre).
 
 Sources: Britannica and Astronomy magazine (observable universe ~93 billion ly); University of Hawaiʻi and Tully et al. 2014, Nature (Laniakea); NASA Imagine the Universe and Chandra/Harvard (Milky Way); NASA and ESO (Proxima Centauri); NASA planetary fact sheets (Sun, Earth, Neptune); Britannica and BioNumbers (red blood cell); Boston University and BioNumbers (flu virus); Britannica (atoms) and CODATA (Bohr radius); PDG/CODATA and Physics World (proton radius); CERN and Fermilab (quarks look point-like; collider limits); CODATA, Caltech and Fermilab (Planck length).
 

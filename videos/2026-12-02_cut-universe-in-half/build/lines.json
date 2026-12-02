@@ -87,14 +87,14 @@
 {
 "say": "",
 "cap": "Cut 34: the gap to the nearest star, 4.24 light-years.",
-"cut": 34.35,
+"cut": 34.0,
 "chapter": "The nearest star",
 "dur": 3.8
 },
 {
 "say": "",
 "cap": "Cut 46: the planets' orbits, all the way out to Neptune.",
-"cut": 46.47,
+"cut": 46.0,
 "chapter": "The Solar System",
 "dur": 3.6
 },
@@ -107,7 +107,7 @@
 {
 "say": "",
 "cap": "Cut 59: the Sun.",
-"cut": 59.13,
+"cut": 59.0,
 "chapter": "The Sun and Earth",
 "dur": 2.6
 },
@@ -173,7 +173,7 @@
 {
 "say": "",
 "cap": "Cut 106: a red blood cell, about 7.8 micrometers.",
-"cut": 106.48,
+"cut": 106.0,
 "dur": 3.4
 },
 {
@@ -197,7 +197,7 @@
 },
 {
 "say": "",
-"cap": "Its nucleus is like a marble in a football field.",
+"cap": "Its nucleus is like a grain of sand in a football field.",
 "cut": 128,
 "dur": 3.4
 },
@@ -261,13 +261,13 @@
 },
 {
 "say": "",
-"cap": "The WHOLE universe to Earth: also about 66 cuts.",
+"cap": "The whole observable universe to Earth: also about 66 cuts.",
 "cut": 180,
 "dur": 3.4
 },
 {
 "say": "",
-"cap": "Same number of cuts… in the dark.",
+"cap": "Same number of cuts… mostly in the dark.",
 "cut": 192,
 "dur": 4.0
 },
@@ -313,7 +313,7 @@
 },
 {
 "say": "",
-"cap": "205 halvings take you from the whole universe to here.",
+"cap": "205 halvings take you from the observable universe to here.",
 "cut": 205.08,
 "dur": 3.6
 },

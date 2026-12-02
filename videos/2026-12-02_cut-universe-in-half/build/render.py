@@ -81,10 +81,13 @@ def fmt_len(m):
     if m >= 0.02 * LY:
         ly = m / LY
         if ly >= 1e9: return f'{ly/1e9:.1f} billion light-years'.replace('.0 ', ' ')
-        if ly >= 1e6: return f'{ly/1e6:,.0f} million light-years'
+        if ly >= 1e7: return f'{ly/1e6:,.0f} million light-years'
+        if ly >= 1e6: return f'{ly/1e6:.1f} million light-years'
         if ly >= 100: return f'{ly:,.0f} light-years'
         return f'{ly:.2f} light-years'
-    if m >= 1e9: return f'{m/1e9:,.0f} million km'
+    if m >= 1e12: return f'{m/1e12:.1f} billion km'
+    if m >= 1e10: return f'{m/1e9:,.0f} million km'
+    if m >= 1e9: return f'{m/1e9:.1f} million km'
     if m >= 1e4: return f'{m/1e3:,.0f} km'
     if m >= 1: return f'{m:.1f} m'
     if m >= 1e-3: return f'{m*1e3:.1f} mm'
@@ -106,14 +109,14 @@ MS = [
  ('proxima', 4.24 * LY, None, 'SUN TO NEAREST STAR', 'gap'),
  ('solar', 2 * 30.07 * AU, None, "THE PLANETS' ORBITS", 'orbits'),
  ('sun', 2 * 695_700e3, 'sun', 'THE SUN', 'img'),
- ('earth', 2 * 6_371e3, 'earth', 'EARTH', 'img'),
+ ('earth', 2 * 6_371e3, 'earth', 'EARTH (illustration)', 'img'),
  ('person', 1.7, None, 'YOU', 'person'),
  ('rbc', 7.8e-6, 'rbc', 'A RED BLOOD CELL', 'img'),
  ('virus', 100e-9, 'virus', 'A FLU VIRUS', 'img'),
  ('atom', 2 * 0.529177e-10, 'atom', 'A HYDROGEN ATOM', 'img'),
  ('proton', 2 * 0.8408e-15, 'proton', 'A PROTON (illustration)', 'img'),
  ('probe', 1e-20, None, 'DEEPEST WE HAVE LOOKED', 'probe'),
- ('planck', PL, 'foam', 'THE PLANCK LENGTH', 'planck'),
+ ('planck', PL, 'foam', 'THE PLANCK LENGTH (illustration)', 'planck'),
 ]
 for m in MS: m_c = cuts(m[1])
 MS = [dict(key=k, size=s, asset=a, label=l, kind=kd, c=cuts(s)) for k, s, a, l, kd in MS]
@@ -139,12 +142,12 @@ def draw_object(layer, d, m, ppm, fx, fy, clip):
         if a < 1: r.putalpha(r.getchannel('A').point(lambda v: int(v * a)))
         layer.alpha_composite(r, (int(fx - sz / 2), int(fy - sz / 2)))
     elif m['kind'] == 'gap':   # Sun (left) and Proxima Centauri (right), true separation
-        x0, x1 = fx - px / 2, fx + px / 2; al = int(255 * a)
+        gx = fx + (U / 2 ** 34) / 6 * ppm; x0, x1 = gx - px / 2, gx + px / 2; al = int(255 * a)   # centred in the cut-34 piece, so both stars are in frame
         for x in np.arange(x0, x1, 22): d.line((x, fy, min(x + 12, x1), fy), fill=(150, 180, 230, al), width=3)
-        for (x, c, nm) in ((x0, (255, 220, 140), 'SUN'), (x1, (255, 140, 110), 'PROXIMA CENTAURI')):
+        for (x, c, nm, anc, dx) in ((x0, (255, 220, 140), 'SUN', 'lm', -20), (x1, (255, 140, 110), 'PROXIMA CENTAURI', 'rm', 20)):
             for rr, aa in ((26, 40), (14, 90), (7, 255)): d.ellipse((x - rr, fy - rr, x + rr, fy + rr), fill=c + (int(aa * a),))
-            text(d, (x, fy - 46), nm, 22, c, BOLD, alpha=a)
-        text(d, (fx, fy + 40), '4.24 light-years', 26, CYAN, BOLD, alpha=a)
+            text(d, (x + dx, fy - 46), nm, 22, c, BOLD, anchor=anc, alpha=a)
+        text(d, (gx, fy + 40), '4.24 light-years', 26, CYAN, BOLD, alpha=a)
     elif m['kind'] == 'orbits':
         al = int(255 * a)
         for au, col in ((0.387, (200, 190, 180)), (0.723, (240, 200, 140)), (1.0, (110, 170, 255)), (1.524, (230, 120, 90)),
@@ -233,7 +236,9 @@ def piece_content(c_int, s, keep_rect, focus_rel):
             text(d, ((x0 + x1) / 2, (y0 + y1) / 2), '?', 300, (170, 120, 255), BLACK, alpha=0.35 * qa, stroke=0)
     for m in MS:
         if abs(m['c'] - cnow) < 9 or m['key'] == 'planck' and cnow > 150:
-            draw_object(layer, d, m, ppm, fx, fy, keep_rect)
+            ox = fx
+            if m['key'] == 'universe': ox = (x0 + x1) / 2 if s == 0 else (x1 if focus_rel > 0.5 else x0)   # the cut-0 piece IS the observable universe
+            draw_object(layer, d, m, ppm, ox, fy, keep_rect)
     mask = Image.new('L', (W, H), 0); ImageDraw.Draw(mask).rectangle((x0, y0, x1, y1), fill=255)
     out = Image.composite(layer, Image.new('RGBA', (W, H), (0, 0, 0, 0)), mask)
     return out
@@ -305,13 +310,13 @@ def hud(d, t, c):
     text(d, (X + fw + 24, 330), '/ 205' if revealed else '/ ?', 64, WHITE if revealed else GREY, BLACK, anchor='lm')
     text(d, (X, 440), 'WIDTH OF THE PIECE', 30, GREY, BOLD, anchor='lm')
     nn = int(math.floor(c + 1e-9)); ff = c - nn; ss = ease(ramp(ff, 0.22, 1.0))
-    L = PL if c >= TOTAL_CUTS - 0.08 else U / 2 ** (nn + math.log2(1 + ss))
+    L = PL if c >= TOTAL_CUTS - 0.08 else U / 2 ** n
     text(d, (X, 500), pretty(fmt_len(L)), 52, WHITE, BLACK, anchor='lm')
     # nearest milestone label
     best = min(MS, key=lambda m: abs(m['c'] - c))
     dc = c - best['c']
     if -2.2 < dc < 1.3 or (best['key'] == 'planck' and c > 203):
-        a = 1 - ease(ramp(abs(dc), 0.8 if dc > 0 else 1.4, 1.3 if dc > 0 else 2.2))
+        a = 1 - ease(ramp(abs(dc), 0.45 if dc > 0 else 1.4, 0.9 if dc > 0 else 2.2))
         col = VIOLET if best['key'] in ('probe', 'planck') else CYAN
         pill(d, (X, 590), ('≈ ' if best['key'] not in ('probe', 'planck') else '') + best['label'], 30, col, alpha=a, anchor='l')
     elif 157 < c < 203:

@@ -49,3 +49,6 @@ for probe in (1e-20, 0.001 * 2 * 0.8408e-15):
 for N in (28, 53, 74, 101, 110):
     print(f"waypoint cut {N}: {U/2**N:.3e} m  = {U/2**N/LY:.1f} ly" if N < 40 else f"waypoint cut {N}: {U/2**N:.3e} m")
 print("universe->Earth cuts", round(cuts(2*6371e3),1), " proton->Planck cuts", round(math.log2(2*0.8408e-15/PL),1))
+# nucleus vs atom (hydrogen): ratio and on a 100 m football field
+ratio = (2 * 0.529177e-10) / (2 * 0.8408e-15)
+print(f"hydrogen atom / proton = {ratio:,.0f}; on a 100 m field the nucleus = {100/ratio*1000:.2f} mm (grain of sand ~0.06-2 mm)")
