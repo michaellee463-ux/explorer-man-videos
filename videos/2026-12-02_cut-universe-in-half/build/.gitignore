@@ -2,3 +2,4 @@ frames/
 *.wav
 *.log
 aud.json
+check/
