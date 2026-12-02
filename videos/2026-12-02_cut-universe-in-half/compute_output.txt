@@ -1,0 +1,36 @@
+Universe diameter = 8.7985e+26 m
+Total cuts to Planck length: log2(U/PL) = 205.08  -> 206 cuts to get BELOW it
+Laniakea supercluster         4.7304e+24 m   cuts =    7.54
+Milky Way                     9.4607e+20 m   cuts =   19.83
+Sun to Proxima Centauri       4.0113e+16 m   cuts =   34.35
+Neptune's orbit (diameter)    8.9968e+12 m   cuts =   46.47
+Sun                           1.3914e+09 m   cuts =   59.13
+Earth                         1.2742e+07 m   cuts =   65.90
+person (1.7 m)                1.7000e+00 m   cuts =   88.74
+red blood cell                7.8000e-06 m   cuts =  106.48
+flu virus                     1.0000e-07 m   cuts =  112.76
+hydrogen atom                 1.0584e-10 m   cuts =  122.64
+proton                        1.6816e-15 m   cuts =  138.59
+Planck length                 1.6163e-35 m   cuts =  205.08
+after   1 cuts piece = 4.3992e+26 m
+after  10 cuts piece = 8.5923e+23 m
+after  20 cuts piece = 8.3909e+20 m
+after  50 cuts piece = 7.8146e+11 m
+after  89 cuts piece = 1.4215e+00 m
+after 100 cuts piece = 6.9408e-04 m
+after 139 cuts piece = 1.2625e-15 m
+after 150 cuts piece = 6.1646e-19 m
+after 200 cuts piece = 5.4753e-34 m
+after 205 cuts piece = 1.7110e-35 m
+after 206 cuts piece = 8.5552e-36 m
+orders of magnitude person->universe 26.71  person->Planck 35.02
+cuts universe->person 88.7  person->Planck 116.3
+cuts proton->Planck 66.5
+fraction of all cuts done at the proton 67.6 %
+2^205 = 5.142e+61  2^206 = 1.028e+62  ratio U/PL = 5.444e+61
+Planck 1.61605e-35 cuts 205.08
+Planck 1.6e-35 cuts 205.1
+U 90000000000.0 cuts 205.03
+U 94000000000.0 cuts 205.1
+probe 1.00e-20 m  cuts = 155.9   cuts left to Planck = 49.1
+probe 1.68e-18 m  cuts = 148.6   cuts left to Planck = 56.5
