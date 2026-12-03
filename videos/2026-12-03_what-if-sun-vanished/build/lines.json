@@ -1,0 +1,162 @@
+[
+ {
+  "key": "hook",
+  "say": "If the Sun vanished right now, you wouldn't know for about eight minutes.",
+  "pause": 0.55,
+  "screen": "IF THE SUN VANISHED\nYOU WOULDN'T KNOW FOR\n≈8 MINUTES",
+  "sub": "a thought experiment · sunlight takes 8 min 19 s on average",
+  "visual": "FRAME 1, no fade-in: the photoreal Sun blazing above a sunlit Earth (sizes and gap not to scale), all three text lines already on screen with '≈8 MINUTES' the biggest, a pinned 'THOUGHT EXPERIMENT' tag and a timer chip 'SINCE THE SUN VANISHED 0:00'; on the word 'vanished' the Sun snaps out in a single frame while Earth stays fully lit and the timer starts to run."
+ },
+ {
+  "key": "light",
+  "say": "The sunlight you see right now... left the Sun about eight minutes ago.",
+  "pause": 0.4,
+  "screen": "THE SUNLIGHT YOU SEE\nLEFT ≈8 MINUTES AGO",
+  "sub": "so the Sun you see is always ≈8 minutes old (8 min 11 s to 8 min 27 s)",
+  "visual": "Cut to the light-travel map, zoomed in on its first 8.3 light-minutes (tagged 'time-lapse'): a dashed ring marks where the Sun was, and the last sunlight slides down the track as a bright front tagged LAST LIGHT, glowing ahead of it and dark behind it, toward an Earth that is still sunlit."
+ },
+ {
+  "key": "gravity",
+  "say": "Gravity travels at the speed of light too.",
+  "pause": 0.35,
+  "screen": "GRAVITY TRAVELS AT\nLIGHT SPEED TOO",
+  "sub": "measured in 2017 · equal to within a few parts in a quadrillion",
+  "visual": "A second front in another color, tagged GRAVITY, leaves the Sun's empty spot and runs down the same track exactly level with the LAST LIGHT front, both tagged 'speed of light'."
+ },
+ {
+  "key": "orbit",
+  "say": "For those eight minutes... Earth keeps orbiting a Sun that isn't there.",
+  "pause": 0.4,
+  "screen": "EARTH KEEPS ORBITING A SUN\nTHAT ISN'T THERE",
+  "sub": "the Sun's pull takes ≈8 minutes to stop arriving, just like its light",
+  "visual": "Top-down view (motion exaggerated, tagged 'not to scale'): Earth still curves along its orbit around the dashed ring marked 'SUN: GONE' while the two fronts close in and the timer passes 4:00, 6:00, 8:00."
+ },
+ {
+  "key": "dark",
+  "say": "Then, without warning... daytime goes dark.",
+  "pause": 0.4,
+  "screen": "NO WARNING\nDAYTIME GOES DARK",
+  "sub": "≈8 minutes after the Sun vanished · 8 min 19 s on average",
+  "visual": "The timer hits 8:19 as both fronts reach Earth, and the sunlit half of the photoreal Earth snaps to black in a single frame, leaving only the stars behind it."
+ },
+ {
+  "key": "moon",
+  "say": "The Moon goes dark too... less than three seconds later.",
+  "pause": 0.4,
+  "screen": "THE MOON GOES DARK\n≈2.6 SECONDS LATER",
+  "sub": "a full Moon · the last sunlight has to reach it and bounce back",
+  "visual": "A full Moon still glows beside the black Earth while a small counter runs from +0.0 to +2.6 s, then the Moon snaps dark too."
+ },
+ {
+  "key": "straight",
+  "say": "Earth stops curving... and flies off in a straight line.",
+  "pause": 0.35,
+  "screen": "EARTH FLIES OFF\nIN A STRAIGHT LINE",
+  "sub": "no pull from the Sun, so nothing bends its path",
+  "visual": "Top-down view again (tagged 'not to scale'): the old orbit stays as a faint dashed circle while Earth leaves it along a straight tangent line, starting from the exact point where the gravity front arrived."
+ },
+ {
+  "key": "speed",
+  "say": "At about thirty kilometers every second.",
+  "pause": 0.4,
+  "screen": "≈30 KM EVERY SECOND",
+  "sub": "≈107,000 km/h · ≈66,600 mph · the speed it already orbits at",
+  "visual": "A speed readout locks onto Earth at '≈30 KM/S' while distance ticks stream past along the straight path."
+ },
+ {
+  "key": "perday",
+  "say": "That's almost seven times the distance to the Moon... every single day.",
+  "pause": 0.4,
+  "screen": "EVERY DAY: ALMOST\n7 MOON DISTANCES",
+  "sub": "≈2.6 million km a day · 6.7 × the Earth–Moon distance",
+  "visual": "A DAY 1 counter runs while equal Earth-to-Moon distance markers drop along the straight path one after another and stop partway through the seventh, tagged 6.7."
+ },
+ {
+  "key": "moonstays",
+  "say": "The Moon comes with us.",
+  "pause": 0.4,
+  "screen": "THE MOON\nCOMES WITH US",
+  "sub": "Earth's gravity still holds it · 1.02 km/s orbit, 1.44 km/s needed to escape",
+  "visual": "Close on the dark Earth with the dark Moon still circling it (tagged 'not to scale') as the pair slides along the straight line together."
+ },
+ {
+  "key": "tease",
+  "say": "But hours after dark, you could still see sunlight... I'll show you where.",
+  "pause": 0.4,
+  "screen": "HOURS AFTER DARK, YOU COULD\nSTILL SEE SUNLIGHT",
+  "sub": "where? the answer is in the night sky",
+  "visual": "Cut to a starry night sky over a black horizon; on 'I'll show you where' one point of light gets a ring with a question mark and a pinned chip 'SUNLIGHT STILL IN YOUR SKY = ?' locks on until the reveal."
+ },
+ {
+  "key": "plants",
+  "say": "Meanwhile, without sunlight... plants stop making food.",
+  "pause": 0.4,
+  "screen": "PLANTS STOP\nMAKING FOOD",
+  "sub": "photosynthesis needs light",
+  "visual": "Close-up of a green leaf in a beam of sunlight; the beam cuts out and a small 'MAKING FOOD' meter on the leaf drops to zero (tagged 'illustration')."
+ },
+ {
+  "key": "freeze",
+  "say": "Within about a week... almost the whole world is below freezing.",
+  "pause": 0.4,
+  "screen": "WITHIN ABOUT A WEEK\nBELOW FREEZING",
+  "sub": "almost the whole world · expert estimates run from days to a week",
+  "visual": "The dark photoreal Earth with a day counter running from DAY 1 to DAY 7 and a thermometer sliding below its freezing mark (tagged 'illustration'; the oceans are not shown frozen)."
+ },
+ {
+  "key": "pivot",
+  "say": "But on that first night... look for Saturn, if it's up.",
+  "pause": 0.4,
+  "screen": "THAT FIRST NIGHT\nLOOK FOR SATURN",
+  "sub": "if Saturn is up in your night sky",
+  "visual": "The day counter rewinds to FIRST NIGHT and we are back on the night-sky shot, where the circled point of light gets its name tag SATURN and a small inset of the planet with its rings (tagged 'magnified')."
+ },
+ {
+  "key": "setup",
+  "say": "Sunlight takes about eighty minutes just to reach it... then has to bounce all the way back.",
+  "pause": 0.4,
+  "screen": "SUNLIGHT TO SATURN\n≈80 MINUTES",
+  "sub": "then it reflects back across space to Earth",
+  "visual": "The full light-travel map from the Sun's empty spot past Earth to Saturn, distances to scale and planets as markers: the last-light front, long past the dark Earth, reaches Saturn as the timer shows about 80 minutes, then on 'bounce' a reflected front starts back toward Earth."
+ },
+ {
+  "key": "reveal",
+  "say": "So after the Sun is gone, Saturn would keep shining... for more than two hours.",
+  "pause": 0.6,
+  "screen": "SATURN KEEPS SHINING\nOVER 2 HOURS",
+  "sub": "if Saturn is up in your night sky · at least 2.2 hours after our sky goes dark",
+  "visual": "Night-sky shot with Saturn still bright and the map as a small inset: a clock 'SINCE OUR SKY WENT DARK' rolls past 1:00:00 and 2:00:00, and on 'more than two hours' the '?' chip flips to a huge OVER 2 HOURS while the reflected front is still on its way to Earth."
+ },
+ {
+  "key": "after",
+  "say": "You'd be watching sunlight... from a Sun that no longer exists.",
+  "pause": 0.4,
+  "screen": "SUNLIGHT FROM A SUN\nTHAT NO LONGER EXISTS",
+  "sub": "reflected sunlight that left before the Sun vanished",
+  "visual": "Slow push-in on Saturn glowing alone above the black horizon, with the map inset showing the Sun's spot empty and the reflected sunlight still travelling toward Earth."
+ },
+ {
+  "key": "share",
+  "say": "Send this to someone who thinks we'd know instantly.",
+  "pause": 0.4,
+  "screen": "SEND THIS TO SOMEONE WHO\nTHINKS WE'D KNOW INSTANTLY",
+  "sub": "",
+  "visual": "Hold on Saturn still glowing above the dark horizon while the clock keeps running past 2:10:00, with a share-arrow icon beside the text."
+ },
+ {
+  "key": "ask",
+  "say": "Would you want to know... yes or no?",
+  "pause": 0.35,
+  "screen": "WOULD YOU WANT TO KNOW?\nYES or NO",
+  "sub": "comment one word",
+  "visual": "Hard cut back to the photoreal Sun, intact and blazing above the sunlit Earth, with the two answer words huge."
+ },
+ {
+  "key": "loop",
+  "say": "Think about it...",
+  "pause": 0.2,
+  "screen": "WOULD YOU WANT TO KNOW?\nYES or NO",
+  "sub": "comment one word",
+  "visual": "The shot settles into the exact frame-1 composition (Sun intact, Earth sunlit, timer chip at 0:00) so the cut back to the hook is seamless, with no fade and no end card."
+ }
+]

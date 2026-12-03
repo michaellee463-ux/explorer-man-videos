@@ -1,0 +1,16 @@
+Sunlight travel time, mean 1 AU: 499.0 s = 8 min 19.0 s
+  perihelion (early Jan): 8 min 10.7 s | aphelion (early Jul): 8 min 27.4 s
+  on Dec 3 (~0.9858 AU, JPL Horizons-level approx): 8 min 11.9 s
+
+Earth orbital speed: 29.78 km/s = 107208 km/h = 66616 mph
+Straight-line distance per day: 2.573 million km = 6.7 Earth-Moon distances
+Per year: 940 million km = 6.28 AU
+Years to cover the distance to Proxima Centauri at that speed: 42749
+
+Moon orbital speed: 1.023 km/s; escape speed at Moon's distance: 1.44 km/s -> stays bound: True
+Full Moon goes dark after us by (2 x Moon distance / c): 2.56 s
+
+Jupiter: keeps shining at least 65.4 min (1.09 h); typical at opposition 69.9 min (1.17 h); sunlight reaching it left the Sun 43 min earlier (mean)
+Saturn: keeps shining at least 133.5 min (2.22 h); typical at opposition 142.6 min (2.38 h); sunlight reaching it left the Sun 80 min earlier (mean)
+
+Speed of gravity vs light (GW170817 + GRB 170817A): fractional difference between -3e-15 and +7e-16
