@@ -1,0 +1,11 @@
+raw/
+tex/
+frames/
+logs/
+seg/
+*.wav
+*.log
+__pycache__/
+check/
+cache/
+raw_prev/
