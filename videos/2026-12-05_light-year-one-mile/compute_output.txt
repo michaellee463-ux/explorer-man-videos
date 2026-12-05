@@ -1,0 +1,21 @@
+AU per light-year: 63241.07708426628
+inches per mile: 63360.00000000001
+1 ly in model (miles): 0.9981230600420815  error vs 1 mile %: -0.18769399579184887
+scale 1 : 5889679948818.897
+Sun diameter in model mm: 0.2364644619236549
+Earth diameter in model micrometres: 2.1658222706240697
+Moon distance in model mm: 0.06526670436091976
+Jupiter (5.2 AU) inches: 5.2  Neptune inches: 30.07 = ft 2.505833333333333
+1 light-day in AU: 173.14463267424034
+Voyager 1 ~1 light-day in model ft: 14.428719389520028
+light time 1 AU (s, min): 499.00478383615643 8.316746397269274
+model light speed m/s: 5.09013156241401e-05  mm/s: 0.050901315624140096  miles/year: 0.9981230600420815  mph: 0.00011386300023295476
+walking 3 mph is x faster: 26347.452586549058  walk a mile minutes: 20.0
+Proxima Centauri: 4.2465 ly -> 4.2 model miles
+Milky Way diameter: 100000 ly -> 99,812.3 model miles
+Andromeda: 2500000 ly -> 2,495,307.7 model miles
+Observable universe diameter: 93000000000.0 ly -> 92,825,444,583.9 model miles
+Proxima walk at 3 mph hours: 1.4128431914895663
+Earth equator circumference mi: 24901.461092221427  MW / circumference: 4.008291145429492
+Moon distance mi: 238855.08629603116  Andromeda / Moon dist: 10.446952119799453
+AU in miles: 92955807.27302553  universe model / real AU: 998.5975842399059

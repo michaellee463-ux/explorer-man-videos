@@ -1,0 +1,177 @@
+[
+ {
+  "key": "hook",
+  "say": "If the Sun were one inch away, a light-year would be about one mile.",
+  "screen": "SUN 1 INCH AWAY\n1 LIGHT-YEAR ≈ 1 MILE",
+  "sub": "scale model: Earth–Sun distance shrunk to 1 inch",
+  "pause": 0.55
+ },
+ {
+  "key": "promise",
+  "say": "At that scale, you could walk faster than light.",
+  "screen": "AT THIS SCALE: OUTWALK LIGHT",
+  "sub": "you could walk faster than this model's light",
+  "pause": 0.4
+ },
+ {
+  "key": "why",
+  "say": "Why a mile? It's sixty-three thousand, three hundred sixty inches.",
+  "screen": "1 MILE\n63,360 INCHES",
+  "sub": "12 inches × 5,280 feet",
+  "pause": 0.3
+ },
+ {
+  "key": "lightyear",
+  "say": "A light-year is sixty-three thousand, two hundred forty-one Earth-Sun distances.",
+  "screen": "1 LIGHT-YEAR\n63,241 EARTH–SUN DISTANCES",
+  "sub": "1 Earth–Sun distance = 1 astronomical unit (AU)",
+  "pause": 0.3
+ },
+ {
+  "key": "match",
+  "say": "Almost identical.",
+  "screen": "ALMOST IDENTICAL",
+  "sub": "only 0.2% apart · a pure coincidence",
+  "pause": 0.4
+ },
+ {
+  "key": "sun",
+  "say": "The Sun becomes a speck, like fine sand.",
+  "screen": "THE SUN\n≈0.24 mm SPECK",
+  "sub": "about the size of a fine grain of sand",
+  "pause": 0.3
+ },
+ {
+  "key": "earth",
+  "say": "Earth... about the size of a bacterium.",
+  "screen": "EARTH\n≈ 1 BACTERIUM",
+  "sub": "≈2 micrometers wide, as long as one E. coli",
+  "pause": 0.3
+ },
+ {
+  "key": "neptune",
+  "say": "Neptune... around two and a half feet away.",
+  "screen": "NEPTUNE\n≈2.5 FEET AWAY",
+  "sub": "the farthest planet · ≈30 inches from the Sun",
+  "pause": 0.35
+ },
+ {
+  "key": "voyager",
+  "say": "Voyager One has flown about forty-nine years. It's roughly fourteen feet away.",
+  "screen": "VOYAGER 1\n≈14 FEET AWAY",
+  "sub": "≈49 years of flight · our most distant spacecraft",
+  "pause": 0.4
+ },
+ {
+  "key": "tease",
+  "say": "Guess how many miles wide the observable universe is.",
+  "screen": "OBSERVABLE UNIVERSE\nGUESS: ? MILES",
+  "sub": "how wide at this scale? answer at the end",
+  "pause": 0.4
+ },
+ {
+  "key": "light",
+  "say": "At this scale, light crawls one inch about every eight minutes.",
+  "screen": "LIGHT\n≈8 MINUTES PER INCH",
+  "sub": "at this scale: 8 min 19 s per inch",
+  "pause": 0.3
+ },
+ {
+  "key": "mileyear",
+  "say": "Roughly one mile... a year.",
+  "screen": "LIGHT\n≈1 MILE A YEAR",
+  "sub": "at this scale · about 0.05 mm per second",
+  "pause": 0.35
+ },
+ {
+  "key": "walk",
+  "say": "You walk that mile in about twenty minutes. You win.",
+  "screen": "YOU: ≈20 MINUTES\nYOU WIN",
+  "sub": "at 3 mph: ≈26,000× faster than this model's light",
+  "pause": 0.4
+ },
+ {
+  "key": "proxima",
+  "say": "The next star... just over four miles away.",
+  "screen": "THE NEXT STAR\n≈4.2 MILES",
+  "sub": "Proxima Centauri, nearest to the Sun, ≈4.2 light-years",
+  "pause": 0.35
+ },
+ {
+  "key": "race",
+  "say": "Under an hour and a half on foot. Light takes over four years.",
+  "screen": "<1.5-HOUR WALK\nLIGHT: 4+ YEARS",
+  "sub": "walking 3 mph · light needs about 4.2 years",
+  "pause": 0.4
+ },
+ {
+  "key": "share",
+  "say": "Send this to the slowest walker you know.",
+  "screen": "SEND TO THE SLOWEST WALKER",
+  "sub": "at this scale, even they outwalk light",
+  "pause": 0.4
+ },
+ {
+  "key": "milkyway",
+  "say": "The Milky Way... about a hundred thousand miles wide.",
+  "screen": "MILKY WAY\n≈100,000 MILES WIDE",
+  "sub": "about 100,000 light-years across",
+  "pause": 0.3
+ },
+ {
+  "key": "laps",
+  "say": "Roughly four times around the real Earth.",
+  "screen": "≈4× AROUND THE REAL EARTH",
+  "sub": "Earth's equator: 24,901 miles",
+  "pause": 0.35
+ },
+ {
+  "key": "andromeda",
+  "say": "Andromeda... about two and a half million miles away.",
+  "screen": "ANDROMEDA\n≈2.5 MILLION MILES AWAY",
+  "sub": "about 2.5 million light-years away",
+  "pause": 0.3
+ },
+ {
+  "key": "moon",
+  "say": "Around ten times the real distance to the Moon.",
+  "screen": "≈10× THE REAL MOON DISTANCE",
+  "sub": "real Moon: 238,855 miles away on average",
+  "pause": 0.4
+ },
+ {
+  "key": "setup",
+  "say": "The observable universe...",
+  "screen": "OBSERVABLE UNIVERSE\n= ? MILES",
+  "sub": "last chance to guess",
+  "pause": 0.4
+ },
+ {
+  "key": "universe",
+  "say": "About ninety-three billion miles wide.",
+  "screen": "OBSERVABLE UNIVERSE\n≈93 BILLION MILES",
+  "sub": "about 93 billion light-years across",
+  "pause": 0.4
+ },
+ {
+  "key": "reveal",
+  "say": "Roughly a thousand times the real distance to the Sun.",
+  "screen": "≈1,000× THE REAL SUN DISTANCE",
+  "sub": "the real Sun is about 93 million miles away",
+  "pause": 0.6
+ },
+ {
+  "key": "ask",
+  "say": "Was your guess close... yes or no?",
+  "screen": "CLOSE GUESS?\nYES or NO",
+  "sub": "was your guess close? comment one word",
+  "pause": 0.35
+ },
+ {
+  "key": "loop",
+  "say": "All because of one inch.",
+  "screen": "ALL BECAUSE OF\n1 INCH",
+  "sub": "",
+  "pause": 0.15
+ }
+]
