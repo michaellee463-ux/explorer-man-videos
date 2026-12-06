@@ -1,0 +1,48 @@
+planet   to-centre d | to-surface d | yr | P/(4rt2) d | frac of year
+Mercury       15.55      15.54    0.043 yr       15.55  0.1767  months=0.51
+Venus         39.72      39.71    0.109 yr       39.72  0.1767  months=1.30
+Earth         64.57      64.56    0.177 yr       64.57  0.1768  months=2.12
+Mars         121.44     121.43    0.332 yr      121.44  0.1768  months=3.99
+Jupiter      766.62     766.61    2.099 yr      765.90  0.1769  months=25.18
+Saturn      1915.35    1915.34    5.244 yr     1901.98  0.1780  months=62.92
+Uranus      5440.00    5440.00   14.894 yr     5425.01  0.1773  months=178.71
+Neptune    10646.91   10646.90   29.150 yr    10638.78  0.1769  months=349.77
+
+Earth to surface: 64.560 d ; to centre 64.569 d ; diff min 12.5
+impact speed km/s 616.236788642805 mph 1378484.7219866363 km/h 2218452.439114098
+NY-LA 3940 km in s: 6.393646196744315
+halfway 0.5 AU   day  52.84  v=  42.12 km/s  sunlight x     4.0  Sun ang diam deg   1.07  left: 11.72 d = 281.3 h
+Venus orbit      day  41.16  v=  26.05 km/s  sunlight x     1.9  Sun ang diam deg   0.74  left: 23.40 d = 561.7 h
+Mercury orbit    day  56.99  v=  53.00 km/s  sunlight x     6.7  Sun ang diam deg   1.38  left: 7.57 d = 181.7 h
+0.1 AU           day  63.67  v= 126.37 km/s  sunlight x   100.0  Sun ang diam deg   5.33  left: 0.89 d = 21.2 h
+10 Rsun          day  64.29  v= 190.73 km/s  sunlight x   462.4  Sun ang diam deg  11.48  left: 0.27 d = 6.5 h
+2 Rsun           day  64.54  v= 434.73 km/s  sunlight x 11559.7  Sun ang diam deg  60.00  left: 0.02 d = 0.4 h
+day   1: fallen         22,135 km =   0.01% ; v=   0.51 km/s; sunlight x   1.00; Sun diam 0.53 deg
+day   7: fallen      1,087,197 km =   0.73% ; v=   3.60 km/s; sunlight x   1.01; Sun diam 0.54 deg
+day  14: fallen      4,381,101 km =   2.93% ; v=   7.32 km/s; sunlight x   1.06; Sun diam 0.55 deg
+day  30: fallen     20,903,840 km =  13.97% ; v=  16.98 km/s; sunlight x   1.35; Sun diam 0.62 deg
+day  45: fallen     50,701,627 km =  33.89% ; v=  30.16 km/s; sunlight x   2.29; Sun diam 0.81 deg
+day  60: fallen    107,101,845 km =  71.59% ; v=  66.87 km/s; sunlight x  12.39; Sun diam 1.88 deg
+day  63: fallen    128,044,740 km =  85.59% ; v= 102.67 km/s; sunlight x  48.18; Sun diam 3.70 deg
+day  64: fallen    138,469,706 km =  92.56% ; v= 148.58 km/s; sunlight x 180.72; Sun diam 7.17 deg
+Earth diam 12742 km; g toward Sun at 1 AU m/s2: 0.0059300835189571065  half a t^2 1 day km: 22133.91813283702
+24 h before impact: r=16,183,724 km = 23.26 Rsun, Sun diam 4.9 deg, v=121 km/s, sunlight x85
+6 h before impact: r=6,622,253 km = 9.52 Rsun, Sun diam 12.1 deg, v=196 km/s, sunlight x510
+1 h before impact: r=2,237,978 km = 3.22 Rsun, Sun diam 36.2 deg, v=342 km/s, sunlight x4,468
+0.25 h before impact: r=1,174,947 km = 1.69 Rsun, Sun diam 72.6 deg, v=473 km/s, sunlight x16,211
+
+Total intercepted solar energy over the fall: 1.803e+25 J (no albedo)
+Ocean heat to boiling ~ 1.4e21 kg*4186*85K = 4.98e+26 J ; vaporise = 3.16e+27 J
+  by day 30 intercepted 4.97e+23 J
+  by day 50 intercepted 1.08e+24 J
+  by day 60 intercepted 1.96e+24 J
+  by day 63 intercepted 3.00e+24 J
+  by day 64 intercepted 4.35e+24 J
+  normal 64.56 d at 1 AU: 9.68e+23 J
+
+Moon->Earth to centre 4.823 d, to contact 4.817 d ; P/(4rt2)=4.830 d
+Moon contact speed km/s 9.870553387142264
+
+v_orb 29.78 km/s = 107225 km/h = 66627 mph; escape at 1 AU 42.12; extra to escape 12.34; to graze Sun cancel 26.92; to stop dead 29.78
+energy ratio (v_inf^2) Sun-graze vs solar escape: 4.76 ; vs Mars Hohmann v_inf:
+Mars Hohmann v_inf 2.94 km/s ; (Sun graze / Mars)^2 = 83.6 ; (stop dead/Mars)^2 = 102.3

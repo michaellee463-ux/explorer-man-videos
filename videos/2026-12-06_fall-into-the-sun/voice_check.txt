@@ -1,0 +1,29 @@
+Voice check (am_puck, speed 1.0): speech = samples above 0.01 (-40 dBFS).
+hook          start   0.03s dur 2.06s  last word ends 100 ms before clip end  OK
+falling       start   2.64s dur 2.15s  last word ends 119 ms before clip end  OK
+sideways      start   5.09s dur 3.82s  last word ends 100 ms before clip end  OK
+stop          start   9.27s dur 1.54s  last word ends 100 ms before clip end  OK
+day1          start  11.15s dur 2.54s  last word ends 100 ms before clip end  OK
+ladder        start  14.05s dur 1.58s  last word ends 100 ms before clip end  OK
+mercury       start  15.93s dur 2.05s  last word ends 100 ms before clip end  OK
+venus         start  18.27s dur 1.33s  last word ends 100 ms before clip end  OK
+earthlock     start  19.91s dur 0.97s  last word ends 100 ms before clip end  OK
+mars          start  21.18s dur 1.30s  last word ends 100 ms before clip end  OK
+jupiter       start  22.78s dur 1.38s  last word ends 100 ms before clip end  OK
+saturn        start  24.47s dur 1.18s  last word ends 100 ms before clip end  OK
+neptune       start  25.95s dur 1.77s  last word ends 100 ms before clip end  OK
+tease         start  28.12s dur 3.84s  last word ends 100 ms before clip end  OK
+earthfall     start  32.36s dur 0.98s  last word ends 100 ms before clip end  OK
+venuscross    start  33.64s dur 2.64s  last word ends 100 ms before clip end  OK
+halfway       start  36.58s dur 2.11s  last word ends 103 ms before clip end  OK
+mercurycross  start  39.04s dur 3.80s  last word ends 100 ms before clip end  OK
+lastday       start  43.19s dur 3.19s  last word ends 100 ms before clip end  OK
+lasthour      start  46.73s dur 2.31s  last word ends 100 ms before clip end  OK
+reveal        start  49.44s dur 2.16s  last word ends 100 ms before clip end  OK
+speed         start  52.20s dur 2.23s  last word ends 102 ms before clip end  OK
+cancel        start  54.82s dur 2.68s  last word ends 118 ms before clip end  OK
+nasa          start  57.85s dur 4.66s  last word ends 100 ms before clip end  OK
+share         start  62.91s dur 3.64s  last word ends 100 ms before clip end  OK
+ask           start  66.89s dur 1.64s  last word ends 100 ms before clip end  OK
+loop          start  68.83s dur 1.05s  last word ends 100 ms before clip end  OK
+lines 27 flagged 0 | last line ends 69.88 s; video 70.15 s. No clip cut mid-word.
