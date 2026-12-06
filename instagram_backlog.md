@@ -1,0 +1,13 @@
+# Instagram (@explorerman.s4r) — every video already posted to Instagram
+
+Source of truth is Metricool's post history (brand 7928588); this file is rebuilt from it every run before picking the daily catch-up video. Never post a title that is already here.
+
+| date posted to IG | video folder | title |
+|---|---|---|
+| 2026-12-01 | videos/archive/01_you_vs_smallest_thing.mp4 | You vs. The Smallest Thing in the Universe 🤯 (also posted again Dec 2 and Dec 3: duplicates) |
+| 2026-12-01 | videos/2026-12-01_fall-through-earth | How Long Would It Take to Fall Through the Earth? 🌍🕳️ |
+| 2026-12-02 | videos/2026-12-02_cut-universe-in-half | How Many Times Can You Cut the Universe in Half? ✂️🌌 |
+| 2026-12-03 | videos/2026-12-03_what-if-sun-vanished | What If the Sun Vanished? ☀️ You Wouldn't Know for About 8 Minutes |
+| 2026-12-04 | videos/2026-12-04_planets-as-close-as-moon | If Jupiter Were as Close as the Moon, It'd Look About 40× Wider 🪐🌕 |
+| 2026-12-05 | videos/2026-12-05_light-year-one-mile | If the Sun Were 1 Inch Away, a Light-Year Would Be About a MILE 🤯📏 |
+| 2026-12-06 | videos/archive/02_ocean_depth.mp4 | How Deep Does the Ocean ACTUALLY Go? 🌊 (catch-up, scheduled 11:00 ET) |
