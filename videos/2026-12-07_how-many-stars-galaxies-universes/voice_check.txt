@@ -1,0 +1,49 @@
+Voice check on the final mp4 (am_puck, speed 1.03). Audible speech = samples above 0.01 (-40 dBFS). Video 67.967 s; decoded audio 67.968 s.
+key         start    clip   speech ends  quiet tail  silence removed (max |x| head/tail)  end-of-line found in mp4 (corr)  result
+hook         0.03s  2.06s     1.96s      133 ms     0.0000 / 0.0024                    0.963                      OK
+ask          2.52s  3.35s     5.52s      354 ms     0.0000 / 0.0000                    0.980                      OK
+eyes         5.99s  3.18s     8.84s      322 ms     0.0000 / 0.0000                    0.974                      OK
+milky        9.26s  3.48s    12.38s      357 ms     0.0000 / 0.0000                    0.981                      OK
+count       12.80s  3.52s    16.02s      305 ms     0.0000 / 0.0000                    0.960                      OK
+inside      16.43s  2.84s    18.94s      331 ms     0.0000 / 0.0000                    0.981                      OK
+gaia        19.36s  5.35s    24.29s      416 ms     0.0000 / 0.0000                    0.981                      OK
+percent     24.73s  1.32s    25.88s      178 ms     0.0000 / 0.0000                    0.977                      OK
+tease       26.34s  2.82s    28.78s      373 ms     0.0000 / 0.0000                    0.988                      OK
+zoom        29.30s  0.96s    30.11s      146 ms     0.0000 / 0.0000                    0.993                      OK
+patch       30.43s  5.23s    35.27s      387 ms     0.0000 / 0.0000                    0.933                      OK
+sky         35.69s  2.94s    38.30s      329 ms     0.0000 / 0.0000                    0.986                      OK
+study       38.69s  2.38s    40.90s      158 ms     0.0000 / 0.0039                    0.987                      OK
+debate      41.29s  1.43s    42.55s      176 ms     0.0000 / 0.0000                    0.986                      OK
+septillion  43.01s  2.25s    45.10s      166 ms     0.0000 / 0.0020                    0.962                      OK
+zeros       45.47s  1.60s    46.91s      163 ms     0.0000 / 0.0018                    0.973                      OK
+visible     47.58s  2.01s    49.37s      228 ms     0.0000 / 0.0016                    0.957                      OK
+bubble      49.78s  4.40s    54.02s      158 ms     0.0000 / 0.0038                    0.954                      OK
+evidence    54.44s  4.84s    58.89s      397 ms     0.0000 / 0.0000                    0.948                      OK
+answer      59.40s  3.39s    62.49s      306 ms     0.0000 / 0.0000                    0.999                      OK
+share       63.09s  2.33s    65.22s      205 ms     0.0000 / 0.0026                    0.988                      OK
+poll        65.63s  2.04s    67.45s      212 ms     0.0000 / 0.0000                    0.979                      OK
+lines 22 flagged 0 | last word ends 67.45 s; last clip ends 67.67 s; video ends 67.97 s (0.51 s after the last word). No clip is cut, shortened or overlapped.
+
+Estimated word times (s), from the audible span of each line shared out by phoneme count (estimate only; the line starts/ends above are measured):
+hook       Every[0.06-0.34] dot[0.34-0.61] here[0.61-0.81] is[0.81-0.94] an[0.94-1.08] entire[1.08-1.48] galaxy.[1.48-1.96]
+ask        So[2.56-2.76] how[2.76-2.96] many[2.96-3.23] stars,[3.23-3.63] galaxies...[3.63-4.17] and[4.17-4.37] universes[4.37-5.11] are[5.11-5.31] there?[5.31-5.52]
+eyes       On[6.02-6.15] a[6.15-6.22] dark[6.22-6.55] night,[6.55-6.82] your[6.82-7.03] eyes[7.03-7.23] can[7.23-7.43] see[7.43-7.63] a[7.63-7.70] few[7.70-7.97] thousand[7.97-8.44] stars.[8.44-8.84]
+milky      But[9.29-9.49] the[9.49-9.61] Milky[9.61-9.94] Way[9.94-10.13] holds[10.13-10.52] one[10.52-10.71] hundred[10.71-11.16] to[11.16-11.29] four[11.29-11.55] hundred[11.55-12.00] billion.[12.00-12.38]
+count      Count[12.83-13.17] one[13.17-13.36] every[13.36-13.63] second,[13.63-14.03] and[14.03-14.23] you'd[14.23-14.49] need[14.49-14.76] over[14.76-15.02] three[15.02-15.29] thousand[15.29-15.75] years.[15.75-16.02]
+inside     Nobody[16.47-16.96] knows[16.96-17.21] exactly,[17.21-17.70] because[17.70-18.01] we're[18.01-18.20] stuck[18.20-18.45] inside[18.45-18.82] it.[18.82-18.94]
+gaia       Europe's[19.39-19.90] Gaia[19.90-20.18] mission[20.18-20.54] just[20.54-20.90] released[20.90-21.41] its[21.41-21.63] biggest[21.63-22.06] star[22.06-22.42] map[22.42-22.64] yet:[22.64-22.85] about[22.85-23.21] two[23.21-23.43] billion[23.43-23.86] stars.[23.86-24.29]
+percent    That's[24.76-25.01] roughly[25.01-25.32] one[25.32-25.50] percent.[25.50-25.88]
+tease      And[26.38-26.56] the[26.56-26.68] last[26.68-26.92] number[26.92-27.28] in[27.28-27.40] this[27.40-27.58] video?[27.58-27.94] Nobody[27.94-28.42] knows[28.42-28.66] it.[28.66-28.78]
+zoom       Now[29.33-29.57] zoom[29.57-29.88] out.[29.88-30.11]
+patch      In[30.46-30.60] a[30.60-30.66] patch[30.66-31.00] of[31.00-31.14] sky[31.14-31.34] a[31.34-31.41] tenth[31.41-31.75] the[31.75-31.95] width[31.95-32.29] of[32.29-32.43] the[32.43-32.63] Moon,[32.63-32.90] Hubble[32.90-33.31] found[33.31-33.64] about[33.64-33.98] ten[33.98-34.19] thousand[34.19-34.73] galaxies.[34.73-35.27]
+sky        Cover[35.72-35.97] the[35.97-36.10] whole[36.10-36.35] sky,[36.35-36.60] and[36.60-36.79] that's[36.79-37.04] up[37.04-37.17] to[37.17-37.29] two[37.29-37.48] hundred[37.48-37.92] billion.[37.92-38.30]
+study      But[38.72-38.90] a[38.90-38.96] twenty[38.96-39.33] sixteen[39.33-39.81] study[39.81-40.12] says[40.12-40.30] two[40.30-40.48] trillion.[40.48-40.90]
+debate     Astronomers[41.32-41.91] still[41.91-42.12] debate[42.12-42.44] it.[42.44-42.55]
+septillion All[43.05-43.26] together?[43.26-43.69] Up[43.69-43.83] to[43.83-43.97] a[43.97-44.04] septillion[44.04-44.68] stars.[44.68-45.10]
+zeros      A[45.50-45.56] one,[45.56-45.74] with[45.74-45.91] twenty-four[45.91-46.50] zeros.[46.50-46.91]
+visible    And[47.61-47.78] that's[47.78-48.00] just[48.00-48.27] the[48.27-48.38] universe[48.38-48.87] we[48.87-49.04] can[49.04-49.20] see.[49.20-49.37]
+bubble     Some[49.82-50.06] theories[50.06-50.54] say[50.54-50.79] ours[50.79-51.11] is[51.11-51.27] one[51.27-51.51] bubble[51.51-51.92] among[51.92-52.24] countless[52.24-52.89] others:[52.89-53.21] a[53.21-53.29] multiverse.[53.29-54.02]
+evidence   But[54.47-54.66] there's[54.66-54.92] zero[54.92-55.30] direct[55.30-55.69] evidence,[55.69-56.13] and[56.13-56.33] physicists[56.33-56.90] argue[56.90-57.35] whether[57.35-57.67] it[57.67-57.80] can[57.80-57.99] even[57.99-58.31] be[58.31-58.50] tested.[58.50-58.89]
+answer     So[59.44-59.64] the[59.64-59.78] honest[59.78-60.18] count[60.18-60.52] of[60.52-60.66] universes[60.66-61.40] is[61.40-61.54] one...[61.54-61.74] that[61.74-61.94] we[61.94-62.15] know[62.15-62.35] of.[62.35-62.49]
+share      Send[63.14-63.38] this[63.38-63.56] to[63.56-63.69] someone[63.69-64.05] who[64.05-64.24] needs[64.24-64.54] to[64.54-64.66] feel[64.66-64.91] small.[64.91-65.22]
+poll       One[65.67-65.87] universe,[65.87-66.49] or[66.49-66.70] many?[66.70-66.97] One[66.97-67.18] word.[67.18-67.45]

@@ -1,0 +1,156 @@
+[
+ {
+  "key": "hook",
+  "say": "Every dot here is an entire galaxy.",
+  "screen": "EVERY DOT = A GALAXY",
+  "sub": "illustration of Hubble's Ultra Deep Field · 10,000 galaxies drawn",
+  "pause": 0.6
+ },
+ {
+  "key": "ask",
+  "say": "So how many stars, galaxies... and universes are there?",
+  "screen": "HOW MANY…",
+  "sub": "",
+  "pause": 0.5
+ },
+ {
+  "key": "eyes",
+  "say": "On a dark night, your eyes can see a few thousand stars.",
+  "screen": "YOUR EYES\nA FEW THOUSAND STARS",
+  "sub": "about 9,000 in the whole sky · about half are above you at once",
+  "pause": 0.45
+ },
+ {
+  "key": "milky",
+  "say": "But the Milky Way holds one hundred to four hundred billion.",
+  "screen": "THE MILKY WAY\n100–400 BILLION STARS",
+  "sub": "illustration · nobody has seen our galaxy from outside",
+  "pause": 0.45
+ },
+ {
+  "key": "count",
+  "say": "Count one every second, and you'd need over three thousand years.",
+  "screen": "1 STAR PER SECOND\n3,000+ YEARS",
+  "sub": "100 billion seconds = 3,169 years · 400 billion = 12,675 years",
+  "pause": 0.45
+ },
+ {
+  "key": "inside",
+  "say": "Nobody knows exactly, because we're stuck inside it.",
+  "screen": "NOBODY KNOWS EXACTLY\nWE'RE INSIDE IT",
+  "sub": "the number is estimated from the galaxy's mass, not counted",
+  "pause": 0.45
+ },
+ {
+  "key": "gaia",
+  "say": "Europe's Gaia mission just released its biggest star map yet: about two billion stars.",
+  "screen": "GAIA'S NEW MAP · DEC 2, 2026\n≈2 BILLION STARS",
+  "sub": "Gaia Data Release 4 · 66 months of data · illustration",
+  "pause": 0.42
+ },
+ {
+  "key": "percent",
+  "say": "That's roughly one percent.",
+  "screen": "MAPPED SO FAR\nROUGHLY 1%",
+  "sub": "2 billion of 100–400 billion = 0.5 to 2% · ESA: about 1%",
+  "pause": 0.5
+ },
+ {
+  "key": "tease",
+  "say": "And the last number in this video? Nobody knows it.",
+  "screen": "THE LAST NUMBER?\nNOBODY KNOWS IT",
+  "sub": "",
+  "pause": 0.55
+ },
+ {
+  "key": "zoom",
+  "say": "Now zoom out.",
+  "screen": "NOW ZOOM OUT",
+  "sub": "",
+  "pause": 0.35
+ },
+ {
+  "key": "patch",
+  "say": "In a patch of sky a tenth the width of the Moon, Hubble found about ten thousand galaxies.",
+  "screen": "1/10 THE MOON'S WIDTH\n≈10,000 GALAXIES",
+  "sub": "Hubble Ultra Deep Field, 2004 · the patch is drawn to scale",
+  "pause": 0.45
+ },
+ {
+  "key": "sky",
+  "say": "Cover the whole sky, and that's up to two hundred billion.",
+  "screen": "THE WHOLE SKY\nUP TO 200 BILLION GALAXIES",
+  "sub": "illustration: the same patch, repeated · scaled up, Hubble's counts give 100–200 billion",
+  "pause": 0.42
+ },
+ {
+  "key": "study",
+  "say": "But a twenty sixteen study says two trillion.",
+  "screen": "2016 STUDY\n2 TRILLION?",
+  "sub": "it adds small, faint galaxies no telescope has seen yet",
+  "pause": 0.42
+ },
+ {
+  "key": "debate",
+  "say": "Astronomers still debate it.",
+  "screen": "STILL DEBATED\n200 BILLION… OR 2 TRILLION?",
+  "sub": "bars to scale, 1 : 10 · it depends on how small a galaxy you count",
+  "pause": 0.5
+ },
+ {
+  "key": "septillion",
+  "say": "All together? Up to a septillion stars.",
+  "screen": "ALL THE STARS\nUP TO 1 SEPTILLION",
+  "sub": "NASA: up to 10²⁴ · ESA: 10²² to 10²⁴",
+  "pause": 0.4
+ },
+ {
+  "key": "zeros",
+  "say": "A one, with twenty-four zeros.",
+  "screen": "A 1 WITH\n24 ZEROS",
+  "sub": "counting them at one a second: about 2 million times the age of the universe",
+  "pause": 0.7
+ },
+ {
+  "key": "visible",
+  "say": "And that's just the universe we can see.",
+  "screen": "…AND THAT'S JUST\nTHE UNIVERSE WE CAN SEE",
+  "sub": "light from farther away hasn't reached us yet",
+  "pause": 0.45
+ },
+ {
+  "key": "bubble",
+  "say": "Some theories say ours is one bubble among countless others: a multiverse.",
+  "screen": "ONE BUBBLE AMONG MANY?\nA MULTIVERSE",
+  "sub": "an idea from some inflation theories · never observed",
+  "pause": 0.45
+ },
+ {
+  "key": "evidence",
+  "say": "But there's zero direct evidence, and physicists argue whether it can even be tested.",
+  "screen": "DIRECT EVIDENCE SO FAR\nZERO",
+  "sub": "searches for signs of other universes have found nothing so far",
+  "pause": 0.55
+ },
+ {
+  "key": "answer",
+  "say": "So the honest count of universes is one... that we know of.",
+  "screen": "UNIVERSES\n1 …THAT WE KNOW OF",
+  "sub": "",
+  "pause": 0.65
+ },
+ {
+  "key": "share",
+  "say": "Send this to someone who needs to feel small.",
+  "screen": "SEND THIS TO SOMEONE\nWHO NEEDS TO FEEL SMALL",
+  "sub": "",
+  "pause": 0.45
+ },
+ {
+  "key": "poll",
+  "say": "One universe, or many? One word.",
+  "screen": "ONE OR MANY?",
+  "sub": "comment one word",
+  "pause": 0.0
+ }
+]

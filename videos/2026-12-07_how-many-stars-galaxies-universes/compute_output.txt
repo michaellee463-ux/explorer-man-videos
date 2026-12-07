@@ -1,0 +1,40 @@
+== 1. Counting at one per second ==
+naked-eye stars above you at once (S&T, Yale BSC half-sky): 4,548 s = 75.8 min = 1.26 h
+naked-eye stars, whole sky (Yale BSC to mag 6.5): 9,096 s = 151.6 min = 2.53 h
+Milky Way low estimate: 1e+11 s = 3,169 years = 2.3e-07 x the age of the universe
+Milky Way high estimate: 4e+11 s = 12,675 years = 9.18e-07 x the age of the universe
+galaxies, low (Hubble-era ~100 bn): 1e+11 s = 3,169 years = 2.3e-07 x the age of the universe
+galaxies ~200 bn: 2e+11 s = 6,338 years = 4.59e-07 x the age of the universe
+galaxies 2 trillion (Conselice 2016): 2e+12 s = 63,376 years = 4.59e-06 x the age of the universe
+stars in the observable universe, ESA low 1e22: 1e+22 s = 316,880,878,140,290 years = 2.3e+04 x the age of the universe
+stars, NASA 'up to one septillion' 1e24: 1e+24 s = 31,688,087,814,028,948 years = 2.3e+06 x the age of the universe
+
+== 2. Gaia DR4 share of the Milky Way's stars ==
+2,000,033,276 / 1e+11 = 2.00 %  (unmapped: 98.00 %)
+2,000,033,276 / 2e+11 = 1.00 %  (unmapped: 99.00 %)
+2,000,033,276 / 4e+11 = 0.50 %  (unmapped: 99.50 %)
+ESA factsheet / DLR: 'about 1 percent' (i.e. ~200 bn stars assumed) -> script says 'roughly one percent'
+1-in-100 grid: 1 lit square of 100 = 1.00 %
+
+== 3. Hubble Ultra Deep Field ==
+whole sky = 41,252.96 deg^2 = 148,510,660 arcmin^2
+sky / HUDF area = 13,500,969 patches  (about 13.5 million)
+10,000 galaxies x that = 1.35e+11 galaxies  (within the 100-200 billion classic range)
+sqrt(11 arcmin^2) = 3.32 arcmin a side
+HUDF side / Moon diameter (29.4'): 0.113  (NASA/ESA: 'one-tenth the diameter of the full Moon')
+HUDF side / Moon diameter (31.1'): 0.107  (NASA/ESA: 'one-tenth the diameter of the full Moon')
+HUDF side / Moon diameter (33.5'): 0.099  (NASA/ESA: 'one-tenth the diameter of the full Moon')
+Drawn to scale in the video: square side = 0.107 x Moon diameter (mean Moon 31.1')
+
+== 4. Galaxy-count range ==
+2 trillion / 200 billion = 10x   (NASA 2016: 'at least 10 times more')
+Conselice et al. 2016: 2.0 (+0.7 / -0.6) x 10^12 -> 1.4e+12 to 2.7e+12
+
+== 5. Total stars (ESA's simple estimate) ==
+1e11 stars per galaxy x 1e11 galaxies = 1e+22;  x 1e12 galaxies = 1e+23
+ESA: 10^22 to 10^24;  NASA: 'up to one septillion' = 10^24 = 1 followed by 24 zeros: 1,000,000,000,000,000,000,000,000
+digits in 10^24: 25 (a 1 and 24 zeros)
+
+== 6. Ladder ratios (for the on-screen strip) ==
+Milky Way stars / naked-eye stars at once: 21,987,687x to 87,950,748x
+septillion / Milky Way: 2.5e+12 to 1e+13
