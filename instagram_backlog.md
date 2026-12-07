@@ -12,3 +12,4 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-05 | videos/2026-12-05_light-year-one-mile | If the Sun Were 1 Inch Away, a Light-Year Would Be About a MILE 🤯📏 |
 | 2026-12-06 | videos/archive/02_ocean_depth.mp4 | How Deep Does the Ocean ACTUALLY Go? 🌊 (catch-up, scheduled 11:00 ET) |
 | 2026-12-06 | videos/2026-12-06_fall-into-the-sun | If Earth Stopped Orbiting, How Long Until We Hit the Sun? ☀️🌍 (new video, 16:00 ET) |
+| 2026-12-07 | videos/2026-12-07_how-many-stars-galaxies-universes | How Many Stars, Galaxies… and UNIVERSES Are There? 🌌🤯 (new video, 16:00 ET; Metricool 457496370) |
