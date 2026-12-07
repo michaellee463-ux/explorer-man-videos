@@ -4,9 +4,9 @@
 How Many Stars, Galaxies… and UNIVERSES Are There? 🌌🤯
 
 ## YouTube description
-Every dot in a Hubble deep field is an entire galaxy. So how many stars, galaxies… and universes are there?
+Almost every dot in a Hubble deep field is an entire galaxy. So how many stars, galaxies… and universes are there?
 
-On a dark night your eyes can see a few thousand stars: about 9,000 over the whole sky, about half above you at once. The Milky Way holds an estimated 100 to 400 billion. Count one every second and 100 billion alone would take over 3,000 years. Nobody knows the exact number, because we live inside the galaxy: it is estimated from the galaxy's mass, not counted. ESA's Gaia mission released its biggest star map yet on December 2, 2026 (Data Release 4): about 2 billion stars, roughly 1% of the galaxy.
+On a dark night your eyes can see a few thousand stars: about 9,000 over the whole sky, about half above you at once. The Milky Way holds an estimated 100 to 400 billion. Count one every second and 100 billion alone would take over 3,000 years. Nobody knows the exact number, because we live inside the galaxy: it is estimated from the galaxy's mass, not counted. ESA's Gaia mission released its biggest star map yet on December 2, 2026 (Data Release 4): about 2 billion stars, roughly 1% of the galaxy. (The full release lists about 2.8 billion stars and other objects in all; the main catalogue is about 2 billion.)
 
 Zoom out. In the Hubble Ultra Deep Field, a patch of sky about one-tenth the width of the full Moon, Hubble found about 10,000 galaxies. Scale that up to the whole sky and you get 100 to 200 billion galaxies. A 2016 study (Conselice and colleagues) put the total at about 2 trillion by adding small, faint galaxies that no telescope can see yet. Astronomers still debate the number: it depends on how small a galaxy you count. All together, NASA says the universe could hold up to a septillion stars, a 1 with 24 zeros (ESA gives 10²² to 10²⁴).
 
