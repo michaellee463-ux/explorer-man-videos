@@ -1,0 +1,21 @@
+GPS diagram (measured in the final video, pixels from the diagram centre):
+  Earth radius 87.5 px (drawn 85) · ISS ring 89.2 px = 1.050 Earth radii (should be 1.064) · GPS ring 353.5 px = 4.159 Earth radii (should be 4.17)
+Time-jump ladder (logarithmic; y = 950 - (log10(seconds) + 8.5) / 22.8 * 710 px, i.e. 31.14 px per factor of ten):
+  rung PASSENGER JET, 1971                       5.9e-08 s  log10  -7.23  y =  910.4 px
+  rung 6 MONTHS ON THE SPACE STATION              0.0045 s  log10  -2.35  y =  758.4 px
+  rung RECORD: 1,111 DAYS IN ORBIT                0.0274 s  log10  -1.56  y =  734.0 px
+  rung LHC PROTON, EACH SECOND OF ITS TIME      7.25e+03 s  log10   3.86  y =  565.1 px
+  rung 1 g SHIP TO ANDROMEDA                    7.89e+13 s  log10  13.90  y =  252.5 px
+  tick 1 millionth of a second                     1e-06 s  log10  -6.00  y =  872.1 px
+  tick 1 thousandth of a second                    0.001 s  log10  -3.00  y =  778.7 px
+  tick 1 second                                        1 s  log10   0.00  y =  685.3 px
+  tick 1 hour                                    3.6e+03 s  log10   3.56  y =  574.6 px
+  tick 1 year                                   3.16e+07 s  log10   7.50  y =  451.8 px
+  tick 1,000 years                              3.16e+10 s  log10  10.50  y =  358.4 px
+  tick 1 million years                          3.16e+13 s  log10  13.50  y =  264.9 px
+  gold rung markers found on the axis in the final video at y = 252, 564, 734, 758, 910 px (should match the rung rows above)
+Time-stretch curve (x = 200 + 740 v px, y = 890 - (gamma - 1) / 9 * 560 px):
+  v = 0.500  gamma =  1.155
+  v = 0.900  gamma =  2.294
+  v = 0.990  gamma =  7.089
+  v = 0.995  gamma = 10.013
