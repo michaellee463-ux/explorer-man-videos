@@ -39,7 +39,7 @@ Says: Start with what Einstein discovered. Time doesn't tick at the same rate fo
 
 Phonemes: stˈɑːɹt wɪð wʌt ˈaɪnstaɪn dɪskˈʌvɚd. tˈaɪm dˈʌzənt tˈɪk æt ðə sˈeɪm ɹˈeɪt fɔːɹ ˈɛvɹɪwˌʌn. ɹˈaɪt nˈaʊ, jʊɹ hˈɛd ɪz ˈeɪdʒɪŋ fˈæstɚ ðɐn jʊɹ fˈiːt.
 
-On screen: START HERE: WHAT EINSTEIN DISCOVERED → TIME DOESN'T TICK THE SAME FOR EVERYONE → RIGHT NOW: YOUR HEAD IS AGING FASTER THAN YOUR FEET · clocks: FAR FROM EARTH TICKS FASTER / CLOSE TO EARTH TICKS SLOWER · HEAD: FASTER / FEET: SLOWER · caption: NIST, 2010: a clock raised 33 cm ticked measurably faster · about 90 billionths of a second per 79 years for each foot of height · rates exaggerated
+On screen: START HERE: WHAT EINSTEIN DISCOVERED → SPECIAL + GENERAL RELATIVITY · TIME DOESN'T TICK THE SAME FOR EVERYONE (caption: illustration: gravity drawn as a dent in a grid · tick rates hugely exaggerated) → RIGHT NOW: YOUR HEAD IS AGING FASTER THAN YOUR FEET · clocks: FAR FROM EARTH TICKS FASTER / CLOSE TO EARTH TICKS SLOWER · HEAD: FASTER / FEET: SLOWER · caption: NIST, 2010: a clock raised 33 cm ticked measurably faster · about 90 billionths of a second per 79 years for each foot of height · rates exaggerated
 
 **[0:22.83] two**
 
@@ -55,7 +55,7 @@ Says: In nineteen seventy-one, physicists flew atomic clocks around the world on
 
 Phonemes: ɪn nˈaɪntiːn sˈɛvəntiwˌʌn, fˈɪzɪsˌɪsts flˈuː ɐtˈɑːmɪk klˈɑːks ɚɹˈaʊnd ðə wˈɜːld ˌɔn pˈæsɪndʒɚ dʒˈɛts. ðə klˈɑːks ðæt flˈuː ˈiːst kˈeɪm hˈoʊm fˈɪftinˈaɪn bˈɪliənθs əvə sˈɛkənd bᵻhˈaɪnd.
 
-On screen: 1971 · HAFELE & KEATING · ATOMIC CLOCKS FLY AROUND THE WORLD · EAST → · THE CLOCKS THAT FLEW EAST CAME HOME −59 BILLIONTHS OF A SECOND BEHIND · measured: −59 ± 10 flying east · +273 ± 7 flying west · flight path: illustration, not to scale · caption: Hafele & Keating, Science, 1972: four cesium clocks on scheduled passenger flights, compared with U.S. Naval Observatory clocks
+On screen: 1971 · HAFELE & KEATING · ATOMIC CLOCKS FLY AROUND THE WORLD · EAST → · THE CLOCKS THAT FLEW EAST CAME HOME 59 BILLIONTHS OF A SECOND BEHIND · measured: −59 ± 10 flying east · +273 ± 7 flying west · flight path: illustration, not to scale · caption: Hafele & Keating, Science, 1972: four cesium clocks on scheduled passenger flights, compared with U.S. Naval Observatory clocks
 
 **[0:41.44] gps**
 
@@ -97,7 +97,7 @@ Says: That's tiny. But the faster you go, the bigger the jump. And the top of th
 
 Phonemes: ðæts tˈaɪni. bˌʌt ðə fˈæstɚ juː ɡˈoʊ, ðə bˈɪɡɚ ðə dʒˈʌmp. ænd ðə tˈɑːp ʌv ðɪs lˈædɚ... ɪz mˈɪliənz ʌv jˈɪɹz.
 
-On screen: THAT'S TINY → BUT… THE FASTER YOU GO, THE BIGGER THE JUMP · graph HOW MUCH TIME STRETCHES vs SPEED, AS A SHARE OF LIGHT SPEED (exact curve from special relativity, to scale): 50%: 1.15× · 90%: 2.3× · 99%: 7.1× · ladder: TOP OF THE LADDER: MILLIONS OF YEARS
+On screen: THAT'S TINY → BUT… THE FASTER YOU GO, THE BIGGER THE JUMP · graph: title HOW MUCH TIME STRETCHES · subtitle under it: exact curve from special relativity (to scale) · x-axis label: SPEED, AS A SHARE OF LIGHT SPEED · points 50%: 1.15× · 90%: 2.3× · 99%: 7.1× · ladder: TOP OF THE LADDER: MILLIONS OF YEARS
 
 **[1:23.00] lhc**
 
@@ -129,7 +129,7 @@ Says: Gravity does it too. Near a black hole, time itself runs slow. In twenty e
 
 Phonemes: ɡɹˈævᵻɾi dˈʌz ɪt tˈuː. nˌɪɹ ɐ blˈæk hˈoʊl, tˈaɪm ɪtsˈɛlf ɹˈʌnz slˈoʊ. ɪn twˈɛnti ˈeɪtiːn, ɐstɹˈɑːnəmɚz wˈɑːtʃt ɐ stˈɑːɹ swˈɪŋ pˈæst ðə dʒˈaɪənt blˈæk hˈoʊl æt ðə sˈɛntɚɹ ʌv ˌaʊɚ ɡˈælɐksi... ænd ɪts lˈaɪt wʌz stɹˈɛtʃt, dʒˈʌst æz ˈaɪnstaɪn pɹɪdˈɪktᵻd.
 
-On screen: GRAVITY DOES IT TOO · NEAR A BLACK HOLE, TIME ITSELF RUNS SLOW → 2018 · THE CENTER OF OUR GALAXY · A STAR SWINGS PAST A GIANT BLACK HOLE → 2018 · STAR S2 · ITS LIGHT WAS STRETCHED, JUST AS EINSTEIN PREDICTED · caption: ESO / GRAVITY Collaboration, 2018: gravitational redshift of star S2 near the Milky Way's central black hole · illustration: not to scale, colour change exaggerated
+On screen: GRAVITY DOES IT TOO · NEAR A BLACK HOLE, TIME ITSELF RUNS SLOW → 2018 · THE CENTER OF OUR GALAXY · A STAR SWINGS PAST A GIANT BLACK HOLE → 2018 · STAR S2 · ITS LIGHT WAS STRETCHED, JUST AS EINSTEIN PREDICTED · caption: ESO / GRAVITY Collaboration, 2018: gravitational redshift of star S2 near the Milky Way's central black hole · illustration: not to scale, color change exaggerated
 
 **[2:01.16] fverdict**
 
@@ -219,7 +219,7 @@ Says: In two thousand nine, he even threw a party for time travelers... and sent
 
 Phonemes: ɪn tˈuː θˈaʊzənd nˈaɪn, hiː ˈiːvən θɹˈuː ɐ pˈɑːɹɾi fɔːɹ tˈaɪm tɹˈævəlɚz... ænd sˈɛnt ˈaʊt ðɪ ɪnvɪtˈeɪʃənz ˈæftɚwɚd. nˈoʊbɑːdi kˈeɪm.
 
-On screen: 28 JUNE 2009 · CAMBRIDGE · HAWKING'S PARTY FOR TIME TRAVELERS · card (illustration of the invitation, wording paraphrased): YOU ARE INVITED TO A RECEPTION FOR TIME TRAVELERS · Host: Professor Stephen Hawking · 28 June 2009 · University of Cambridge · stamp: INVITATIONS SENT AFTER THE PARTY · GUESTS: 0 · NOBODY CAME · caption: Hawking held the reception in 2009 and only publicised it afterward · sources: Atlas Obscura · Discover Magazine
+On screen: 28 JUNE 2009 · CAMBRIDGE · HAWKING'S PARTY FOR TIME TRAVELERS · card (illustration of the invitation, wording paraphrased): YOU ARE INVITED TO A RECEPTION FOR TIME TRAVELERS · Host: Professor Stephen Hawking · 28 June 2009 · University of Cambridge · stamp: INVITATIONS SENT AFTER THE PARTY · GUESTS: 0 · NOBODY CAME · caption: Hawking held the reception in 2009 and only publicized it afterward · sources: Atlas Obscura · Discover Magazine
 
 **[3:35.46] paradox**
 

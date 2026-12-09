@@ -28,7 +28,7 @@ def sc_bh(t):
             q = pos(_kepler(2 * math.pi * (t - n * 0.05 - tp) / P_, e)); disc(im, q[0], q[1], 7 - n * 0.6, mix((190, 215, 255), (255, 96, 60), wr), a * (0.5 - n * 0.05))
         glow(im, p[0], p[1], 30, mix((170, 205, 255), (255, 80, 50), wr), a)
         text(im, (p[0], p[1] - 46), 'STAR S2', 24, WHITE, BOLD, alpha=a, stroke=3)
-    sub(im, t, t0 + 4.1, t1, "ESO / GRAVITY Collaboration, 2018: gravitational redshift of star S2 near the Milky Way's central black hole · illustration: not to scale, colour change exaggerated")
+    sub(im, t, t0 + 4.1, t1, "ESO / GRAVITY Collaboration, 2018: gravitational redshift of star S2 near the Milky Way's central black hole · illustration: not to scale, color change exaggerated")
     return im
 
 
@@ -271,7 +271,7 @@ def sc_party(t):
     b = ramp(t, t0 + 3.97, t0 + 4.3)
     if b > 0: s_ = sp('stamp', _stamp); z = 1 + 0.5 * (1 - ease(b)); paste_c(im, s_ if b >= 1 else s_.resize((int(s_.width * z), int(s_.height * z)), Image.BILINEAR), 1420, 400, min(1.0, b * 2))
     ptext(im, (1420, 660), 'GUESTS: 0', 160, GOLD, t, t0 + 6.4, maxw=760); text(im, (1420, 790), 'NOBODY CAME', 54, WHITE, alpha=ap(t, t0 + 6.7))
-    sub(im, t, t0 + 0.6, t1, 'Hawking held the reception in 2009 and only publicised it afterward · sources: Atlas Obscura · Discover Magazine')
+    sub(im, t, t0 + 0.6, t1, 'Hawking held the reception in 2009 and only publicized it afterward · sources: Atlas Obscura · Discover Magazine')
     return im
 
 

@@ -4,7 +4,7 @@
 Is Time Travel Possible? ⏳ The Future: PROVEN. The Past: There's a Catch
 
 ## YouTube description
-Is time travel possible? Into the future: yes, and it has already been done. Into the past: Einstein's equations don't forbid it, but there's a catch that changes everything. Here is every known way to travel through time, from proven to maybe impossible, and what physics says in 2026.
+Is time travel possible? Into the future: yes, and it has already been done. Into the past: Einstein's equations don't forbid it, but there's a catch that changes everything. Here are the main known ways to travel through time, from proven to maybe impossible, and what physics says in 2026.
 
 ⏱ CHAPTERS
 0:00 Is time travel possible?
@@ -22,7 +22,7 @@ THE FUTURE (proven and measured)
 • 1971: atomic clocks flown east around the world on passenger jets came home 59 billionths of a second behind (Hafele & Keating; flying west they gained 273).
 • GPS satellite clocks run about 38 millionths of a second fast every day (about −7 from speed, +45 from weaker gravity). Uncorrected, that is about 11 km of error per day in the system's distance measurements (38 millionths of a second × the speed of light), so the satellite clocks are built to cancel it.
 • Six months on the International Space Station: about 0.005 seconds into the future. Record holder Oleg Kononenko, 1,111 days in orbit: about 0.03 seconds (our estimate from the station's speed and altitude: 0.027 s).
-• Protons in the Large Hadron Collider reach 99.999999% of light speed: one second for them is about two hours for us.
+• Protons in the Large Hadron Collider reach 99.999999% of light speed (6.8 TeV, 2022–2026 run; it is now paused for an upgrade): one second for them is about two hours for us.
 • A ship that could keep accelerating at 1 g (speeding up for half the trip, braking for the other half) would reach the Andromeda galaxy, 2.5 million light-years away, in under 30 years of ship time, while 2.5 million years pass on Earth. No known engine can do this.
 • In 2018 astronomers saw the light of the star S2 stretched as it swung past the Milky Way's central black hole, just as Einstein predicted.
 

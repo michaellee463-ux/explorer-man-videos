@@ -19,7 +19,7 @@ for k in range(72):
     if inner > 150:                                                           # lit side only: where brightness falls to half of the disc's value
         e = [r for r in range(70, 100) if lum[r] < inner * 0.5]
         if e: earth.append(e[0] - 0.5)
-Re = float(np.median(earth)); out += ["GPS diagram (measured in the final video, pixels from the diagram centre):",
+Re = float(np.median(earth)); out += ["GPS diagram (measured in the final video, pixels from the diagram center):",
         f"  Earth radius {Re:.1f} px (drawn 85) · ISS ring {np.median(cyan):.1f} px = {np.median(cyan) / 85:.3f} Earth radii (should be 1.064) · GPS ring {np.median(gold):.1f} px = {np.median(gold) / 85:.3f} Earth radii (should be 4.17)"]
 # 2. ladder: where each rung and tick is drawn (pixels) against log10(seconds)
 out += ["Time-jump ladder (logarithmic; y = 950 - (log10(seconds) + 8.5) / 22.8 * 710 px, i.e. 31.14 px per factor of ten):"]

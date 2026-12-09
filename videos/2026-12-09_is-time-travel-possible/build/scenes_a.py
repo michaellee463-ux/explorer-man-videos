@@ -302,7 +302,7 @@ def sc_jets(t):
     text(im, (cx, 930), 'flight path: illustration, not to scale', 22, GREY, SEMI, alpha=a, stroke=3)
     X = 1345
     text(im, (X, 300), 'THE CLOCKS THAT FLEW EAST', 44, CYAN, alpha=ap(t, t0 + 5.8)); text(im, (X, 360), 'CAME HOME', 44, CYAN, alpha=ap(t, t0 + 6.9))
-    ptext(im, (X, 520), '−59', 250, GOLD, t, t0 + 7.7); text(im, (X, 690), 'BILLIONTHS OF A SECOND', fit('BILLIONTHS OF A SECOND', 60, 900), WHITE, alpha=ap(t, t0 + 8.2))
+    ptext(im, (X, 520), '59', 250, GOLD, t, t0 + 7.7); text(im, (X, 690), 'BILLIONTHS OF A SECOND', fit('BILLIONTHS OF A SECOND', 60, 900), WHITE, alpha=ap(t, t0 + 8.2))
     text(im, (X, 770), 'BEHIND', 60, WHITE, alpha=ap(t, t0 + 9.4))
     text(im, (X, 870), 'measured: −59 ± 10 flying east · +273 ± 7 flying west', 28, GREY, SEMI, alpha=ap(t, t0 + 8.6), stroke=3)
     sub(im, t, t0 + 0.6, t1, 'Hafele & Keating, Science, 1972: four cesium clocks on scheduled passenger flights, compared with U.S. Naval Observatory clocks')
@@ -373,12 +373,12 @@ def sc_tease2(t):
         x = ox + wx * v; line_a(im, [(x, oy), (x, oy + 12)], GREY, 3); text(im, (x, oy + 34), lab, 24, GREY, BOLD, stroke=0)
     line_a(im, [(ox, oy), (ox + wx + 10, oy)], GREY, 3); line_a(im, [(ox, oy), (ox, oy - hy - 16)], GREY, 3)
     text(im, (ox + wx / 2, oy + 72), 'SPEED, AS A SHARE OF LIGHT SPEED', 24, GREY, BOLD, stroke=0); text(im, (ox + 10, 268), 'HOW MUCH TIME STRETCHES', 28, CYAN, BOLD, 'lm', stroke=0)
+    text(im, (ox + 10, 300), 'exact curve from special relativity (to scale)', 20, DIM, SEMI, 'lm', stroke=0)        # subtitle under the chart title (it used to sit on top of the x-axis label)
     u = eramp(t, t0 + 1.1, t0 + 3.9); vmax = 0.995 * (1 - (1 - u) ** 2.2)
     if vmax > 0.002:
         n = max(2, int(220 * vmax)); line_a(im, [gp(vmax * i / n) for i in range(n + 1)], GOLD, 6); p = gp(vmax); glow(im, p[0], p[1], 24, GOLD)
     for v, lab, dx, dy in ((0.5, '50%: 1.15×', 0, -34), (0.9, '90%: 2.3×', -96, -24), (0.99, '99%: 7.1×', -112, -8)):
         if vmax >= v: p = gp(v); disc(im, p[0], p[1], 9, WHITE); text(im, (p[0] + dx, p[1] + dy), lab, 26, WHITE, BOLD, stroke=3)
-    text(im, (ox + wx / 2, 962), 'exact curve from special relativity (to scale)', 20, DIM, SEMI, stroke=0)
     return im
 
 

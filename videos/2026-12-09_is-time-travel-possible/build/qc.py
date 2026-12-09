@@ -26,7 +26,7 @@ Result: {'PASS' if ok else 'CHECK'}
 | Check | Result |
 |---|---|
 | Resolution | {v['width']}x{v['height']} (16:9), {v['codec_name']} {v.get('profile', '')}, {v['pix_fmt']}, {v['r_frame_rate']} fps |
-| Colour tags | matrix {v.get('color_space')}, primaries {v.get('color_primaries')}, transfer {v.get('color_transfer')}, range {v.get('color_range')} |
+| Color tags | matrix {v.get('color_space')}, primaries {v.get('color_primaries')}, transfer {v.get('color_transfer')}, range {v.get('color_range')} |
 | Length | {dur:.2f} s = {int(dur // 60)}:{dur % 60:05.2f} (long-form target 3 to 6 minutes) |
 | File size | {os.path.getsize(MP4) / 1e6:.1f} MB (GitHub limit 100 MB) |
 | Audio | {a['codec_name']} {a['sample_rate']} Hz, {a['channels']} ch; loudness {I}; true peak {P} |
@@ -35,10 +35,12 @@ Result: {'PASS' if ok else 'CHECK'}
 | Last frame | mean brightness {np.asarray(fl).mean():.1f} / 255 |
 | Voice | Kokoro am_puck only (model files from the kokoro-onnx GitHub release), speed 1.02, first word at {B.T0[0] + B.AUD[0]['head_q']:.2f} s |
 | Narration cut-off check | {summ} (details: voice_check.txt) |
-| Sound effects | {'; '.join(mi['sound_effects'])} at {mi['impact_at']:.2f} s. Whoosh / swoosh / swish / riser / transition effects: {mi['whoosh_or_transition_effects']} (the mix is built in audio.py from three things only: the narration clips, a synthesised drone bed and that one impact) |
-| Music bed | synthesised drone, {mi['bed_to_voice_rms_db']:.1f} dB below the voice (RMS) |
+| Sound effects | {'; '.join(mi['sound_effects'])} at {mi['impact_at']:.2f} s. Whoosh / swoosh / swish / riser / transition effects: {mi['whoosh_or_transition_effects']} (the mix is built in audio.py from three things only: the narration clips, a synthesized drone bed and that one impact) |
+| Music bed | synthesized drone, {mi['bed_to_voice_rms_db']:.1f} dB below the voice (RMS) |
 """
 rep += open(os.path.join(B.HERE, 'qc_selfcheck.md')).read()
+fx = os.path.join(B.HERE, 'qc_stepc.md')
+if os.path.exists(fx): rep += '\n' + open(fx).read()          # step C: fixes after the independent fact-check
 sc = os.path.join(B.HERE, '..', 'scale_check.txt')
 if os.path.exists(sc): rep += '\n## scale_check.txt\n\n```\n' + open(sc).read() + '```\n'
 open(os.path.join(B.HERE, '..', 'qc_report.md'), 'w').write(rep); print(rep[:400])
