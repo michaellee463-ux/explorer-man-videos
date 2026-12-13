@@ -16,3 +16,4 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-07 | videos/archive/03_sun_scale.mp4 | How Big Is the Sun, Really? ☀️ (catch-up, scheduled 11:00 ET; Metricool 457501089) |
 | 2026-12-09 | videos/2026-12-09_is-time-travel-possible | Is Time Travel Possible? ⏳ The Future: PROVEN. The Past: There's a Catch (new video, 16:00 ET; Metricool 460671702) |
 | 2026-12-09 | videos/archive/04_billion_seconds.mp4 | How Long Is 1 BILLION Seconds? 🤯 (catch-up, scheduled 11:00 ET; Metricool 460679891) |
+| 2026-12-13 | videos/archive/05_powers_of_ten.mp4 | Powers of Ten: The ENTIRE Scale of the Universe (catch-up, long-form 4:40, scheduled 11:00 ET) |
