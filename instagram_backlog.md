@@ -17,4 +17,4 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-09 | videos/2026-12-09_is-time-travel-possible | Is Time Travel Possible? ⏳ The Future: PROVEN. The Past: There's a Catch (new video, 16:00 ET; Metricool 460671702) |
 | 2026-12-09 | videos/archive/04_billion_seconds.mp4 | How Long Is 1 BILLION Seconds? 🤯 (catch-up, scheduled 11:00 ET; Metricool 460679891) |
 | 2026-12-13 | videos/archive/05_powers_of_ten.mp4 | Powers of Ten: The ENTIRE Scale of the Universe (catch-up, long-form 4:40, scheduled 11:00 ET; Metricool 466141707) |
-| 2026-12-14 | videos/archive/06_deck_of_cards.mp4 | Why Every Shuffle of a Deck of Cards Is Brand New (52! Explained) (catch-up, long-form 5:02, scheduled 11:00 ET) |
+| 2026-12-14 | videos/archive/06_deck_of_cards.mp4 | Why Every Shuffle of a Deck of Cards Is Brand New (52! Explained) (catch-up, long-form 5:02, scheduled 11:00 ET; Metricool 467527948) |
