@@ -20,3 +20,4 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-14 | videos/archive/06_deck_of_cards.mp4 | Why Every Shuffle of a Deck of Cards Is Brand New (52! Explained) (catch-up, long-form 5:02, scheduled 11:00 ET; Metricool 467527948) |
 | 2026-12-15 | videos/archive/whatif_moon.mp4 | What If the Moon Was as Close as the Space Station? 🌕 (catch-up, 0:56, scheduled 11:00 ET; Metricool 469304179) |
 | 2026-12-16 | videos/archive/whatif_spin.mp4 | What If Earth Stopped Spinning… Forever? 🌍 (catch-up, 0:59, scheduled 11:00 ET; Metricool 471004802) |
+| 2026-12-17 | videos/archive/whatif_trench.mp4 | What If You Fell Into the Mariana Trench? 🌊 (catch-up, 1:01, scheduled 11:00 ET) |
