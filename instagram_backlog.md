@@ -21,4 +21,4 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-15 | videos/archive/whatif_moon.mp4 | What If the Moon Was as Close as the Space Station? 🌕 (catch-up, 0:56, scheduled 11:00 ET; Metricool 469304179) |
 | 2026-12-16 | videos/archive/whatif_spin.mp4 | What If Earth Stopped Spinning… Forever? 🌍 (catch-up, 0:59, scheduled 11:00 ET; Metricool 471004802) |
 | 2026-12-17 | videos/archive/whatif_trench.mp4 | What If You Fell Into the Mariana Trench? 🌊 (catch-up, 1:01, scheduled 11:00 ET; Metricool 472683272) |
-| 2026-12-18 | videos/archive/whatif_betel.mp4 | What If Betelgeuse Replaced the Sun? ☀️💥 (catch-up, 0:59, scheduled 11:00 ET) |
+| 2026-12-18 | videos/archive/whatif_betel.mp4 | What If Betelgeuse Replaced the Sun? ☀️💥 (catch-up, 0:59, scheduled 11:00 ET; Metricool 474335231) |
