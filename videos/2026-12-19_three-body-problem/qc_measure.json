@@ -1,0 +1,186 @@
+{
+ "file": {
+  "path": "/home/user/explorer-man-videos/videos/2026-12-19_three-body-problem/three-body-problem.mp4",
+  "bytes": 47043795,
+  "duration_s": 66.5,
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "frames": 1995,
+  "vcodec": "h264",
+  "profile": "High",
+  "pix_fmt": "yuv420p",
+  "color": [
+   "bt709",
+   "bt709",
+   "bt709",
+   "tv"
+  ],
+  "video_duration_s": 66.5,
+  "acodec": "aac",
+  "audio_rate": "48000",
+  "audio_channels": 2,
+  "audio_duration_s": 66.5,
+  "video_bitrate_kbps": 5457
+ },
+ "frame0": {
+  "mean_luma": 50.77797317504883,
+  "text_block_bright_pixels": 94872
+ },
+ "loop": {
+  "mean_abs_diff_last_vs_first_all": 14.111966133117676,
+  "mean_abs_diff_picture_area": 5.186847686767578,
+  "mean_abs_diff_consecutive_frames_0_1": 4.5323991775512695
+ },
+ "audio": {
+  "integrated_lufs": -16.0,
+  "loudness_range_lu": 4.6,
+  "true_peak_dbfs": -2.0,
+  "max_share_of_energy_above_4kHz_in_any_half_second": 9.08372564273443e-06,
+  "loudest_half_second_starts_s": 52.0,
+  "loudest_half_second_rms_dbfs": -8.261138185236227,
+  "quietest_half_second_rms_dbfs": -26.224501194459346,
+  "longest_run_of_rising_spectral_centroid_steps": 3,
+  "synth_counts": {
+   "bells_single": 17,
+   "bells_two_body": 4,
+   "bells_figure_eight": 8,
+   "bells_copies": 2301,
+   "impacts": 1,
+   "whoosh_or_riser_or_transition_effects": 0
+  },
+  "spectral_centroid_hz_min_max": [
+   56.58528980251865,
+   810.5318462855892
+  ]
+ },
+ "render": {
+  "frames_rendered": 1995,
+  "frames_expected": 1995,
+  "camera_maths_vs_blender_max_px": 0.0010808426090989087
+ },
+ "text": {
+  "widest_headline_px": 988.53125,
+  "widest_small_print_px": 967.484375,
+  "smallest_small_print_font_px": 25,
+  "smallest_headline_font_px": 78,
+  "cards": [
+   {
+    "t0": 0.0,
+    "t1": 3.4,
+    "seconds": 3.4,
+    "words": 14
+   },
+   {
+    "t0": 3.4,
+    "t1": 8.0,
+    "seconds": 4.6,
+    "words": 12
+   },
+   {
+    "t0": 8.0,
+    "t1": 11.4,
+    "seconds": 3.4,
+    "words": 10
+   },
+   {
+    "t0": 11.4,
+    "t1": 15.2,
+    "seconds": 3.8,
+    "words": 9
+   },
+   {
+    "t0": 15.2,
+    "t1": 19.0,
+    "seconds": 3.8,
+    "words": 7
+   },
+   {
+    "t0": 19.0,
+    "t1": 23.4,
+    "seconds": 4.4,
+    "words": 6
+   },
+   {
+    "t0": 23.4,
+    "t1": 27.5,
+    "seconds": 4.1,
+    "words": 10
+   },
+   {
+    "t0": 27.5,
+    "t1": 30.9,
+    "seconds": 3.4,
+    "words": 6
+   },
+   {
+    "t0": 30.9,
+    "t1": 34.2,
+    "seconds": 3.3,
+    "words": 10
+   },
+   {
+    "t0": 34.2,
+    "t1": 37.0,
+    "seconds": 2.8,
+    "words": 8
+   },
+   {
+    "t0": 37.0,
+    "t1": 39.4,
+    "seconds": 2.4,
+    "words": 8
+   },
+   {
+    "t0": 39.4,
+    "t1": 43.4,
+    "seconds": 4.0,
+    "words": 14
+   },
+   {
+    "t0": 43.4,
+    "t1": 47.5,
+    "seconds": 4.1,
+    "words": 5
+   },
+   {
+    "t0": 47.5,
+    "t1": 52.0,
+    "seconds": 4.5,
+    "words": 6
+   },
+   {
+    "t0": 52.0,
+    "t1": 56.2,
+    "seconds": 4.2,
+    "words": 7
+   },
+   {
+    "t0": 56.2,
+    "t1": 59.6,
+    "seconds": 3.4,
+    "words": 7
+   },
+   {
+    "t0": 59.6,
+    "t1": 62.5,
+    "seconds": 2.9,
+    "words": 8
+   },
+   {
+    "t0": 62.5,
+    "t1": 66.5,
+    "seconds": 4.0,
+    "words": 12
+   }
+  ]
+ },
+ "thumbnail": {
+  "size": [
+   1080,
+   1920
+  ],
+  "format": "JPEG",
+  "bytes": 308558
+ }
+}
