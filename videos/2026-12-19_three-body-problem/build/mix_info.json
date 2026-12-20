@@ -1,0 +1,24 @@
+{
+ "sample_rate": 48000,
+ "seconds": 66.5,
+ "layers": [
+  "pad (4 slow chords, cyclic)",
+  "bells placed by the simulation at close passes",
+  "reverb on the bells",
+  "one low impact at the reveal"
+ ],
+ "counts": {
+  "bells_single": 17,
+  "bells_two_body": 4,
+  "bells_figure_eight": 8,
+  "bells_copies": 2301,
+  "impacts": 1,
+  "whoosh_or_riser_or_transition_effects": 0
+ },
+ "impact_time_s": 52.0,
+ "single_run_close_passes": 49,
+ "gain_db": -1.0,
+ "integrated_lufs": -16.0,
+ "true_peak_dbtp": -2.0,
+ "loudness_range_lu": 4.7
+}

@@ -1,0 +1,17 @@
+basketball diameter = 23.85 cm (9.39 in)
+scale: 1 km on Earth = 0.01872 mm on the ball; 1 mm on ball = 53.4 km; ratio 1:53,423,427
+Everest 8.849 km                 -> 0.166 mm
+Challenger Deep 10.935 km        -> 0.205 mm
+average ocean depth 3.682 km     -> 0.069 mm
+jet cruise 35,000 ft             -> 0.200 mm
+half the air below 5.5 km        -> 0.103 mm
+90% of air below 16 km           -> 0.299 mm
+Karman line 100 km               -> 1.872 mm
+std atmosphere: p(5.5 km)/p0 = 0.498 (mass above); p(16 km)/p0 = 0.102
+=> below 5.5 km: 50.2%; below 16 km: 89.8%
+half-air layer 0.103 mm vs copy paper (0.05, 0.1) mm; ocean 0.069 mm vs hair (0.017, 0.18) (typical ~0.07-0.1)
+Everest 0.166 mm vs 2 sheets 0.10-0.20 mm
+space 1.87 mm vs US nickel 1.95 mm thick -> thinner: True
+Earth diameter / Karman height = 127x
+ISS at 400 km -> 7.49 mm (< 10 mm: True)
+ISS at 420 km -> 7.86 mm (< 10 mm: True)

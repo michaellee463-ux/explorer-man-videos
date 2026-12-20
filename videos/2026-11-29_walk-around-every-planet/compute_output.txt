@@ -1,0 +1,15 @@
+check JPL vs NSSDC diam: {'Mercury': 2.1, 'Venus': -0.4, 'Earth': 0.3, 'Mars': 0.4, 'Jupiter': 0, 'Saturn': 0, 'Uranus': 0, 'Neptune': 0, 'Pluto': 0.6}
+Moon     circ       10,917 km         6,784 mi       2,183 h       91.0 d      3.0 mo    0.25 yr
+Pluto    circ        7,464 km         4,638 mi       1,493 h       62.2 d      2.0 mo    0.17 yr
+Mercury  circ       15,328 km         9,524 mi       3,066 h      127.7 d      4.2 mo    0.35 yr
+Mars     circ       21,338 km        13,259 mi       4,268 h      177.8 d      5.8 mo    0.49 yr
+Venus    circ       38,026 km        23,628 mi       7,605 h      316.9 d     10.4 mo    0.87 yr
+Earth    circ       40,074 km        24,901 mi       8,015 h      334.0 d     11.0 mo    0.91 yr
+Neptune  circ      155,597 km        96,683 mi      31,119 h    1,296.6 d     42.6 mo    3.55 yr
+Uranus   circ      160,592 km        99,787 mi      32,118 h    1,338.3 d     44.0 mo    3.66 yr
+Saturn   circ      378,675 km       235,298 mi      75,735 h    3,155.6 d    103.7 mo    8.64 yr
+Jupiter  circ      449,197 km       279,118 mi      89,839 h    3,743.3 d    123.0 mo   10.25 yr
+Sun      circ    4,373,097 km     2,717,316 mi     874,619 h   36,442.5 d   1197.2 mo   99.77 yr
+light around Sun s: 14.587081352783704  light laps of Earth per s: 7.480942551327912
+Sun circ / Earth circ: 109.12511759172153
+Sun walk yrs at 4.8 km/h(3mph): 103.32856075596438

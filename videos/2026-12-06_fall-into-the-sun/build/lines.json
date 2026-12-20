@@ -1,0 +1,191 @@
+[
+ {
+  "key": "hook",
+  "say": "How long would Earth take to fall into the Sun?",
+  "screen": "ORBIT SPEED ≈67,000 MPH → 0\nDAYS UNTIL IMPACT: ?",
+  "sub": "thought experiment · Earth alone stops orbiting",
+  "pause": 0.55
+ },
+ {
+  "key": "falling",
+  "say": "It's falling right now. It just keeps missing.",
+  "screen": "ALWAYS FALLING\nALWAYS MISSING",
+  "sub": "an orbit is a fall that keeps missing",
+  "pause": 0.3
+ },
+ {
+  "key": "sideways",
+  "say": "Because it moves sideways at about sixty-seven thousand miles an hour.",
+  "screen": "SIDEWAYS AT\n≈67,000 MPH",
+  "sub": "about 30 km every second, almost entirely sideways",
+  "pause": 0.35
+ },
+ {
+  "key": "stop",
+  "say": "So imagine Earth stops dead.",
+  "screen": "THOUGHT EXPERIMENT\nEARTH STOPS DEAD",
+  "sub": "only Earth stops · now nothing makes it miss",
+  "pause": 0.35
+ },
+ {
+  "key": "day1",
+  "say": "Day one: it falls less than twice its own width.",
+  "screen": "DAY 1\nUNDER 2 EARTH-WIDTHS",
+  "sub": "about 22,000 km · Earth is 12,742 km wide",
+  "pause": 0.35
+ },
+ {
+  "key": "ladder",
+  "say": "Now stop another planet instead.",
+  "screen": "ANOTHER PLANET\nSTOPS DEAD",
+  "sub": "one at a time, each from its average distance",
+  "pause": 0.3
+ },
+ {
+  "key": "mercury",
+  "say": "Mercury... about fifteen and a half days.",
+  "screen": "MERCURY\n≈15½ DAYS",
+  "sub": "fall time from rest to the Sun's surface",
+  "pause": 0.3
+ },
+ {
+  "key": "venus",
+  "say": "Venus... almost forty.",
+  "screen": "VENUS\n≈40 DAYS",
+  "sub": "",
+  "pause": 0.3
+ },
+ {
+  "key": "earthlock",
+  "say": "Earth... guess now.",
+  "screen": "EARTH\n?",
+  "sub": "guess now: days, months or years?",
+  "pause": 0.3
+ },
+ {
+  "key": "mars",
+  "say": "Mars... around four months.",
+  "screen": "MARS\n≈4 MONTHS",
+  "sub": "about 121 days",
+  "pause": 0.3
+ },
+ {
+  "key": "jupiter",
+  "say": "Jupiter... about two years.",
+  "screen": "JUPITER\n≈2.1 YEARS",
+  "sub": "",
+  "pause": 0.3
+ },
+ {
+  "key": "saturn",
+  "say": "Saturn... over five.",
+  "screen": "SATURN\n≈5.2 YEARS",
+  "sub": "",
+  "pause": 0.3
+ },
+ {
+  "key": "neptune",
+  "say": "Neptune... about twenty-nine years.",
+  "screen": "NEPTUNE\n≈29 YEARS",
+  "sub": "",
+  "pause": 0.4
+ },
+ {
+  "key": "tease",
+  "say": "Earth's number is next... and why the Sun is surprisingly hard to reach.",
+  "screen": "EARTH'S NUMBER\nIS NEXT",
+  "sub": "plus why the Sun is surprisingly hard to reach",
+  "pause": 0.4
+ },
+ {
+  "key": "earthfall",
+  "say": "Watch Earth fall.",
+  "screen": "WATCH EARTH FALL",
+  "sub": "time-lapse · distances to scale, planet dots enlarged",
+  "pause": 0.3
+ },
+ {
+  "key": "venuscross",
+  "say": "Around day forty-one, it crosses Venus's orbit.",
+  "screen": "≈DAY 41\nVENUS'S ORBIT",
+  "sub": "it crosses the orbit, not the planet",
+  "pause": 0.3
+ },
+ {
+  "key": "halfway",
+  "say": "Halfway... not until about day fifty-three.",
+  "screen": "≈DAY 53\nONLY HALFWAY",
+  "sub": "half the distance to the Sun still to go",
+  "pause": 0.35
+ },
+ {
+  "key": "mercurycross",
+  "say": "Day fifty-seven: Mercury's orbit. Almost seven times the sunlight.",
+  "screen": "DAY 57\n≈6.7× THE SUNLIGHT",
+  "sub": "crossing Mercury's orbit · almost 7 times as strong",
+  "pause": 0.35
+ },
+ {
+  "key": "lastday",
+  "say": "One day left: the Sun looks more than nine times as wide.",
+  "screen": "24H LEFT\nSUN ≈5° WIDE",
+  "sub": "more than 9 times its width in today's sky",
+  "pause": 0.35
+ },
+ {
+  "key": "lasthour",
+  "say": "One hour left: it spans a fifth of the sky.",
+  "screen": "1H LEFT\nSUN ≈36° WIDE",
+  "sub": "a fifth of the sky, horizon to horizon",
+  "pause": 0.4
+ },
+ {
+  "key": "reveal",
+  "say": "Impact... after about sixty-five days.",
+  "screen": "DAYS UNTIL IMPACT\n≈65",
+  "sub": "64.56 days · just over 2 months",
+  "pause": 0.6
+ },
+ {
+  "key": "speed",
+  "say": "At about one point four million miles an hour.",
+  "screen": "IMPACT SPEED\n≈1.4 MILLION MPH",
+  "sub": "about 616 km/s at the Sun's visible surface",
+  "pause": 0.4
+ },
+ {
+  "key": "cancel",
+  "say": "But canceling that sideways speed is the hard part.",
+  "screen": "CANCEL MOST OF\n≈67,000 MPH",
+  "sub": "a rocket leaves Earth already moving sideways that fast",
+  "pause": 0.35
+ },
+ {
+  "key": "nasa",
+  "say": "NASA says reaching the Sun takes fifty-five times more energy than reaching Mars.",
+  "screen": "NASA\n55× MORE ENERGY",
+  "sub": "to go to the Sun than to Mars",
+  "pause": 0.4
+ },
+ {
+  "key": "share",
+  "say": "Send this to someone who thinks we could just throw our trash into the Sun.",
+  "screen": "SEND THIS\nTO THAT FRIEND",
+  "sub": "the one who'd throw our trash into the Sun",
+  "pause": 0.35
+ },
+ {
+  "key": "ask",
+  "say": "Your guess: days, months, or years?",
+  "screen": "YOUR GUESS?\nDAYS · MONTHS · YEARS",
+  "sub": "comment one word",
+  "pause": 0.3
+ },
+ {
+  "key": "loop",
+  "say": "Now ask a friend...",
+  "screen": "YOUR GUESS?\nDAYS · MONTHS · YEARS",
+  "sub": "comment one word",
+  "pause": 0.15
+ }
+]

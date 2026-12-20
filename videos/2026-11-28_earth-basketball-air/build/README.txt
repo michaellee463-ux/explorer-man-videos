@@ -1,0 +1,1 @@
+Needs countries.geojson + states.geojson from ../../2026-11-27_moon-narrower-than-usa/build/ (not duplicated). Run: python3 tts.py; python3 audio.py; python3 render.py video 0 N seg.mp4; python3 thumb.py

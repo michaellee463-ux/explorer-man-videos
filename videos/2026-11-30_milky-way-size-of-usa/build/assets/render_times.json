@@ -1,0 +1,22 @@
+{
+ "earth": {
+  "bake_s": 37.1,
+  "frames_rendered": 1,
+  "first_frame_s": 21.82,
+  "avg_frame_s": 21.82,
+  "total_s": 26.4,
+  "samples": 8,
+  "denoised": true
+ },
+ "sun": {
+  "frames_rendered": 1,
+  "first_frame_s": 10.48,
+  "avg_frame_s": 10.48,
+  "total_s": 13.6,
+  "samples": 6,
+  "denoised": false
+ },
+ "_total_s": 77.1,
+ "_last_run_s": 77.2,
+ "_note": "per asset: bake_s = one-off procedural bake (cold cache), total_s = scene build + all frames; _total_s = sum over the assets listed (a full cold run)"
+}

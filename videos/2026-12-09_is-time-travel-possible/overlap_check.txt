@@ -1,0 +1,6 @@
+Text overprint check: 26 scenes + HUD, sampled every 0.2 s (1488 scene-times, 17534 text draws recorded).
+Flag = two different text items both at alpha >= 0.6 whose ink boxes overlap by >= 20% of the smaller box.
+Standing overprints (lasting 0.5 s or longer): 0
+Brief hand-overs (shorter than 0.5 s: one text fading out while its replacement pops in): 1
+  scene sc_verdict  269.16-269.36 s  overlap 61%:  '?' (1064, 646, 1136, 735)  x  'NOBODY KNOWS' (1010, 663, 1623, 717)
+RESULT: PASS

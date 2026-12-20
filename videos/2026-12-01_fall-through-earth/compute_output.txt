@@ -1,0 +1,17 @@
+diameter (mean) = 12,742 km
+uniform: fall time 42.20 min = 42 min 12 s; peak speed 7.91 km/s = 28,460 km/h = 17,684 mph
+orbit skimming surface: period 84.4 min, half = 42.2 min (equals uniform fall time)
+constant g: fall time 37.99 min = 37 min 59 s; peak speed 11.18 km/s
+PREM total mass 5.9732e+24 kg (real 5.972e24); surface g 9.821 m/s^2
+PREM max g 10.69 m/s^2 = 1.088 x surface, at r = 3480 km (depth 2891 km; core-mantle boundary at 2,891 km depth)
+PREM peak speed at centre 9.92 km/s = 35,707 km/h = 22,187 mph
+PREM speed at core-mantle boundary 7.62 km/s; time to CMB: 12.7 min
+PREM fall time surface->centre 19.09 min; through 38.18 min = 38 min 11 s (Klotz: 38 min 11 s)
+  depth 1000 km: t=7.5 min v=4.46 km/s g=9.97
+  depth 2000 km: t=10.6 min v=6.31 km/s g=10.00
+  depth 2891 km: t=12.7 min v=7.62 km/s g=10.69
+  depth 5150 km: t=17.0 min v=9.64 km/s g=4.40
+there and back (one full swing) 76 min
+Kola 12.262 km / 12,742 km = 0.10% of the way through
+ISS orbital speed ~7.66 km/s (NASA ~17,500 mph=7.82 km/s): PREM peak / ISS = 1.29
+average speed through = 20,025 km/h

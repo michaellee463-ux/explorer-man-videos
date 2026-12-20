@@ -1,0 +1,14 @@
+assets/*/
+aud_*.wav
+mix.wav
+mixn.wav
+seg*.mp4
+*.log
+__pycache__/
+p*.mp4
+q*.mp4
+v.mp4
+*.wav
+assets/earth/
+assets/sun/
+assets/*.geojson

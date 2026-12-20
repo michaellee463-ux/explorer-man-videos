@@ -1,0 +1,186 @@
+[
+ {
+  "key": "hook",
+  "say": "If Jupiter were as close as the Moon, it would look about forty times wider than the Moon.",
+  "pause": 0.55,
+  "screen": "IF JUPITER WERE\nAS CLOSE AS THE MOON\n≈40× WIDER",
+  "sub": "than the Moon · both 384,400 km away · sizes to scale",
+  "visual": "FRAME 1, no fade-in: night sky over a dark horizon silhouette. Photoreal 3D Jupiter hangs just above the horizon and fills about 80% of the frame width; right beside its limb sits the dashed MOON circle with the real Moon inside it, drawn at the same scale so it is tiny (about 40 of them fit across Jupiter), with a pointer label MOON. All three text lines are on screen from frame 0 with '≈40× WIDER' the biggest, a small counter chip already reads '≈40× MOON WIDTH', and a pinned tag reads 'sizes to scale with the Moon · landscape, colours, lighting and surface detail: illustration'. While the line is spoken Jupiter turns slowly and copies of the dashed MOON circle step across its face in a row, edge to edge, finishing on the word 'forty'."
+ },
+ {
+  "key": "widest",
+  "say": "And Jupiter isn't even the widest.",
+  "pause": 0.35,
+  "screen": "AND JUPITER ISN'T\nEVEN THE WIDEST",
+  "sub": "one thing on this ladder looks even wider",
+  "visual": "Same shot, new text. Two bracket arrows grow outward from Jupiter's edges and run off both sides of the frame with an 'EVEN WIDER?' tag, and a pinned ladder strip drops in along the edge under a small header 'PICK YOUR MOON': MERCURY · MARS · VENUS · NEPTUNE · URANUS · JUPITER, then two locked rungs marked '?'."
+ },
+ {
+  "key": "rule",
+  "say": "Every other planet, same distance... smallest first.",
+  "pause": 0.4,
+  "screen": "EVERY OTHER PLANET\nSMALLEST FIRST",
+  "sub": "each one placed 384,400 km away, like the Moon · we only compare the view",
+  "visual": "Jupiter swaps out and the camera pushes in smoothly until the dashed MOON circle is large in frame, with the real Moon sitting exactly inside it and a small tag '384,400 km away' under it. The counter snaps to '1× MOON WIDTH' and the first rung of the ladder strip starts to blink."
+ },
+ {
+  "key": "mercury",
+  "say": "Mercury... about one point four Moons wide.",
+  "pause": 0.35,
+  "screen": "MERCURY\n≈1.4 MOONS WIDE",
+  "sub": "Mercury 4,879 km across · the Moon 3,475 km",
+  "visual": "Photoreal Mercury takes the Moon's place right beside the dashed MOON circle, 1.4 times its width. The counter snaps to '≈1.4×' and the MERCURY rung lights up."
+ },
+ {
+  "key": "mars",
+  "say": "Mars... almost two Moons wide.",
+  "pause": 0.35,
+  "screen": "MARS\n≈2 MOONS WIDE",
+  "sub": "6,792 km across",
+  "visual": "Mercury swaps for photoreal Mars, just under twice the width of the MOON circle (1.95 times). Counter '≈2×', MARS rung lit, and the camera eases back a touch to hold both."
+ },
+ {
+  "key": "venus",
+  "say": "Venus... about three and a half.",
+  "pause": 0.35,
+  "screen": "VENUS\n≈3.5 MOONS WIDE",
+  "sub": "12,104 km across",
+  "visual": "Mars swaps for cloud-white Venus at 3.5 times the MOON circle. Counter '≈3.5×', VENUS rung lit, camera eases back again."
+ },
+ {
+  "key": "neptune",
+  "say": "Then it jumps. Neptune... just over fourteen.",
+  "pause": 0.35,
+  "screen": "NEPTUNE\n≈14 MOONS WIDE",
+  "sub": "49,528 km across",
+  "visual": "On 'jumps' the camera pulls back in one smooth move (no sound effect) and the MOON circle shrinks to a small ring as deep-blue Neptune swells in beside it, 14 times its width. The counter snaps from '≈3.5×' to '≈14×' and the NEPTUNE rung lights up."
+ },
+ {
+  "key": "uranus",
+  "say": "Uranus... almost fifteen.",
+  "pause": 0.4,
+  "screen": "URANUS\n≈15 MOONS WIDE",
+  "sub": "51,118 km across · a touch wider than Neptune",
+  "visual": "Neptune swaps for pale-cyan Uranus, a touch wider (14.7 against 14.2 MOON circles), with Neptune's outline left behind for a moment as a thin ghost ring to show the small difference. Counter '≈15×', URANUS rung lit."
+ },
+ {
+  "key": "jupiter",
+  "say": "Then Jupiter... around forty.",
+  "pause": 0.35,
+  "screen": "JUPITER\n≈40 MOONS WIDE",
+  "sub": "142,984 km across",
+  "visual": "The camera pulls back to the frame-1 framing as Jupiter rises over the horizon again, with the MOON circle now a tiny ring beside it. Counter '≈40×', JUPITER rung lit."
+ },
+ {
+  "key": "twofists",
+  "say": "Hold up two fists at arm's length... it would look about that wide.",
+  "pause": 0.4,
+  "screen": "AT ARM'S LENGTH\n≈2 FISTS WIDE",
+  "sub": "≈21° across · one fist at arm's length covers about 10° (rule of thumb, hands vary)",
+  "visual": "Two fist silhouettes (as seen at arm's length) slide in side by side across Jupiter, drawn at the same sky scale as everything else: 10° each against Jupiter's ≈21°, so the pair covers just under its full width. A small 'TRY IT' tag sits by the fists."
+ },
+ {
+  "key": "area",
+  "say": "It would cover about as much sky as sixteen hundred full Moons.",
+  "pause": 0.4,
+  "screen": "ABOUT AS MUCH SKY AS\n1,600 FULL MOONS",
+  "sub": "by area in the sky, not by width",
+  "visual": "The fists clear. A soft highlight sweeps across Jupiter's whole disc, left to right, while a second chip 'FULL MOONS OF SKY (AREA)' steps 400, 800, 1,200, 1,600 and stops on 'OVER 1,600'; one full-Moon disc sits beside it for comparison. No countable grid of Moons is drawn, because this is an area ratio."
+ },
+ {
+  "key": "mass",
+  "say": "And with roughly three hundred eighteen times Earth's mass... we would effectively be its moon.",
+  "pause": 0.4,
+  "screen": "JUPITER ≈ 318× EARTH'S MASS\nWE'D EFFECTIVELY BE ITS MOON",
+  "sub": "the pair's balance point would sit about 1,200 km from Jupiter's centre, deep inside it",
+  "visual": "A small inset diagram slides in over the sky, tagged 'distance and Jupiter to scale · Earth is a marker': Jupiter on one side, an EARTH marker 384,400 km away on the other, and a cross at the pair's balance point, labelled '≈1,200 km from the centre' (at this size it lands on Jupiter's centre). On 'its moon' the EARTH marker starts to circle Jupiter and the inset label flips from 'OUR MOON?' to 'WE'D BE ITS MOON'."
+ },
+ {
+  "key": "tease",
+  "say": "Two left. One is wider than Jupiter... and the last one can't go there at all.",
+  "pause": 0.4,
+  "screen": "TWO LEFT: THE LAST ONE\nCAN'T GO THERE",
+  "sub": "one is wider than Jupiter · one can't be placed at the Moon's distance at all",
+  "visual": "The inset clears. The two locked '?' rungs on the ladder strip pulse: the first gets the tag 'WIDER THAN JUPITER', the last gets 'CAN'T GO THERE', and a pinned chip 'LAST ONE = ?' locks on until the reveal. Behind the text Jupiter sinks out of frame, leaving the dashed MOON circle alone in the sky."
+ },
+ {
+  "key": "saturn",
+  "say": "Saturn's globe is smaller than Jupiter...",
+  "pause": 0.35,
+  "screen": "SATURN'S GLOBE\nSMALLER THAN JUPITER",
+  "sub": "Saturn 120,536 km across · Jupiter 142,984 km",
+  "visual": "Same framing as Jupiter had: photoreal Saturn rises over the horizon with Jupiter's limb left as a thin ghost outline around its globe, so the globe reads as smaller. Its rings are far too wide for this framing and run off both sides of the frame, exactly where the 'EVEN WIDER?' arrows pointed. The first locked rung flips to SATURN."
+ },
+ {
+  "key": "rings",
+  "say": "But its rings stretch about seventy-five Moons, edge to edge.",
+  "pause": 0.4,
+  "screen": "SATURN'S RINGS\n≈75 MOONS WIDE",
+  "sub": "main rings, edge to edge: 273,550 km · tilt changes how wide they look",
+  "visual": "The camera pulls back to its widest and the rings come fully into frame, spanning almost the whole frame width from tip to tip: 75 MOON circles across, with the MOON circle now a speck on a pointer label. The counter snaps to '≈75×' and the rung reads SATURN'S RINGS."
+ },
+ {
+  "key": "fourfists",
+  "say": "That's about four fists... almost halfway from the horizon to straight overhead.",
+  "pause": 0.4,
+  "screen": "ALMOST HALFWAY UP THE SKY\n≈4 FISTS WIDE",
+  "sub": "fists at arm's length · ≈39° across · about 44% of the way from the horizon to straight overhead",
+  "visual": "Four fist silhouettes line up along the rings at the same sky scale (10° each, so the four reach just past the rings' ≈39°). Then, on 'almost halfway', the camera eases back until the frame runs from the horizon up to a STRAIGHT OVERHEAD marker near the top, and a copy of the rings' span swings upright from the horizon and stops ≈44% of the way to that marker. If the frame cannot hold the full 90° at sky scale, use a small side gauge instead and tag it 'gauge not at sky scale'."
+ },
+ {
+  "key": "sun",
+  "say": "And the last one... is the Sun.",
+  "pause": 0.35,
+  "screen": "THE LAST ONE\nTHE SUN",
+  "sub": "",
+  "visual": "Saturn slides out and the dashed MOON circle is alone in the dark sky. On 'the Sun' the last locked rung flips from '?' to THE SUN, and the camera starts to pull back once more, but nothing arrives: the counter shows '?× MOON WIDTH'."
+ },
+ {
+  "key": "cant",
+  "say": "You can't put it there. At the Moon's distance...",
+  "pause": 0.4,
+  "screen": "THE SUN CAN'T GO THERE\nAT THE MOON'S DISTANCE...",
+  "sub": "the Sun's radius is 695,700 km · the Moon is 384,400 km away",
+  "visual": "The rung marked THE SUN is stamped CAN'T GO THERE. On 'At the Moon's distance' hard cut (no whoosh) to a top-down diagram on black, tagged 'distances and the Sun to scale · Earth and Moon dots enlarged': an EARTH dot labelled YOU ARE HERE, the Moon's orbit as a thin ring around it, and a MOON dot on the ring. A small glowing Sun disc sits on the MOON dot, where we try to put it, and starts to swell."
+ },
+ {
+  "key": "reveal",
+  "say": "You'd be inside the Sun.",
+  "pause": 0.6,
+  "screen": "YOU'D BE\nINSIDE THE SUN",
+  "sub": "the Sun's radius is 695,700 km · the Moon is 384,400 km away",
+  "visual": "Same diagram: the Sun's glowing disc swells to its true size and fills most of the frame. Its radius is 1.81 times the Earth–Moon distance, so its edge sweeps over the EARTH dot and far past it, leaving YOU ARE HERE deep inside the disc; the big text lands with it and the chip 'LAST ONE = ?' flips to 'INSIDE THE SUN'. AUDIO: one low impact hit on 'inside', the only sound effect in the video."
+ },
+ {
+  "key": "orbit",
+  "say": "The Moon's whole orbit would fit inside it... with about three hundred thousand kilometers to spare.",
+  "pause": 0.4,
+  "screen": "THE MOON'S WHOLE ORBIT\nFITS INSIDE THE SUN",
+  "sub": "≈311,000 km to spare all round · Sun ≈ 1.8 × as wide as the Moon's orbit",
+  "visual": "Same diagram, same scale: the Sun's disc glides until it is centred on the EARTH dot, and the Moon's whole orbit ring now sits inside it, reaching 55% of the way from the centre to the Sun's edge. On 'three hundred thousand' a double arrow from the ring out to the Sun's edge appears, labelled '≈311,000 KM TO SPARE', and then a width bar reads 'SUN ≈ 1.8 × THE MOON'S ORBIT'."
+ },
+ {
+  "key": "share",
+  "say": "Send this to someone who loves the Moon.",
+  "pause": 0.4,
+  "screen": "SEND THIS TO SOMEONE\nWHO LOVES THE MOON",
+  "sub": "",
+  "visual": "Cut back to the night sky at the widest framing: Saturn and its rings glowing over the dark horizon with the tiny dashed MOON circle beside them, and a share-arrow icon next to the text."
+ },
+ {
+  "key": "ask",
+  "say": "Which planet would you pick as our moon? One word.",
+  "pause": 0.35,
+  "screen": "WHICH PLANET AS OUR MOON?\nONE WORD",
+  "sub": "comment one word",
+  "visual": "The seven planets pop up in a row above the horizon as same-size, name-tagged icons (tagged 'icons, not to scale'), each one pulsing in turn under the question, while the ladder strip's 'PICK YOUR MOON' header glows."
+ },
+ {
+  "key": "loop",
+  "say": "Before you answer...",
+  "pause": 0.2,
+  "screen": "WHICH PLANET AS OUR MOON?\nONE WORD",
+  "sub": "comment one word",
+  "visual": "The icons clear and Jupiter swells back over the horizon until the shot matches frame 1 exactly (Jupiter, tiny MOON circle, counter '≈40×'), so the cut back to the hook is seamless: no fade, no end card."
+ }
+]

@@ -1,0 +1,13 @@
+{
+ "duration": 285.96666666666664,
+ "impact_at": 105.02283333333334,
+ "sound_effects": [
+  "one low impact at the 2.5-million-year reveal"
+ ],
+ "whoosh_or_transition_effects": 0,
+ "voice": "Kokoro am_puck",
+ "voice_peak": 0.9300000667572021,
+ "bed_peak": 0.05096873887049573,
+ "impact_peak": 0.6154850016184037,
+ "bed_to_voice_rms_db": -22.585211554728993
+}

@@ -1,0 +1,222 @@
+[
+ {
+  "key": "hook",
+  "raw_len": 2.176,
+  "kept": [
+   0.0,
+   2.0609583333333332
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.002366324421018362
+ },
+ {
+  "key": "ask",
+  "raw_len": 3.3493333333333335,
+  "kept": [
+   0.0,
+   3.3493333333333335
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "eyes",
+  "raw_len": 3.1786666666666665,
+  "kept": [
+   0.0,
+   3.1786666666666665
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "milky",
+  "raw_len": 3.477333333333333,
+  "kept": [
+   0.0,
+   3.477333333333333
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "count",
+  "raw_len": 3.52,
+  "kept": [
+   0.0,
+   3.52
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "inside",
+  "raw_len": 2.8373333333333335,
+  "kept": [
+   0.0,
+   2.8373333333333335
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "gaia",
+  "raw_len": 5.354666666666667,
+  "kept": [
+   0.0,
+   5.354666666666667
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "percent",
+  "raw_len": 1.3226666666666667,
+  "kept": [
+   0.0,
+   1.3226666666666667
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "tease",
+  "raw_len": 2.816,
+  "kept": [
+   0.0,
+   2.8158333333333334
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 6.320946432936125e-09
+ },
+ {
+  "key": "zoom",
+  "raw_len": 0.96,
+  "kept": [
+   0.0,
+   0.96
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "patch",
+  "raw_len": 5.226666666666667,
+  "kept": [
+   0.0,
+   5.226666666666667
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "sky",
+  "raw_len": 2.944,
+  "kept": [
+   0.0,
+   2.944
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "study",
+  "raw_len": 2.517333333333333,
+  "kept": [
+   0.0,
+   2.3762916666666665
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.003856540657579899
+ },
+ {
+  "key": "debate",
+  "raw_len": 1.4293333333333333,
+  "kept": [
+   0.0,
+   1.4293333333333333
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "septillion",
+  "raw_len": 2.304,
+  "kept": [
+   0.0,
+   2.254958333333333
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0019987355917692184
+ },
+ {
+  "key": "zeros",
+  "raw_len": 1.664,
+  "kept": [
+   0.0,
+   1.6012083333333333
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.001842350815422833
+ },
+ {
+  "key": "visible",
+  "raw_len": 2.0693333333333332,
+  "kept": [
+   0.0,
+   2.0138333333333334
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0015795913059264421
+ },
+ {
+  "key": "bubble",
+  "raw_len": 4.565333333333333,
+  "kept": [
+   0.0,
+   4.4013333333333335
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0038305337075144053
+ },
+ {
+  "key": "evidence",
+  "raw_len": 4.842666666666666,
+  "kept": [
+   0.0,
+   4.842666666666666
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "answer",
+  "raw_len": 3.392,
+  "kept": [
+   0.0,
+   3.392
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.0
+ },
+ {
+  "key": "share",
+  "raw_len": 2.3893333333333335,
+  "kept": [
+   0.0,
+   2.3293333333333335
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 0.002621473977342248
+ },
+ {
+  "key": "poll",
+  "raw_len": 2.0693333333333332,
+  "kept": [
+   0.0,
+   2.038291666666667
+  ],
+  "max_abs_removed_head": 0.0,
+  "max_abs_removed_tail": 1.0058107363875024e-05
+ }
+]

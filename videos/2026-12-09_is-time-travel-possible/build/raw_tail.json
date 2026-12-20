@@ -1,0 +1,332 @@
+[
+ {
+  "key": "hook",
+  "raw_len": 4.8,
+  "kept": [
+   0.16345833333333334,
+   4.268416666666667
+  ],
+  "max_abs_removed_head": 1.1148978273922694e-06,
+  "max_abs_removed_tail": 0.00542779266834259
+ },
+ {
+  "key": "tease",
+  "raw_len": 6.05,
+  "kept": [
+   0.16479166666666667,
+   5.449333333333334
+  ],
+  "max_abs_removed_head": 3.898962404491613e-06,
+  "max_abs_removed_tail": 0.005529246758669615
+ },
+ {
+  "key": "intro",
+  "raw_len": 5.1,
+  "kept": [
+   0.18341666666666667,
+   4.537916666666667
+  ],
+  "max_abs_removed_head": 7.697064461353875e-07,
+  "max_abs_removed_tail": 0.004760189913213253
+ },
+ {
+  "key": "rule",
+  "raw_len": 8.6,
+  "kept": [
+   0.15529166666666666,
+   7.923416666666666
+  ],
+  "max_abs_removed_head": 3.810399903159123e-06,
+  "max_abs_removed_tail": 0.004072953946888447
+ },
+ {
+  "key": "two",
+  "raw_len": 8.85,
+  "kept": [
+   0.192625,
+   8.142666666666667
+  ],
+  "max_abs_removed_head": 2.7606520234257914e-06,
+  "max_abs_removed_tail": 0.003953255247324705
+ },
+ {
+  "key": "jets",
+  "raw_len": 11.15,
+  "kept": [
+   0.19575,
+   10.443041666666666
+  ],
+  "max_abs_removed_head": 7.272760740306694e-06,
+  "max_abs_removed_tail": 0.004748241044580936
+ },
+ {
+  "key": "gps",
+  "raw_len": 12.875,
+  "kept": [
+   0.204625,
+   12.121333333333334
+  ],
+  "max_abs_removed_head": 7.71397662902018e-06,
+  "max_abs_removed_tail": 0.004790049046278
+ },
+ {
+  "key": "howfar",
+  "raw_len": 3.2,
+  "kept": [
+   0.13966666666666666,
+   2.71
+  ],
+  "max_abs_removed_head": 1.7849408322945237e-05,
+  "max_abs_removed_tail": 0.0051566679030656815
+ },
+ {
+  "key": "iss",
+  "raw_len": 10.1,
+  "kept": [
+   0.17829166666666665,
+   9.303541666666666
+  ],
+  "max_abs_removed_head": 4.417286618263461e-06,
+  "max_abs_removed_tail": 0.0051008304581046104
+ },
+ {
+  "key": "record",
+  "raw_len": 11.925,
+  "kept": [
+   0.21433333333333332,
+   11.176458333333333
+  ],
+  "max_abs_removed_head": 0.0001190139155369252,
+  "max_abs_removed_tail": 0.004702798090875149
+ },
+ {
+  "key": "tease2",
+  "raw_len": 6.4,
+  "kept": [
+   0.171625,
+   5.8112916666666665
+  ],
+  "max_abs_removed_head": 1.977312194867409e-06,
+  "max_abs_removed_tail": 0.006112945266067982
+ },
+ {
+  "key": "lhc",
+  "raw_len": 11.225,
+  "kept": [
+   0.1905,
+   10.5435
+  ],
+  "max_abs_removed_head": 6.018663953000214e-06,
+  "max_abs_removed_tail": 0.0039559658616781235
+ },
+ {
+  "key": "ship",
+  "raw_len": 11.4,
+  "kept": [
+   0.18983333333333333,
+   10.673083333333333
+  ],
+  "max_abs_removed_head": 6.044851488695713e-06,
+  "max_abs_removed_tail": 0.004337257705628872
+ },
+ {
+  "key": "reveal",
+  "raw_len": 3.4,
+  "kept": [
+   0.16495833333333335,
+   2.939791666666667
+  ],
+  "max_abs_removed_head": 1.3758550267084502e-05,
+  "max_abs_removed_tail": 0.003945150412619114
+ },
+ {
+  "key": "bh",
+  "raw_len": 14.25,
+  "kept": [
+   0.184,
+   13.492166666666666
+  ],
+  "max_abs_removed_head": 5.601629709417466e-06,
+  "max_abs_removed_tail": 0.004946564789861441
+ },
+ {
+  "key": "fverdict",
+  "raw_len": 4.15,
+  "kept": [
+   0.14779166666666665,
+   3.6754166666666666
+  ],
+  "max_abs_removed_head": 4.627952421287773e-06,
+  "max_abs_removed_tail": 0.004701554775238037
+ },
+ {
+  "key": "back",
+  "raw_len": 3.0,
+  "kept": [
+   0.15645833333333334,
+   2.5805
+  ],
+  "max_abs_removed_head": 2.14119008887792e-05,
+  "max_abs_removed_tail": 0.0017266494687646627
+ },
+ {
+  "key": "godel",
+  "raw_len": 9.7,
+  "kept": [
+   0.18870833333333334,
+   9.032333333333334
+  ],
+  "max_abs_removed_head": 2.3265106392500456e-06,
+  "max_abs_removed_tail": 0.0033761931117624044
+ },
+ {
+  "key": "worm",
+  "raw_len": 11.65,
+  "kept": [
+   0.19466666666666665,
+   10.912666666666667
+  ],
+  "max_abs_removed_head": 3.504305823298637e-06,
+  "max_abs_removed_tail": 0.004333636723458767
+ },
+ {
+  "key": "recipe",
+  "raw_len": 11.475,
+  "kept": [
+   0.20170833333333332,
+   10.764791666666667
+  ],
+  "max_abs_removed_head": 5.825179414387094e-06,
+  "max_abs_removed_tail": 0.005035041831433773
+ },
+ {
+  "key": "catch1",
+  "raw_len": 10.5,
+  "kept": [
+   0.18675,
+   9.705333333333334
+  ],
+  "max_abs_removed_head": 3.506027042021742e-06,
+  "max_abs_removed_tail": 0.004863092675805092
+ },
+ {
+  "key": "catch2",
+  "raw_len": 13.925,
+  "kept": [
+   0.188625,
+   13.167
+  ],
+  "max_abs_removed_head": 6.460469194280449e-06,
+  "max_abs_removed_tail": 0.00468393275514245
+ },
+ {
+  "key": "others",
+  "raw_len": 17.175,
+  "kept": [
+   0.18704166666666666,
+   16.355375
+  ],
+  "max_abs_removed_head": 4.252045982866548e-06,
+  "max_abs_removed_tail": 0.003759178100153804
+ },
+ {
+  "key": "hawking",
+  "raw_len": 10.075,
+  "kept": [
+   0.16158333333333333,
+   9.255416666666667
+  ],
+  "max_abs_removed_head": 3.453417320997687e-06,
+  "max_abs_removed_tail": 0.004516660235822201
+ },
+ {
+  "key": "party",
+  "raw_len": 8.25,
+  "kept": [
+   0.17204166666666668,
+   7.542958333333333
+  ],
+  "max_abs_removed_head": 2.656385959198815e-06,
+  "max_abs_removed_tail": 0.004219777882099152
+ },
+ {
+  "key": "paradox",
+  "raw_len": 16.85,
+  "kept": [
+   0.18575,
+   16.072875
+  ],
+  "max_abs_removed_head": 4.050894858664833e-06,
+  "max_abs_removed_tail": 0.0031580100767314434
+ },
+ {
+  "key": "memory",
+  "raw_len": 7.85,
+  "kept": [
+   0.166875,
+   7.204083333333333
+  ],
+  "max_abs_removed_head": 1.9834806153085083e-06,
+  "max_abs_removed_tail": 0.004290082957595587
+ },
+ {
+  "key": "open",
+  "raw_len": 17.15,
+  "kept": [
+   0.18954166666666666,
+   16.37875
+  ],
+  "max_abs_removed_head": 3.1177689834294142e-06,
+  "max_abs_removed_tail": 0.0030457405373454094
+ },
+ {
+  "key": "v1",
+  "raw_len": 7.775,
+  "kept": [
+   0.1585,
+   7.090375
+  ],
+  "max_abs_removed_head": 1.8068793679049122e-06,
+  "max_abs_removed_tail": 0.004446518141776323
+ },
+ {
+  "key": "v2",
+  "raw_len": 9.475,
+  "kept": [
+   0.18583333333333332,
+   8.682875
+  ],
+  "max_abs_removed_head": 3.613067974583828e-06,
+  "max_abs_removed_tail": 0.004532800056040287
+ },
+ {
+  "key": "share",
+  "raw_len": 5.475,
+  "kept": [
+   0.15329166666666666,
+   4.875333333333334
+  ],
+  "max_abs_removed_head": 1.0892665613937424e-06,
+  "max_abs_removed_tail": 0.005250843707472086
+ },
+ {
+  "key": "comment",
+  "raw_len": 4.075,
+  "kept": [
+   0.16433333333333333,
+   3.5709583333333335
+  ],
+  "max_abs_removed_head": 4.2692067836469505e-06,
+  "max_abs_removed_tail": 0.004939913749694824
+ },
+ {
+  "key": "outro",
+  "raw_len": 5.15,
+  "kept": [
+   0.1675,
+   4.567333333333333
+  ],
+  "max_abs_removed_head": 3.351847226440441e-06,
+  "max_abs_removed_tail": 0.005109576042741537
+ }
+]

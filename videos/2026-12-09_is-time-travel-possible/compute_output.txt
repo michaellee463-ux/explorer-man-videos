@@ -1,0 +1,59 @@
+== constants: c = 299,792,458 m/s; GM_Earth = 3.986004418e14 m^3/s^2; mean Earth radius 6,371 km
+
+== 1. Space station clock rate vs the ground (circular orbit; ground rotation ignored, < 1.3e-12)
+   altitude 350 km: speed 7,701 m/s = 27,724 km/h = 17,227 mph; speed term -3.299e-10; gravity term +3.625e-11; net -2.937e-10 -> 25.4 microseconds behind per day; 6 months (182.6 d) 4.63 ms; 1 year 9.27 ms; 1,000 d 25.4 ms; 1,111 d 28.2 ms
+   altitude 400 km: speed 7,673 m/s = 27,621 km/h = 17,163 mph; speed term -3.275e-10; gravity term +4.112e-11; net -2.864e-10 -> 24.7 microseconds behind per day; 6 months (182.6 d) 4.52 ms; 1 year 9.04 ms; 1,000 d 24.7 ms; 1,111 d 27.5 ms
+   altitude 408 km: speed 7,668 m/s = 27,605 km/h = 17,153 mph; speed term -3.271e-10; gravity term +4.190e-11; net -2.852e-10 -> 24.6 microseconds behind per day; 6 months (182.6 d) 4.50 ms; 1 year 9.00 ms; 1,000 d 24.6 ms; 1,111 d 27.4 ms
+   altitude 420 km: speed 7,661 m/s = 27,581 km/h = 17,138 mph; speed term -3.265e-10; gravity term +4.305e-11; net -2.835e-10 -> 24.5 microseconds behind per day; 6 months (182.6 d) 4.47 ms; 1 year 8.95 ms; 1,000 d 24.5 ms; 1,111 d 27.2 ms
+   Kononenko total 1110.623 days (1,110 d 14 h 57 min) at ~408 km: 0.0274 s  (about 0.03 s; 1/37 of a second)
+   NASA: 'five miles per second' = 8,047 m/s; 17,500 mph = 7,823 m/s
+
+== 2. GPS (Ashby 2003): satellite clocks +45.7 (gravity) -7.2 (speed) = about +38 microseconds/day vs the ground
+   orbit radius 26,562 km (altitude 20,191 km): speed 3,874 m/s = 13,946 km/h; speed term -7.2 us/day; gravity term +45.7 us/day; net +38.5 us/day
+   38 microseconds x c = 11.4 km of range error per day if it were left uncorrected
+   to scale: GPS orbit radius = 4.17 Earth radii; ISS orbit radius (408 km) = 1.064 Earth radii
+
+== 3. Head vs feet (NIST 2010: 1 ft higher over 79 years ~ 90 billionths of a second)
+   g*h/c^2 for h = 1 ft: 3.326e-17; x 79 years = 83 ns   | for 33 cm: 3.60e-17; 1 mm: 1.09e-19
+   a 1.7 m tall person standing for 79 years: head ahead of feet by 462 ns (if upright the whole time)
+
+== 4. Muons: mean lifetime 2.197 microseconds (PDG)
+   c * tau = 659 m (range in one lifetime with no time dilation)
+   E = 2.0 GeV: gamma = 19, speed = 99.860% of c, mean range = 12.4 km; survive 15 km: 30%  (no dilation: e^-22.8 = 1.3e-10)
+   E = 4.0 GeV: gamma = 38, speed = 99.965% of c, mean range = 24.9 km; survive 15 km: 55%  (no dilation: e^-22.8 = 1.3e-10)
+   E = 6.0 GeV: gamma = 57, speed = 99.984% of c, mean range = 37.4 km; survive 15 km: 67%  (no dilation: e^-22.8 = 1.3e-10)
+
+== 5. LHC protons (CERN: nominal 6.8 TeV per beam; 0.999999991 c at 7 TeV)
+   6.5 TeV: gamma = 6,928; speed = 99.99999896% of c (3.12 m/s slower than light); 1 s of proton time = 6,928 s = 1.92 h on Earth
+   6.8 TeV: gamma = 7,247; speed = 99.99999905% of c (2.85 m/s slower than light); 1 s of proton time = 7,247 s = 2.01 h on Earth
+   7.0 TeV: gamma = 7,461; speed = 99.99999910% of c (2.69 m/s slower than light); 1 s of proton time = 7,461 s = 2.07 h on Earth
+
+== 6. Ship accelerating at 1 g, turning round halfway and braking (formula: UCR Physics FAQ, 'The Relativistic Rocket')
+   c/g = 0.9687 years
+   Proxima Centauri: ship time 3.54 yr; Earth time 5.88 yr; top speed 94.9712396532% c; peak gamma 3
+   centre of the Milky Way: ship time 19.76 yr; Earth time 26,001.94 yr; top speed 99.9999997224% c; peak gamma 13,421
+   Andromeda (2.0 million ly, FAQ row): ship time 28.17 yr; Earth time 2,000,001.94 yr; top speed 100.0000000000% c; peak gamma 1,032,296
+   Andromeda (2.5 million ly): ship time 28.60 yr; Earth time 2,500,001.94 yr; top speed 100.0000000000% c; peak gamma 1,290,370
+   Andromeda (2.537 million ly): ship time 28.63 yr; Earth time 2,537,001.94 yr; top speed 100.0000000000% c; peak gamma 1,309,468
+
+== 7. Star S2 at closest approach to Sgr A* (ESO eso1825: < 20 billion km, > 25 million km/h, ~4 million solar masses)
+   120 au = 18.0 billion km; 7,650 km/s = 27.5 million km/h = 2.55% c
+   gravitational redshift GM/(r c^2) = 3.37e-04 (101 km/s); transverse Doppler v^2/(2c^2) = 3.26e-04 (98 km/s); total ~199 km/s (GRAVITY 2018: ~200 km/s)
+   clock at S2's closest point runs slow by 0.066% vs far away = 2.4 s per hour
+
+== 8. Earth's centre vs surface (Uggerhoj, Mikkelsen & Faye 2016: 2.5 years; uniform-density estimate below)
+   uniform density: potential difference centre-surface = GM/(2R) -> rate 3.481e-10 x 4.54 billion yr = 1.58 yr (paper: ~1.6 yr homogeneous, 2.5 yr with the real density profile)
+
+== 9. Hafele-Keating 1971: eastward -59 +/- 10 ns, westward +273 +/- 7 ns (measured); predicted -40 +/- 23 and +275 +/- 21 ns
+   59 ns of light travel = 17.7 m
+
+== 10. Video-length line: at one second per second
+
+== 11. On-screen graph and ladder values
+   time-stretch factor (gamma) at 50% of light speed = 1.155
+   time-stretch factor (gamma) at 90% of light speed = 2.294
+   time-stretch factor (gamma) at 99% of light speed = 7.089
+   time-stretch factor (gamma) at 99.5% of light speed = 10.013
+   ladder positions (seconds, log10): jet 1971, 59 ns = 5.9e-08 s (log10 -7.23); ISS 6 months = 0.0045 s (log10 -2.35); Kononenko 1,110 d 14 h 57 min = 0.0274 s (log10 -1.56); LHC proton, 1 s of its own time = 7.25e+03 s (log10 3.86); 1 g ship to Andromeda, 2.5 million yr = 7.89e+13 s (log10 13.90)
+   wormhole example on screen: mouth A clock 10 years, mouth B clock 1 year -> step out 10 - 1 = 9 years earlier (example numbers only)
+   GPS on screen: -7 + 45 = 38 millionths of a second per day (unrounded -7.2 + 45.7 = +38.5)

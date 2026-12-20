@@ -1,0 +1,186 @@
+[
+ {
+  "key": "hook",
+  "say": "How long would it take to fall through the Earth?",
+  "pause": 0.55,
+  "screen": "HOW LONG TO FALL\nTHROUGH THE EARTH?",
+  "sub": "≈12,700 km straight through, pole to pole",
+  "visual": "FRAME 1, no fade-in: Earth cut in half, showing its real layers to scale (mantle, outer core, inner core), one thin glowing tunnel straight through the center from pole to pole, and a tiny person standing at the top rim (a marker, not to scale). Both lines of the question are already on screen, line 2 biggest; a dimension arrow along the tunnel carries the sub text. A light pulse runs down the tunnel once to show the route."
+ },
+ {
+  "key": "rules",
+  "say": "Picture a tunnel, pole to pole. No air. No heat.",
+  "pause": 0.3,
+  "screen": "POLE TO POLE\nNO AIR · NO HEAT",
+  "sub": "a thought experiment · real heat and pressure would destroy anyone",
+  "visual": "Slow push-in on the tunnel mouth at the top. Three rule chips stamp on in sync with the words: POLE TO POLE, NO AIR, NO HEAT. A 'THOUGHT EXPERIMENT' tag pins to a corner and stays for the whole video."
+ },
+ {
+  "key": "jump",
+  "say": "You jump.",
+  "pause": 0.3,
+  "screen": "YOU JUMP",
+  "sub": "time-lapse · person not to scale",
+  "visual": "The person drops into the tunnel. The HUD snaps on with three live readouts (DISTANCE 0 km, SPEED 0 km/s, GRAVITY 1.00 g) plus a pinned 'FALL TIME = ?' chip that stays locked until the reveal."
+ },
+ {
+  "key": "kola",
+  "say": "You pass the deepest hole ever drilled... about twelve kilometers down.",
+  "pause": 0.3,
+  "screen": "DEEPEST HOLE EVER DRILLED\n≈12 KM",
+  "sub": "Kola Superdeep Borehole · 12,262 m · shown for scale",
+  "visual": "Magnified inset of the top of the tunnel (tagged 'not to scale'): a hairline borehole beside it, labeled as the deepest hole ever drilled, ends at 12 km. The person drops past its bottom as the DISTANCE readout passes 12 km; the '≈12 KM' text lands on 'about twelve kilometers down'."
+ },
+ {
+  "key": "togo",
+  "say": "Only about twelve thousand seven hundred to go.",
+  "pause": 0.4,
+  "screen": "≈12,700 KM TO GO",
+  "sub": "12,742 km straight through · the deepest hole is ≈0.1% of the way",
+  "visual": "Snap back to the full cutaway: at this scale the 12 km hole is too small to see. A progress bar along the tunnel reads 0.1%, and the rest of the tunnel lights up all the way to the far side."
+ },
+ {
+  "key": "free",
+  "say": "You keep speeding up... and feel weightless the whole way.",
+  "pause": 0.35,
+  "screen": "WEIGHTLESS\nTHE WHOLE WAY",
+  "sub": "no air, so you keep speeding up · free fall",
+  "visual": "Close on the person floating in a relaxed pose while the tunnel walls streak past faster and faster; the SPEED readout climbs. On the cutaway the dot slides down through the mantle."
+ },
+ {
+  "key": "weird",
+  "say": "Now the weird part. At first, gravity gets stronger as you fall.",
+  "pause": 0.3,
+  "screen": "GRAVITY GETS STRONGER",
+  "sub": "the pull grows at first, even though you feel weightless",
+  "visual": "On 'gravity gets stronger' the GRAVITY readout turns bright and ticks up from 1.00 g, and the pull arrow on the person grows. On the cutaway the dot closes in on the core."
+ },
+ {
+  "key": "edge",
+  "say": "At the edge of Earth's dense core, it's about nine percent stronger.",
+  "pause": 0.35,
+  "screen": "+9% GRAVITY",
+  "sub": "at the edge of the core · ≈2,900 km down · 1.09 g",
+  "visual": "The dot reaches the edge of the outer core (drawn at its true size). The boundary ring flashes and the core glows to show it is denser. HUD: DISTANCE ≈2,900 km, SPEED ≈7.6 km/s, GRAVITY 1.09 g."
+ },
+ {
+  "key": "clock",
+  "say": "About thirteen minutes in... not even a quarter of the way through.",
+  "pause": 0.4,
+  "screen": "≈13 MIN IN\nNOT EVEN A QUARTER THROUGH",
+  "sub": "≈2,900 of 12,742 km",
+  "visual": "A split-time flag '≈13 MIN' plants at the core's edge. The tunnel progress bar is filled to just under a quarter, and the locked 'FALL TIME = ?' chip pulses."
+ },
+ {
+  "key": "tease",
+  "say": "For decades, textbooks left that dense core out... and taught an answer that's off.",
+  "pause": 0.4,
+  "screen": "THE TEXTBOOK ANSWER\nIS OFF",
+  "sub": "taught for nearly half a century · the real time is coming",
+  "visual": "The dot keeps falling through the outer core. A plain one-color 'TEXTBOOK EARTH' (same density all the way through, no dense core) slides in beside the real layered Earth; on 'an answer that's off' its answer card '? MIN' gets an 'OFF' stamp, then it shrinks to a corner."
+ },
+ {
+  "key": "center",
+  "say": "At the center, you're doing almost ten kilometers every second.",
+  "pause": 0.3,
+  "screen": "ALMOST 10 KM\nEVERY SECOND",
+  "sub": "at the center · ≈36,000 km/h · ≈22,000 mph",
+  "visual": "The dot hits the exact center of the inner core. The SPEED readout peaks at ≈9.9 km/s and flashes, streak lines at their fastest; the GRAVITY readout has dropped to 0."
+ },
+ {
+  "key": "iss",
+  "say": "Faster than the space station.",
+  "pause": 0.35,
+  "screen": "FASTER THAN THE\nSPACE STATION",
+  "sub": "space station ≈7.7–7.8 km/s · you ≈9.9 km/s",
+  "visual": "Two speed bars drawn to scale, side by side: space station ≈7.7–7.8 km/s, you ≈9.9 km/s, with a small station icon on the shorter bar."
+ },
+ {
+  "key": "heat",
+  "say": "The real center is about as hot as the Sun's surface.",
+  "pause": 0.35,
+  "screen": "REAL CENTER: ≈5,200 °C",
+  "sub": "about as hot as the Sun's surface · ≈9,400 °F · this thought experiment ignores it",
+  "visual": "Back on the cutaway: the inner core around the tunnel glows white-hot, with a small patch of the Sun's surface beside it for comparison. The 'NO HEAT' rule chip blinks as a reminder."
+ },
+ {
+  "key": "back",
+  "say": "Past the center, gravity pulls you backward.",
+  "pause": 0.3,
+  "screen": "NOW GRAVITY PULLS\nYOU BACK",
+  "sub": "past the center you climb, and slow down",
+  "visual": "The dot is now climbing away from the center toward the far side. The pull arrow flips to point back at the center and the SPEED readout starts running down."
+ },
+ {
+  "key": "arrive",
+  "say": "You slow down... and reach the far side at zero speed.",
+  "pause": 0.35,
+  "screen": "FAR SIDE:\nZERO SPEED",
+  "sub": "12,742 km traveled · 0 km/s",
+  "visual": "The dot rises through the mantle, slower and slower, and stops exactly at the far rim: SPEED 0.0 km/s, DISTANCE 12,742 km. The person hangs still in the tunnel mouth."
+ },
+ {
+  "key": "grab",
+  "say": "Grab the edge... or fall all the way back.",
+  "pause": 0.4,
+  "screen": "GRAB THE EDGE\nOR FALL BACK IN",
+  "sub": "",
+  "visual": "Close-up: a hand grabs the rim. A faint ghost copy of the person drops back down the tunnel to show what happens otherwise."
+ },
+ {
+  "key": "setup",
+  "say": "So... how long?",
+  "pause": 0.4,
+  "screen": "SO... HOW LONG?",
+  "sub": "",
+  "visual": "Hold on the person at the rim. Everything dims except the 'FALL TIME = ?' chip, which grows to the middle of the frame; a beat of stillness before the reveal."
+ },
+ {
+  "key": "reveal",
+  "say": "About thirty-eight minutes.",
+  "pause": 0.6,
+  "screen": "38 MINUTES",
+  "sub": "38 min 11 s · surface to surface · no air",
+  "visual": "The '?' flips to a huge '38 MINUTES' over the full cutaway, the whole tunnel lit from pole to pole. Split-time flags read '≈13 MIN' at the core's edge and '38 MIN' at the far side."
+ },
+ {
+  "key": "twist",
+  "say": "For nearly half a century, textbooks said forty-two.",
+  "pause": 0.4,
+  "screen": "TEXTBOOKS SAID:\n42 MINUTES",
+  "sub": "it assumes the same density all the way through",
+  "visual": "The plain 'TEXTBOOK EARTH' comes back beside the real one. Its card now reads '42 MIN' and gets struck through; the real Earth's card reads '38 MIN' and its dense core glows."
+ },
+ {
+  "key": "bonus",
+  "say": "And any straight tunnel between two places on Earth... takes about thirty-eight to forty-two minutes.",
+  "pause": 0.35,
+  "screen": "ANY STRAIGHT TUNNEL:\n38–42 MIN",
+  "sub": "between any two places on Earth · no air, no friction",
+  "visual": "On the cutaway, straight tunnels fan out from one point on the surface to others: short ones, longer ones and the one through the center, each with a dot gliding along it. On the numbers the range lands: short trips tagged '≈42 MIN', the trip through the center '≈38 MIN'."
+ },
+ {
+  "key": "share",
+  "say": "Send this to someone who hates long flights.",
+  "pause": 0.35,
+  "screen": "SEND THIS TO SOMEONE\nWHO HATES LONG FLIGHTS",
+  "sub": "",
+  "visual": "The fan of tunnels stays lit with the dots still gliding; a share-arrow icon sits beside the text."
+ },
+ {
+  "key": "ask",
+  "say": "Would you jump... yes or no?",
+  "pause": 0.35,
+  "screen": "WOULD YOU JUMP?\nYES or NO",
+  "sub": "comment one word",
+  "visual": "Back at the tunnel mouth: the tiny person stands at the rim looking down, the two answer words huge."
+ },
+ {
+  "key": "loop",
+  "say": "Now ask a friend...",
+  "pause": 0.3,
+  "screen": "WOULD YOU JUMP?\nYES or NO",
+  "sub": "comment one word",
+  "visual": "The camera pulls back into the exact frame-1 composition (half-cut Earth, tunnel, tiny person at the top) so the cut back to the hook is seamless; no fade, no end card."
+ }
+]

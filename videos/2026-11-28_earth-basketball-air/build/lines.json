@@ -1,0 +1,77 @@
+[
+ {
+  "key": "hook",
+  "say": "If Earth were a basketball... how thick would the air be?",
+  "pause": 0.55
+ },
+ {
+  "key": "shrink",
+  "say": "Take our whole planet, almost thirteen thousand kilometers wide, and shrink it down to one basketball.",
+  "pause": 0.35
+ },
+ {
+  "key": "everest",
+  "say": "Mount Everest, the highest point on Earth, becomes a bump about two sheets of paper tall.",
+  "pause": 0.35
+ },
+ {
+  "key": "trench",
+  "say": "The deepest spot in the ocean? A scratch just two tenths of a millimeter deep.",
+  "pause": 0.35
+ },
+ {
+  "key": "ocean",
+  "say": "And all the oceans, on average, are a film of water about as thin as a human hair.",
+  "pause": 0.35
+ },
+ {
+  "key": "jet",
+  "say": "Passenger jets cruise about eleven kilometers up. On the ball, that's two tenths of a millimeter.",
+  "pause": 0.4
+ },
+ {
+  "key": "tease",
+  "say": "But the air... is the crazy part.",
+  "pause": 0.45
+ },
+ {
+  "key": "space",
+  "say": "Space begins one hundred kilometers up. On the basketball, that's less than two millimeters. Thinner than a nickel.",
+  "pause": 0.35
+ },
+ {
+  "key": "iss",
+  "say": "The space station orbits less than one centimeter above the ball.",
+  "pause": 0.4
+ },
+ {
+  "key": "ninety",
+  "say": "Ninety percent of all the air sits lower, within three tenths of a millimeter.",
+  "pause": 0.35
+ },
+ {
+  "key": "half",
+  "say": "And half of all the air on Earth is squeezed into a layer about as thin as one sheet of paper.",
+  "pause": 0.6
+ },
+ {
+  "key": "breath",
+  "say": "Almost every breath you have ever taken came from that one, paper thin layer.",
+  "pause": 0.45
+ },
+ {
+  "key": "share",
+  "say": "Send this to someone who thinks the sky goes on forever.",
+  "pause": 0.35
+ },
+ {
+  "key": "comment",
+  "say": "Did you guess it was that thin? Yes, or no?",
+  "pause": 0.4
+ },
+ {
+  "key": "loop",
+  "say": "Because if Earth were a basketball...",
+  "pause": 0.1
+ }
+]

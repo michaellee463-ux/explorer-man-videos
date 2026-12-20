@@ -1,0 +1,14 @@
+/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/bodies_bpy.py:12: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[1].default_value = 0.0
+/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/bodies_bpy.py:31: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; return m, nt, nt.nodes['Principled BSDF'], N(nt, 'ShaderNodeTexCoord')
+00:20.162  render           | Saved: '/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/assets/mercury.png'
+00:35.255  render           | Saved: '/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/assets/mars.png'
+00:50.148  render           | Saved: '/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/assets/venus.png'
+01:07.933  render           | Saved: '/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/assets/neptune.png'
+01:25.800  render           | Saved: '/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/assets/uranus.png'
+01:50.121  render           | Saved: '/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/assets/jupiter.png'
+/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/bodies_bpy.py:97: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  rm = bpy.data.materials.new('r'); rm.use_nodes = True; nt = rm.node_tree; b = nt.nodes['Principled BSDF']
+02:07.015  render           | Saved: '/home/claude/explorer-man-videos/videos/2026-12-04_planets-as-close-as-moon/build/assets/saturn.png'
+DONE

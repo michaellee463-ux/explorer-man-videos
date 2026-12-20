@@ -1,0 +1,42 @@
+{
+ "duration": "4 min 51 s",
+ "cuts": 428,
+ "size_mb": 87.9,
+ "checks": [
+  [
+   "done",
+   "Checked",
+   "Independent fact-check by a separate checker. Round 1: no wrong number, 13 fixes asked for (one picture cropped, one marker too big, wording and disclosures). All 13 fixed and the video re-rendered."
+  ],
+  [
+   "done",
+   "Checked",
+   "Round 2 on the finished file: all 13 fixes confirmed by measurement, no wrong number anywhere. It asked for two more small wording fixes (one in the description, one caption); both are done."
+  ],
+  [
+   "done",
+   "Checked",
+   "Sword and sound: measured on the finished file, all 428 cuts land on the same frame as their sound (worst offset 2.7 ms; one frame is 33 ms)."
+  ],
+  [
+   "done",
+   "Checked",
+   "Sizes: all 19 widths shown on screen match 93 billion light-years ÷ 2^N; the to-scale pictures were measured in pixels against the real sizes."
+  ],
+  [
+   "done",
+   "Checked",
+   "Sound: effects only, no voice, no whoosh or riser effects; −16.3 LUFS, true peak −0.8 dBFS."
+  ],
+  [
+   "",
+   "Waiting",
+   "Not posted. Say “post it” and I will schedule it."
+  ],
+  [
+   "",
+   "Note",
+   "vidIQ has 0 credits until Dec 22, so there is no title score this time."
+  ]
+ ]
+}

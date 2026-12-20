@@ -1,0 +1,14 @@
+Moon angular diameter at mean distance: 0.518 deg
+Mercury             4,879 km ->   0.73 deg =   1.4 x Moon's width; sky area 2 x full Moon
+Venus              12,104 km ->   1.80 deg =   3.5 x Moon's width; sky area 12 x full Moon
+Mars                6,792 km ->   1.01 deg =   2.0 x Moon's width; sky area 4 x full Moon
+Jupiter           142,984 km ->  21.07 deg =  40.7 x Moon's width; sky area 1,655 x full Moon
+Saturn (planet)   120,536 km ->  17.82 deg =  34.4 x Moon's width; sky area 1,184 x full Moon
+Uranus             51,118 km ->   7.61 deg =  14.7 x Moon's width; sky area 216 x full Moon
+Neptune            49,528 km ->   7.37 deg =  14.2 x Moon's width; sky area 203 x full Moon
+Saturn's main rings (A-ring outer edge, edge to edge 273,550 km): 39.2 deg = 75.6 x Moon; fraction of horizon-to-zenith (90 deg): 44%
+Jupiter in 10-deg fists: 2.11; Saturn rings in fists: 3.92
+Earth–Jupiter barycenter from Jupiter's centre at 384,400 km: 1,206 km (Jupiter eq. radius 71,492 km) -> inside Jupiter: True
+Sun radius 695,700 km vs Moon's orbit radius 384,400 km: ratio 1.81; Sun diameter / Moon-orbit diameter = 1.81
+Sun surface would be 311,300 km beyond the Moon's orbit (if Sun centred on Earth)
+Sun diameter 1,391,400 km vs Moon orbit diameter 768,800 km

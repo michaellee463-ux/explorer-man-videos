@@ -1,0 +1,114 @@
+{
+ "assets": {
+  "moon": {
+   "size": [
+    640,
+    640
+   ],
+   "frames": 48,
+   "path": "moon/%04d.png",
+   "body_radius_px": 314.0,
+   "body_centre_px": [
+    320.0,
+    320.0
+   ],
+   "equator": "horizontal through the centre"
+  },
+  "mars": {
+   "size": [
+    640,
+    640
+   ],
+   "frames": 48,
+   "path": "mars/%04d.png",
+   "body_radius_px": 310.89,
+   "body_centre_px": [
+    320.0,
+    320.0
+   ],
+   "equator": "horizontal through the centre"
+  },
+  "earth": {
+   "size": [
+    640,
+    640
+   ],
+   "frames": 48,
+   "path": "earth/%04d.png",
+   "body_radius_px": 307.84,
+   "body_centre_px": [
+    320.0,
+    320.0
+   ],
+   "equator": "horizontal through the centre",
+   "note": "blue atmosphere glow extends ~2 % beyond the solid radius"
+  },
+  "jupiter": {
+   "size": [
+    640,
+    640
+   ],
+   "frames": 48,
+   "path": "jupiter/%04d.png",
+   "body_radius_px": 314.0,
+   "body_centre_px": [
+    320.0,
+    320.0
+   ],
+   "equator": "horizontal through the centre",
+   "polar_radius_ratio": 0.935
+  },
+  "saturn": {
+   "size": [
+    900,
+    640
+   ],
+   "frames": 48,
+   "path": "saturn/%04d.png",
+   "body_radius_px": 192.12,
+   "body_centre_px": [
+    450.0,
+    320.0
+   ],
+   "ring_opening_deg": 24.0,
+   "roll_deg": -8.0,
+   "ring_outer_radius_px": 451.5,
+   "polar_radius_ratio": 0.902
+  },
+  "sun": {
+   "size": [
+    640,
+    640
+   ],
+   "frames": 48,
+   "path": "sun/%04d.png",
+   "body_radius_px": 256.0,
+   "body_centre_px": [
+    320.0,
+    320.0
+   ],
+   "note": "disc is 80 % of the frame; the rest is a soft glow that fades to zero alpha at the frame edge. No rotation: 48-frame seamless granulation loop."
+  },
+  "sun_limb": {
+   "size": [
+    1080,
+    1920
+   ],
+   "frames": 1,
+   "path": "sun_limb.png",
+   "body_radius_px": 1600.0,
+   "body_centre_px": null,
+   "limb_top_y_from_bottom_px": 640,
+   "sun_centre_below_frame_bottom_px": 960
+  }
+ },
+ "lighting": {
+  "phase_angle_deg": 66.0,
+  "lit_fraction": 0.703,
+  "light_from": "front-left, 14 deg above the equator"
+ },
+ "turntable": {
+  "frames": 48,
+  "rotation": "360 deg, prograde (left to right), loops"
+ }
+}
