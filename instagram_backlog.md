@@ -26,4 +26,4 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-19 | videos/2026-12-19_three-body-problem | The Three-Body Problem: 1,000 Copies, 1,000 Futures 🤯 (new video, 16:00 ET; Metricool 475748334) |
 | 2026-12-20 | videos/2026-11-07_drive-to-the-sun | How Long Would It Take to DRIVE to the Sun? 🚗☀️ (catch-up, 0:52, scheduled 11:00 ET; Metricool 476900636) |
 | 2026-12-21 | videos/2026-11-08_lightning-vs-sun | Lightning vs. the Sun's Surface: Which Is HOTTER? ⚡☀️ (catch-up, 0:32, scheduled 11:00 ET; Metricool 478369129) |
-| 2026-12-22 | videos/2026-11-09_all-earths-water-one-ball | All of Earth's Water in ONE Ball Is Shockingly Small 🌍💧 (catch-up, 0:31, scheduled 11:00 ET) |
+| 2026-12-22 | videos/2026-11-09_all-earths-water-one-ball | All of Earth's Water in ONE Ball Is Shockingly Small 🌍💧 (catch-up, 0:31, scheduled 11:00 ET; Metricool 480291330) |
