@@ -1,0 +1,5 @@
+Euler's product check (primes up to 1,000,000: 78,498 primes; sum over n up to 1,000,000). zeta(s) from mpmath for reference.
+s = 2: product over primes of 1/(1 - p^-s) = 1.64493395536;  zeta(2) = 1.64493406685;  difference 1.11e-7;  sum of 1/n^2 up to 1,000,000 = 1.64493306685 (pi^2/6 = 1.64493406685)
+s = 3: product over primes of 1/(1 - p^-s) = 1.20205690316;  zeta(3) = 1.20205690316;  difference 4.2e-14
+s = 4: product over primes of 1/(1 - p^-s) = 1.08232323371;  zeta(4) = 1.08232323371;  difference 2.55e-20
+The old card showed '2 x 3 x 5 x 7 x 11 x ...': that product is 2,310 after five primes and grows without limit, so it is not zeta(s). Replaced.

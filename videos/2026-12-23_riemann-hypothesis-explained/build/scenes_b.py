@@ -172,7 +172,7 @@ def sc_claude2(t):
         line_a(im, seg, GREEN, 8, c)
         if u > 0.98: arrow(im, 370, 660, 370, 618, GREEN, 8, c, 26)
         pill(im, W / 2, 730, 'AGAIN AND AGAIN', 46, (20, 120, 60), WHITE, c)
-    small(im, W / 2, 850, 'Lean rejects any step that does not follow, so mistakes get caught.', 32, WHITE, pop(t, tl + 0.5))
+    small(im, W / 2, 850, 'Lean rejects any step that does not follow, so mistakes get caught.', 32, WHITE, pop(t, at('claude2', 'and checked its own') + 0.25))      # step C, fact-check fix 6: readable from 3:13.2
     small(im, W / 2, NOTE_Y, 'diagram: a simplified picture of the workflow described in Alp\u00f6ge\u2019s note and in press reports', 26, GREY)
     return im
 
@@ -208,8 +208,9 @@ def sc_aug(t):
         text(im, (210, 760), 'IDEAS TESTED:', 50, WHITE, BLACK, 'lm', alpha=a, stroke=7); text(im, (616, 758), f'{n}', 70, GOLD, BLACK, 'lm', alpha=a, stroke=8)
         b = pop(t, t2)
         text(im, (1130, 760), 'WORKED:', 50, WHITE, BLACK, 'lm', alpha=b, stroke=7); text(im, (1396, 756), '0', 96, RED, BLACK, 'lm', alpha=b, stroke=10)
-    small(im, W / 2, 880, 'That was its first attempt. A second one improved a partial result, but Anthropic wrote', 28, GREY, pop(t, t2 + 0.5))
-    small(im, W / 2, 920, 'that it did not expect those methods to prove the hypothesis.', 28, GREY, pop(t, t2 + 0.5))
+    tn = t1 - 2.15                                                                    # step C, fact-check fix 4: readable from 3:28.2 (was 3:33.3)
+    small(im, W / 2, 880, 'That was its first attempt. A second one improved a partial result, but Anthropic wrote', 28, GREY, pop(t, tn))
+    small(im, W / 2, 920, 'that it did not expect those methods to prove the hypothesis.', 28, GREY, pop(t, tn))
     small(im, W / 2, NOTE_Y, 'source: Anthropic research post, August 10, 2026 \u00b7 one square = one idea', 26, GREY)
     return im
 
@@ -241,7 +242,7 @@ def sc_how(t):
     pill(im, 480, 526, 'PROVED DECADES AGO', 40, (20, 120, 60), WHITE, a)
     small(im, 480, 612, 'Andr\u00e9 Weil, 1940s', 30, GREY, a); small(im, 480, 654, 'Stepanov\u2019s simpler method, 1969', 30, GREY, a)
     b = pop(t, at('how', 'it borrows a strategy') - 0.1)
-    arrow(im, 872, 460, 1048, 460, GOLD, 12, b, 40); small(im, 960, 404, 'same', 32, GOLD, b); small(im, 960, 516, 'strategy', 32, GOLD, b)
+    arrow(im, 872, 460, 1048, 460, GOLD, 12, b, 40); small(im, 960, 404, 'a similar', 32, GOLD, b); small(im, 960, 516, 'strategy', 32, GOLD, b)
     panel(im, (1070, 220, 1810, 700), b, outline=GOLD, ow=3)
     text(im, (1440, 286), 'THE REAL THING', 54, GOLD, BLACK, alpha=b, stroke=0)
     small(im, 1440, 372, 'Riemann\u2019s original question,', 34, WHITE, b); small(im, 1440, 420, 'about ordinary whole numbers', 34, WHITE, b)
@@ -351,7 +352,7 @@ def sc_share(t):
         c = pop(t, at('comment', 'Yes, or no') - 0.1)
         rect_a(im, (430, 500, 900, 740), (16, 70, 36), 0.95 * c, radius=36, outline=GREEN, owidth=7); text(im, (665, 620), 'YES', 150, GREEN, BLACK, alpha=c, stroke=0)
         rect_a(im, (1020, 500, 1490, 740), (80, 16, 20), 0.95 * c, radius=36, outline=RED, owidth=7); text(im, (1255, 620), 'NO', 150, RED, BLACK, alpha=c, stroke=0)
-        text(im, (W / 2, 850), 'COMMENT ONE WORD', 56, WHITE, BLACK, stroke=8, alpha=c)
+        text(im, (W / 2, 850), 'COMMENT ONE WORD', 56, WHITE, BLACK, stroke=8, alpha=pop(t, tc + 0.7))          # up with the question, so it can be read (dwell_check.py)
     return im
 
 def sc_outro(t):

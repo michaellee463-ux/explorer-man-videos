@@ -227,31 +227,38 @@ def _sup(im, x, y, base_, sup, size, col, alpha=1.0):
     if sup: text(im, (x + w + 2, y - size * 0.36), sup, size * 0.55, col, BLACK, 'lm', stroke=0, alpha=alpha); w += tw(sup, size * 0.55) + 4
     return x + w
 
+def _efactor(im, x, y, p, alpha, S=50):
+    """One factor of Euler's product, 1 / (1 - p^(-s)), as a stacked fraction (the prime in gold). Returns the x where it ends."""
+    w1 = tw('1 \u2212 ', S); w2 = tw(str(p), S); wd = w1 + w2 + 3 + tw('\u2212s', S * 0.6)
+    text(im, (x + wd / 2, y - 38), '1', S, WHITE, BLACK, 'mm', stroke=0, alpha=alpha); line_a(im, [(x - 4, y), (x + wd + 4, y)], WHITE, 4, alpha)
+    text(im, (x, y + 40), '1 \u2212 ', S, WHITE, BLACK, 'lm', stroke=0, alpha=alpha); text(im, (x + w1, y + 40), str(p), S, GOLD, BLACK, 'lm', stroke=0, alpha=alpha)
+    text(im, (x + w1 + w2 + 3, y + 40 - S * 0.36), '\u2212s', S * 0.6, WHITE, BLACK, 'lm', stroke=0, alpha=alpha)
+    return x + wd
+
 def sc_riemann(t):
     im = bg('bg_violet', t, st('riemann'), 0.38)
     a = pop(t, st('riemann') + 0.05)
     text(im, (W / 2, 140), '1859', 150, GOLD, BLACK, stroke=14, alpha=a)
     text(im, (W / 2, 280), 'BERNHARD RIEMANN', 84, WHITE, BLACK, stroke=10, alpha=a)
     small(im, W / 2, 362, 'one short paper: \u201cOn the Number of Primes Less Than a Given Magnitude\u201d', 34, GREY, pop(t, at('riemann', 'In one short paper')))
-    b = pop(t, at('riemann', 'he tied the primes') - 0.2)
+    tb = at('riemann', 'he tied the primes') - 0.75; b = pop(t, tb)          # the whole card is up by 1:10 so that the product line can be read (step C, fact-check fix 5)
     if b > 0:
         panel(im, (180, 440, 1740, 900), b, fa=0.9)
-        text(im, (240, 506), 'THE ZETA FUNCTION', 42, CYAN, BLACK, 'lm', alpha=b, stroke=0)
-        x = 240; y = 630; S_ = 84
+        text(im, (240, 500), 'THE ZETA FUNCTION', 42, CYAN, BLACK, 'lm', alpha=b, stroke=0)
+        x = 240; y = 608; S_ = 84
         x = _sup(im, x, y, '\u03b6(s) = 1 + ', None, S_, WHITE, b)
         for n in (2, 3, 4, 5):
             text(im, (x + 46, y - 40), '1', 56, WHITE, BLACK, 'mm', stroke=0, alpha=b); line_a(im, [(x + 4, y), (x + 92, y)], WHITE, 5, b)
             _sup(im, x + 16, y + 46, str(n), 's', 56, WHITE, b); x += 104
             x = _sup(im, x, y, ' + ', None, S_, WHITE, b)
         _sup(im, x, y, '\u2026', None, S_, WHITE, b)
-        c = pop(t, at('riemann', 'the zeta function') + 0.5)
-        text(im, (240, 790), 'the same thing, written with primes only:', 36, GREY, BOLD, 'lm', alpha=c, stroke=0)
-        x = 990
-        for p in (2, 3, 5, 7, 11):
-            rect_a(im, (x, 750, x + 88, 830), (44, 34, 6), 0.9 * c, radius=14, outline=GOLD, owidth=3); text(im, (x + 44, 790), str(p), 44, GOLD, BLACK, alpha=c, stroke=0)
-            text(im, (x + 106, 790), '\u00d7', 38, WHITE, BLACK, alpha=c, stroke=0); x += 124
-        text(im, (x, 790), '\u2026', 46, WHITE, BLACK, 'lm', alpha=c, stroke=0)
-        small(im, 960, 866, '(Euler\u2019s product: one factor for every prime number)', 28, GREY, c)
+        c = pop(t, tb + 0.12)                                                # Euler's product: zeta(s) = product over all primes p of 1 / (1 - p^(-s))
+        text(im, (240, 722), 'the same thing, as a product with one factor for every prime:', 36, GREY, BOLD, 'lm', alpha=c, stroke=0)
+        x = 244; y = 806
+        for p in (2, 3, 5, 7):
+            x = _efactor(im, x, y, p, c); text(im, (x + 40, y), '\u00d7', 42, WHITE, BLACK, 'mm', alpha=c, stroke=0); x += 80
+        text(im, (x - 6, y), '\u2026', 46, WHITE, BLACK, 'lm', alpha=c, stroke=0)
+        small(im, x + 96, y, '(Euler\u2019s product)', 34, GREY, c, 'lm')
     return im
 
 # ---- the landscape (Blender fly-over, 510 frames)
@@ -332,10 +339,10 @@ def sc_hyp(t):
     t1, t2 = at('hyp', 'They all sit') - 0.15, at('hyp', 'And he suspected') - 0.15
     a = hold(t, st('hyp') - 1, t1, 0.3, 0.25)
     text(im, (70, 88), 'THE FIRST FEW ZEROS', 76, WHITE, BLACK, 'lm', stroke=10, alpha=a)
-    small(im, 72, 158, 'Riemann worked them out by hand (found later in his unpublished notes)', 30, GREY, a, 'lm')
+    small(im, 72, 158, 'Riemann worked them out by hand (found later in his unpublished notes)', 30, GREY, hold(t, st('hyp') - 1, t1 + 0.9, 0.3, 0.25), 'lm')      # unspoken note: readable for 3 s or longer (dwell_check.py)
     _zero_labels(im, f, 1.0)
     b = hold(t, t1, t2, 0.25, 0.25)
-    text(im, (70, 96), 'ALL ON ONE STRAIGHT LINE', 86, GOLD, BLACK, 'lm', stroke=11, alpha=b)
+    text(im, (70, 88), 'ALL ON ONE STRAIGHT LINE', 86, GOLD, BLACK, 'lm', stroke=11, alpha=b)          # 8 px higher than before: clear of the note that now stays under it
     c = pop(t, t2)
     if c > 0:
         text(im, (70, 84), 'RIEMANN\u2019S GUESS:', 60, WHITE, BLACK, 'lm', stroke=9, alpha=c)
@@ -376,7 +383,7 @@ LAD = [('c. 1859', 3, 'Riemann, by hand'), ('1903', 15, 'J. P. Gram'), ('1953', 
 def sc_check(t):
     im = bg('bg_blue', t, st('check'), 0.5)
     text(im, (W / 2, 96), 'ZEROS CHECKED', 80, WHITE, BLACK, stroke=10)
-    t0 = st('check') - 0.1; step = (at('check', 'Every one') - t0 - 0.3) / 5
+    t0 = st('check') - 0.1; step = (at('check', 'Every one') - t0 - 0.75) / 5          # rungs 0.58 s apart: every credit line stays readable for 3 s or longer (dwell_check.py)
     for i, (yr, n, who) in enumerate(LAD):
         a = pop(t, t0 + i * step, 0.25); y = 228 + i * 140
         if a <= 0: continue

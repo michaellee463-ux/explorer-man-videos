@@ -18,7 +18,9 @@ for pg in range(0, len(times), 12):
     sh.save(f'{QD}/sheet_{pg // 12}.jpg', quality=85)
 mi = json.load(open(os.path.join(B.HERE, 'mix_info.json'))); vc = open(os.path.join(B.HERE, '..', 'voice_check.txt')).read().split('\n')
 summ = [l for l in vc if l.startswith('lines ')][0]
-ok = (v['width'], v['height']) == (1920, 1080) and 180 <= dur <= 360 and mi['whoosh_or_transition_effects'] == 0 and ' flagged 0 ' in summ
+dw = open(os.path.join(B.HERE, '..', 'dwell_check.txt')).read().split('\n'); dw_res = [l for l in dw if l.startswith('RESULT')][0]; dw_sum = [l for l in dw if l.startswith('Unspoken sentences found')][0]
+dm = open(os.path.join(B.HERE, '..', 'dwell_mp4.txt')).read().split('\n'); dm_res = [l for l in dm if l.startswith('RESULT')][0]; dm_sum = [l for l in dm if l.startswith('Shortest measured dwell')][0]
+ok = (v['width'], v['height']) == (1920, 1080) and 180 <= dur <= 360 and mi['whoosh_or_transition_effects'] == 0 and ' flagged 0 ' in summ and dw_res.endswith('PASS') and dm_res.endswith('PASS')
 rep = f"""# QC report — riemann-hypothesis-explained.mp4 (Explorer Man long-form, 2026-12-23)
 
 Result: {'PASS' if ok else 'CHECK'}
@@ -37,11 +39,15 @@ Result: {'PASS' if ok else 'CHECK'}
 | Narration cut-off check | {summ} (details: voice_check.txt) |
 | Sound effects | {'; '.join(mi['sound_effects'])} at {mi['impact_at']:.2f} s. Whoosh / swoosh / swish / riser / transition effects: {mi['whoosh_or_transition_effects']} (the mix is built in audio.py from three things only: the narration clips, a synthesized drone bed and that one impact) |
 | Music bed | synthesized drone, {mi['bed_to_voice_rms_db']:.1f} dB below the voice (RMS) |
+| On-screen dwell | {dw_res}. {dw_sum} Rule: an unspoken sentence stays readable for 3 s or longer (from the scene code, every frame: dwell_check.txt). Measured again on the pixels of the final mp4: {dm_res}. {dm_sum} (dwell_mp4.txt) |
 """
 rep += open(os.path.join(B.HERE, 'qc_selfcheck.md')).read()
-for extra in ('overlap_check.txt',):
+for extra in ('overlap_check.txt', 'dwell_check.txt'):
     fx = os.path.join(B.HERE, '..', extra)
-    if os.path.exists(fx): rep += f'\n## {extra}\n\n```\n' + open(fx).read() + '```\n'
+    if os.path.exists(fx):
+        body = open(fx).read()
+        if extra == 'dwell_check.txt': body = body.split('\nAll unspoken sentences')[0].rstrip('\n') + '\n(the full list of every unspoken and narrated sentence with its dwell is in dwell_check.txt)\n'
+        rep += f'\n## {extra}\n\n```\n' + body + '```\n'
 fx = os.path.join(B.HERE, 'qc_stepc.md')
 if os.path.exists(fx): rep += '\n' + open(fx).read()          # step C: fixes after the independent fact-check
 sc = os.path.join(B.HERE, '..', 'scale_check.txt')

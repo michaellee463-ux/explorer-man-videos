@@ -67,7 +67,7 @@ Says: In eighteen fifty-nine, Bernhard Riemann found what controls that small er
 
 Phonemes: ɪn ˈeɪtiːn fˈɪftinˈaɪn, bˈɜːnhɑːɹd ɹˈiːmən fˈaʊnd wʌt kəntɹˈoʊlz ðæt smˈɔːl ˈɛɹɚ. ɪn wˈʌn ʃˈɔːɹt pˈeɪpɚ, hiː tˈaɪd ðə pɹˈaɪmz tʊ ɐ sˈɪŋɡəl fˈʌŋkʃən: ðə zˈeɪɾə fˈʌŋkʃən.
 
-On screen: 1859 · BERNHARD RIEMANN · one short paper: “On the Number of Primes Less Than a Given Magnitude” · THE ZETA FUNCTION · ζ(s) = 1 + 1/2ˢ + 1/3ˢ + 1/4ˢ + 1/5ˢ + … · the same thing, written with primes only: 2 × 3 × 5 × 7 × 11 × … (Euler’s product: one factor for every prime number)
+On screen: 1859 · BERNHARD RIEMANN · one short paper: “On the Number of Primes Less Than a Given Magnitude” · THE ZETA FUNCTION · ζ(s) = 1 + 1/2ˢ + 1/3ˢ + 1/4ˢ + 1/5ˢ + … · the same thing, as a product with one factor for every prime: 1/(1 − 2⁻ˢ) × 1/(1 − 3⁻ˢ) × 1/(1 − 5⁻ˢ) × 1/(1 − 7⁻ˢ) × … (Euler’s product) [stacked fractions, the primes in gold; the whole card is readable from 1:09.9 to 1:14.0]
 
 **[1:14.08] land**
 
@@ -91,7 +91,7 @@ Says: Riemann worked out where the first few zeros are. They all sit on one perf
 
 Phonemes: ɹˈiːmən wˈɜːkt ˈaʊt wˌɛɹ ðə fˈɜːst fjˈuː zˈiəɹoʊz ɑːɹ. ðeɪ ˈɔːl sˈɪt ˌɔn wˈʌn pˈɜːfɛktli stɹˈeɪt lˈaɪn. ænd hiː səspˈɛktᵻd... ˈɛvɹi sˈɪŋɡəl wˈʌn dˈʌz. ˈɔːl ˈɪnfɪnətli mˈɛni.
 
-On screen: fly-over continues · THE FIRST FEW ZEROS · Riemann worked them out by hand (found later in his unpublished notes) → ALL ON ONE STRAIGHT LINE → RIEMANN’S GUESS: EVERY ZERO IS ON THIS LINE · ALL OF THEM. INFINITELY MANY. · tracked labels ZERO n
+On screen: fly-over continues · THE FIRST FEW ZEROS · Riemann worked them out by hand (found later in his unpublished notes) [this note stays readable until 1:38.5, under the next headline] → ALL ON ONE STRAIGHT LINE → RIEMANN’S GUESS: EVERY ZERO IS ON THIS LINE · ALL OF THEM. INFINITELY MANY. · tracked labels ZERO n
 
 **[1:44.44] plain**
 
@@ -151,7 +151,7 @@ Says: Read one line every second, without ever stopping, and you'd need two hund
 
 Phonemes: ɹˈiːd wˈʌn lˈaɪn ˈɛvɹi sˈɛkənd, wɪðˌaʊt ˈɛvɚ stˈɑːpɪŋ, ænd juːd nˈiːd tˈuː hˈʌndɹɪd dˈeɪz.
 
-On screen: READ 1 LINE EVERY SECOND, NEVER STOPPING: · 201 DAYS · 17,374,215 seconds = 201.1 days · (more than six months, with no sleep)
+On screen: READ 1 LINE EVERY SECOND, NEVER STOPPING: · 201 DAYS · 17,374,215 seconds = 201.1 days · (more than six months, with no sleep) [this card stays on screen until 2:47.7, into the first words of the next line]
 
 **[2:45.79] verify**
 
@@ -159,7 +159,7 @@ Says: So mathematicians did the one thing they could: they ran the checkers. Doz
 
 Phonemes: sˌoʊ mˌæθɪmɐtˈɪʃənz dˈɪd ðə wˈʌn θˈɪŋ ðeɪ kˈʊd: ðeɪ ɹˈæn ðə tʃˈɛkɚz. dˈʌzənz ʌv pˈiːpəl kəmpˈaɪld ɪt. ˌɪndᵻpˈɛndənt pɹˈoʊɡɹæmz ɹˌiːtʃˈɛkt ˈɛvɹi stˈɛp. ɐbˌaʊt ɐ dˈeɪ lˈeɪɾɚ, ðə ɡɹˈuːps bᵻhˌaɪnd lˈiːn ɐnˈaʊnst ðeɪ hæd fˈʊl kˈɑːnfɪdəns... ðə pɹˈuːf ɪz kɚɹˈɛkt.
 
-On screen: SO THEY RAN THE CHECKERS · ✓ DOZENS OF PEOPLE COMPILED IT · for example M. Rubinstein (Waterloo): 175,187 files, 0 errors · ✓ INDEPENDENT PROGRAMS RE-CHECKED EVERY STEP · separate proof checkers, written by other people · ✓ NO HIDDEN ASSUMPTIONS · it rests only on Lean’s three standard axioms (checked at MIT) · quote card: “We have full confidence that Alpöge’s proof of the Riemann Hypothesis is correct.” — the Lean FRO and the Mathlib Initiative (the groups behind Lean), November 21, 2026 · about a day after the proof was posted · right after the word “correct”: the one low impact sound, a green flash, and the strip changes to CHECKED BY COMPUTER: YES
+On screen: (the 201 DAYS card stays for the first 1.9 s of this line) from 2:47.5: SO THEY RAN THE CHECKERS · ✓ DOZENS OF PEOPLE COMPILED IT · for example M. Rubinstein (Waterloo): 175,187 files, 0 errors · ✓ INDEPENDENT PROGRAMS RE-CHECKED EVERY STEP · separate proof checkers, written by other people · ✓ NO HIDDEN ASSUMPTIONS · it rests only on Lean’s three standard axioms (checked at MIT) · quote card: “We have full confidence that Alpöge’s proof of the Riemann Hypothesis is correct.” — the Lean FRO and the Mathlib Initiative (the groups behind Lean), November 21, 2026 · about a day after the proof was posted · right after the word “correct”: the one low impact sound, a green flash, and the strip changes to CHECKED BY COMPUTER: YES
 
 ## 3:00 What Claude actually did
 
@@ -177,7 +177,7 @@ Says: Claude suggested ideas, helped turn the argument into Lean code, and check
 
 Phonemes: klˈɔːd sədʒˈɛstᵻd aɪdˈiəz, hˈɛlpt tˈɜːn ðɪ ˈɑːɹɡjuːmənt ˌɪntʊ lˈiːn kˈoʊd, ænd tʃˈɛkt ɪts ˈoʊn wˈɜːk wɪð ðæt sˈeɪm sˈɔftwɛɹ, ɐɡˈɛn ænd ɐɡˈɛn.
 
-On screen: WHAT CLAUDE DID · 1 SUGGESTED IDEAS (for how to attack the problem) → 2 HELPED WRITE IT IN LEAN (turning the argument into code) → 3 CHECKED ITS OWN WORK (with that same software) · loop arrow AGAIN AND AGAIN · Lean rejects any step that does not follow, so mistakes get caught. · caption: diagram: a simplified picture of the workflow described in Alpöge’s note and in press reports
+On screen: WHAT CLAUDE DID · 1 SUGGESTED IDEAS (for how to attack the problem) → 2 HELPED WRITE IT IN LEAN (turning the argument into code) → 3 CHECKED ITS OWN WORK (with that same software) · Lean rejects any step that does not follow, so mistakes get caught. [readable from 3:13.2, with card 3] · loop arrow AGAIN AND AGAIN · caption: diagram: a simplified picture of the workflow described in Alpöge’s note and in press reports
 
 **[3:16.88] claude3**
 
@@ -193,7 +193,7 @@ Says: Here's the twist. Just three months earlier, Anthropic reported that Claud
 
 Phonemes: hˈɪɹz ðə twˈɪst. dʒˈʌst θɹˈiː mˈʌnθs ˈɜːlɪɚ, ænθɹˈɑːpɪk ɹᵻpˈɔːɹɾᵻd ðæt klˈɔːd hæd tɹˈaɪd ðɪs sˈeɪm pɹˈɑːbləm. ɪt tˈɛstᵻd sˈɪks hˈʌndɹɪd fˈɪfti aɪdˈiəz. nˈʌn ʌv ðˌɛm wˈɜːkt.
 
-On screen: THE TWIST: 3 MONTHS EARLIER · AUGUST 10, 2026 · ANTHROPIC REPORTS: CLAUDE TRIED THIS SAME PROBLEM · grid of 650 squares fills, then every square turns red with an ✗ · IDEAS TESTED: 650 · WORKED: 0 · That was its first attempt. A second one improved a partial result, but Anthropic wrote that it did not expect those methods to prove the hypothesis. · caption: source: Anthropic research post, August 10, 2026 · one square = one idea
+On screen: THE TWIST: 3 MONTHS EARLIER · AUGUST 10, 2026 · ANTHROPIC REPORTS: CLAUDE TRIED THIS SAME PROBLEM · empty grid of 650 squares · That was its first attempt. A second one improved a partial result, but Anthropic wrote that it did not expect those methods to prove the hypothesis. [readable from 3:28.2 to 3:34.0] · the grid fills, then every square turns red with an ✗ · IDEAS TESTED: 650 · WORKED: 0 · caption: source: Anthropic research post, August 10, 2026 · one square = one idea
 
 ## 3:34 The catch: checked is not understood
 
@@ -211,7 +211,7 @@ Says: Early write-ups say it borrows a strategy that cracked a simpler cousin of
 
 Phonemes: ˈɜːli ɹˈaɪtˌʌps sˈeɪ ɪt bˈɑːɹoʊz ɐ stɹˈæɾədʒi ðæt kɹˈækt ɐ sˈɪmplɚ kˈʌzən ʌv ðɪs pɹˈɑːbləm dˈɛkeɪdz ɐɡˈoʊ. bˌʌt ðə fˈʊl ˈɑːɹɡjuːmənt ɪz stˈɪl bˌiːɪŋ ʌntˈæŋɡəld.
 
-On screen: HOW DOES IT WORK? EARLY READS: · A SIMPLER COUSIN: the same question, asked about “curves over finite fields” · PROVED DECADES AGO · André Weil, 1940s · Stepanov’s simpler method, 1969 → same strategy → THE REAL THING: Riemann’s original question, about ordinary whole numbers · 2026: 17 MILLION LINES OF LEAN · carried over with Claude’s help · BUT THE FULL ARGUMENT IS STILL BEING UNTANGLED · caption: a simplified picture, based on Alpöge’s note and early write-ups by mathematicians (e.g. W. D. Banks, arXiv, December 2026)
+On screen: HOW DOES IT WORK? EARLY READS: · A SIMPLER COUSIN: the same question, asked about “curves over finite fields” · PROVED DECADES AGO · André Weil, 1940s · Stepanov’s simpler method, 1969 → a similar strategy → THE REAL THING: Riemann’s original question, about ordinary whole numbers · 2026: 17 MILLION LINES OF LEAN · carried over with Claude’s help · BUT THE FULL ARGUMENT IS STILL BEING UNTANGLED · caption: a simplified picture, based on Alpöge’s note and early write-ups by mathematicians (e.g. W. D. Banks, arXiv, December 2026)
 
 **[3:49.83] shrink**
 
@@ -261,7 +261,7 @@ Says: Would you trust a proof that no human has fully read? Yes, or no?
 
 Phonemes: wʊd juː tɹˈʌst ɐ pɹˈuːf ðæt nˈoʊ hjˈuːmən hɐz fˈʊli ɹˈɛd? jˈɛs, ɔːɹ nˈoʊ?
 
-On screen: WOULD YOU TRUST A PROOF NO HUMAN HAS FULLY READ? · YES · NO · COMMENT ONE WORD
+On screen: WOULD YOU TRUST A PROOF NO HUMAN HAS FULLY READ? · COMMENT ONE WORD [readable from 4:43.3] · YES · NO
 
 **[4:46.67] outro**
 
