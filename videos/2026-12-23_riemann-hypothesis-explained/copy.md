@@ -6,7 +6,7 @@ Long-form (16:9), Wednesday 2026-12-23. YouTube type: video. Lengths counted in 
 
 Riemann Hypothesis SOLVED? 🤯 What Claude AI Actually Did (Plain English)
 
-## YouTube description (4895 characters = 4,920 UTF-8 bytes; limit 5,000 bytes)
+## YouTube description (4920 characters = 4,945 UTF-8 bytes; limit 5,000 bytes)
 
 A proof 17,374,215 lines long, and no human has read it all. On November 20, 2026, mathematician Levent Alpöge, working with Anthropic's AI Claude, announced a computer-checked proof of the Riemann hypothesis, often called the most famous unsolved problem in mathematics. It had stood for 167 years. Here is what the hypothesis says in plain English, what Claude actually did (and did not do), and why the $1 million prize has NOT been awarded.
 
@@ -47,7 +47,7 @@ Levent Alpöge's note: alpo.ge/remark.pdf
 Lean FRO + Mathlib Initiative statement, Nov 21, 2026: leanprover-community.github.io/blog/posts/riemann-hypothesis/
 Andrew Sutherland (MIT), verification notes: math.mit.edu/~drew/grh/ and math.mit.edu/~drew/shortgrh/
 Michael Rubinstein, verification: mrubinst.github.io/grh-lean-verification/
-Compact proof (Luke Sernau, with Claude): github.com/lsernau/grh-lean
+Compact proof (Luke Sernau and Anthropic colleagues, with Claude): github.com/lsernau/grh-lean
 Clay Mathematics Institute: statement of Dec 4, 2026 and prize rules, claymath.org
 Anthropic research post, Aug 10, 2026: anthropic.com/research/riemann-zeta
 OpenAI's separate proof (Dec 12, 2026): math.uwaterloo.ca/~mrubinst/openai_erh/

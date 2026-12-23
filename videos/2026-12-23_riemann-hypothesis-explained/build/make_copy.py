@@ -38,7 +38,7 @@ Levent Alpöge's note: alpo.ge/remark.pdf
 Lean FRO + Mathlib Initiative statement, Nov 21, 2026: leanprover-community.github.io/blog/posts/riemann-hypothesis/
 Andrew Sutherland (MIT), verification notes: math.mit.edu/~drew/grh/ and math.mit.edu/~drew/shortgrh/
 Michael Rubinstein, verification: mrubinst.github.io/grh-lean-verification/
-Compact proof (Luke Sernau, with Claude): github.com/lsernau/grh-lean
+Compact proof (Luke Sernau and Anthropic colleagues, with Claude): github.com/lsernau/grh-lean
 Clay Mathematics Institute: statement of Dec 4, 2026 and prize rules, claymath.org
 Anthropic research post, Aug 10, 2026: anthropic.com/research/riemann-zeta
 OpenAI's separate proof (Dec 12, 2026): math.uwaterloo.ca/~mrubinst/openai_erh/
