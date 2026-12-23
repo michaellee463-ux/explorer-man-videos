@@ -1,0 +1,62 @@
+For one hundred sixty-seven years, nobody could prove the most famous guess in mathematics. Then, in November twenty twenty-six, a mathematician working with an AI announced a proof... seventeen million lines long.
+    fɔːɹ wˈʌn hˈʌndɹɪd sˈɪkstisˈɛvən jˈɪɹz, nˈoʊbɑːdi kʊd pɹˈuːv ðə mˈoʊst fˈeɪməs ɡˈɛs ɪn mˌæθɪmˈæɾɪks. ðˈɛn, ɪn noʊvˈɛmbɚ twˈɛnti twˈɛntisˈɪks, ɐ mˌæθɪmɐtˈɪʃən wˈɜːkɪŋ wɪð ɐn ˌeɪˈaɪ ɐnˈaʊnst ɐ pɹˈuːf... sˈɛvəntˌiːn mˈɪliən lˈaɪnz lˈɔŋ.
+Computers have checked every line. No human has read it all.
+    kəmpjˈuːɾɚz hæv tʃˈɛkt ˈɛvɹi lˈaɪn. nˈoʊ hjˈuːmən hɐz ɹˈɛd ɪɾ ˈɔːl.
+So, is the Riemann hypothesis finally solved? What did the AI, Claude, actually do? And who gets the million dollar prize? First, here's what it says... in plain English.
+    sˈoʊ, ɪz ðə ɹˈiːmən haɪpˈɑːθəsˌɪs fˈaɪnəli sˈɑːlvd? wˌʌt dˈɪd ðɪ ˌeɪˈaɪ, klˈɔːd, ˈæktʃuːəli dˈuː? ænd hˌuː ɡˈɛts ðə mˈɪliən dˈɑːlɚ pɹˈaɪz? fˈɜːst, hˈɪɹz wʌt ɪt sˈɛz... ɪn plˈeɪn ˈɪŋɡlɪʃ.
+It starts with prime numbers: numbers you can only divide by one and themselves. Two, three, five, seven, eleven. Every other whole number is built by multiplying primes together. They're the atoms of arithmetic.
+    ɪt stˈɑːɹts wɪð pɹˈaɪm nˈʌmbɚz: nˈʌmbɚz juː kæn ˈoʊnli dᵻvˈaɪd baɪ wˈʌn ænd ðɛmsˈɛlvz. tˈuː, θɹˈiː, fˈaɪv, sˈɛvən, ᵻlˈɛvən. ˈɛvɹi ˈʌðɚ hˈoʊl nˈʌmbɚɹ ɪz bˈɪlt baɪ mˌʌltɪplˈaɪɪŋ pɹˈaɪmz təɡˈɛðɚ. ðeɪɚ ðɪ ˈæɾəmz ʌv ɚɹˈɪθmətˌɪk.
+But they show up with no obvious pattern. Two close together... then a long gap. There's no simple formula for the next one.
+    bˌʌt ðeɪ ʃˈoʊ ˌʌp wɪð nˈoʊ ˈɑːbviəs pˈætɚn. tˈuː klˈoʊs təɡˈɛðɚ... ðˈɛn ɐ lˈɔŋ ɡˈæp. ðɛɹz nˈoʊ sˈɪmpəl fˈɔːɹmjʊlə fɚðə nˈɛkst wˌʌn.
+Step back, though, and the chaos smooths out. As a teenager, Gauss noticed that primes thin out at a steady rate. Below one million, there are exactly seventy-eight thousand, four hundred ninety-eight primes. A smooth curve built on his idea predicts that number... to within one hundred thirty.
+    stˈɛp bˈæk, ðˌoʊ, ænd ðə kˈeɪɑːs smˈuːðs ˈaʊt. æz ɐ tˈiːneɪdʒɚ, ɡˈaʊs nˈoʊɾɪst ðæt pɹˈaɪmz θˈɪn ˈaʊt æɾə stˈɛdi ɹˈeɪt. bᵻlˌoʊ wˈʌn mˈɪliən, ðɛɹˌɑːɹ ɛɡzˈæktli sˈɛvəntiˈeɪt θˈaʊzənd, fˈɔːɹ hˈʌndɹɪd nˈaɪntiˈeɪt pɹˈaɪmz. ɐ smˈuːð kˈɜːv bˈɪlt ˌɔn hɪz aɪdˈiə pɹɪdˈɪkts ðæt nˈʌmbɚ... tʊ wɪðˌɪn wˈʌn hˈʌndɹɪd θˈɜːɾi.
+In eighteen fifty-nine, Bernhard Riemann found what controls that small error. In one short paper, he tied the primes to a single function: the zeta function.
+    ɪn ˈeɪtiːn fˈɪftinˈaɪn, bˈɜːnhɑːɹd ɹˈiːmən fˈaʊnd wʌt kəntɹˈoʊlz ðæt smˈɔːl ˈɛɹɚ. ɪn wˈʌn ʃˈɔːɹt pˈeɪpɚ, hiː tˈaɪd ðə pɹˈaɪmz tʊ ɐ sˈɪŋɡəl fˈʌŋkʃən: ðə zˈeɪɾə fˈʌŋkʃən.
+Picture it as a landscape. At certain special points, its height drops to exactly zero. Those points are called the zeros.
+    pˈɪktʃɚɹ ɪɾ æz ɐ lˈændskeɪp. æt sˈɜːʔn spˈɛʃəl pˈɔɪnts, ɪts hˈaɪt dɹˈɑːps tʊ ɛɡzˈæktli zˈiəɹoʊ. ðoʊz pˈɔɪnts ɑːɹ kˈɔːld ðə zˈiəɹoʊz.
+And here's the magic. Every zero adds one wave to the smooth curve. Add a few waves... then dozens... and the curve bends into the exact staircase of the primes. The zeros are the hidden notes in the music of the primes.
+    ænd hˈɪɹz ðə mˈædʒɪk. ˈɛvɹi zˈiəɹoʊ ˈædz wˈʌn wˈeɪv tə ðə smˈuːð kˈɜːv. ˈæd ɐ fjˈuː wˈeɪvz... ðˈɛn dˈʌzənz... ænd ðə kˈɜːv bˈɛndz ˌɪntʊ ðɪ ɛɡzˈækt stˈɛɹkeɪs ʌvðə pɹˈaɪmz. ðə zˈiəɹoʊz ɑːɹ ðə hˈɪdən nˈoʊts ɪnðə mjˈuːzɪk ʌvðə pɹˈaɪmz.
+Riemann worked out where the first few zeros are. They all sit on one perfectly straight line. And he suspected... every single one does. All infinitely many.
+    ɹˈiːmən wˈɜːkt ˈaʊt wˌɛɹ ðə fˈɜːst fjˈuː zˈiəɹoʊz ɑːɹ. ðeɪ ˈɔːl sˈɪt ˌɔn wˈʌn pˈɜːfɛktli stɹˈeɪt lˈaɪn. ænd hiː səspˈɛktᵻd... ˈɛvɹi sˈɪŋɡəl wˈʌn dˈʌz. ˈɔːl ˈɪnfɪnətli mˈɛni.
+That's the Riemann hypothesis. In plain English: the primes are spread as evenly as they possibly can be. That smooth estimate never drifts far from the truth.
+    ðæts ðə ɹˈiːmən haɪpˈɑːθəsˌɪs. ɪn plˈeɪn ˈɪŋɡlɪʃ: ðə pɹˈaɪmz ɑːɹ spɹˈɛd æz ˈiːvənli æz ðeɪ pˈɑːsᵻbli kæn bˈiː. ðæt smˈuːð ˈɛstᵻmət nˈɛvɚ dɹˈɪfts fˈɑːɹ fɹʌmðə tɹˈuːθ.
+Since then, computers have checked more than ten trillion zeros. Every one is on the line.
+    sˈɪns ðˈɛn, kəmpjˈuːɾɚz hæv tʃˈɛkt mˈɔːɹ ðɐn tˈɛn tɹˈɪliən zˈiəɹoʊz. ˈɛvɹi wˈʌn ɪz ɔnðə lˈaɪn.
+But ten trillion out of infinity... is zero percent. Checking can never finish. Only a proof covers them all.
+    bˌʌt tˈɛn tɹˈɪliən ˌaʊɾəv ɪnfˈɪnᵻɾi... ɪz zˈiəɹoʊ pɚsˈɛnt. tʃˈɛkɪŋ kæn nˈɛvɚ fˈɪnɪʃ. ˈoʊnli ɐ pɹˈuːf kˈʌvɚz ðˌɛm ˈɔːl.
+Many results in mathematics begin with the words: if the Riemann hypothesis is true. And since the year two thousand, a proof has been worth one million dollars.
+    mˈɛni ɹɪzˈʌlts ɪn mˌæθɪmˈæɾɪks bɪɡˈɪn wɪððə wˈɜːdz: ɪf ðə ɹˈiːmən haɪpˈɑːθəsˌɪs ɪz tɹˈuː. ænd sˈɪns ðə jˈɪɹ tˈuː θˈaʊzənd, ɐ pɹˈuːf hˈæzbiːn wˈɜːθ wˈʌn mˈɪliən dˈɑːlɚz.
+Then came November twentieth, twenty twenty-six. Levent Alpöge, a mathematician at the AI company Anthropic, posted a four page note. It said: I believe I have, working with Claude, discovered a proof of the Riemann hypothesis.
+    ðˈɛn kˈeɪm noʊvˈɛmbɚ twˈɛntiəθ, twˈɛnti twˈɛntisˈɪks. lɛvˈɛnt ɑːlpəɡˈeɪ, ɐ mˌæθɪmɐtˈɪʃən æt ðɪ ˌeɪˈaɪ kˈʌmpəni ænθɹˈɑːpɪk, pˈoʊstᵻd ɐ fˈɔːɹ pˈeɪdʒ nˈoʊt. ɪt sˈɛd: aɪ bᵻlˈiːv aɪ hˈæv, wˈɜːkɪŋ wɪð klˈɔːd, dɪskˈʌvɚd ɐ pɹˈuːf ʌvðə ɹˈiːmən haɪpˈɑːθəsˌɪs.
+But the proof wasn't written for people. It was written in Lean, a programming language for mathematics, where software checks every single step. More than seventeen million lines of it.
+    bˌʌt ðə pɹˈuːf wˈʌznt ɹˈɪʔn fɔːɹ pˈiːpəl. ɪt wʌz ɹˈɪʔn ɪn lˈiːn, ɐ pɹˈoʊɡɹæmɪŋ lˈæŋɡwɪdʒ fɔːɹ mˌæθɪmˈæɾɪks, wˌɛɹ sˈɔftwɛɹ tʃˈɛks ˈɛvɹi sˈɪŋɡəl stˈɛp. mˈɔːɹ ðɐn sˈɛvəntˌiːn mˈɪliən lˈaɪnz ʌv ɪt.
+Read one line every second, without ever stopping, and you'd need two hundred days.
+    ɹˈiːd wˈʌn lˈaɪn ˈɛvɹi sˈɛkənd, wɪðˌaʊt ˈɛvɚ stˈɑːpɪŋ, ænd juːd nˈiːd tˈuː hˈʌndɹɪd dˈeɪz.
+So mathematicians did the one thing they could: they ran the checkers. Dozens of people compiled it. Independent programs re-checked every step. About a day later, the groups behind Lean announced they had full confidence... the proof is correct.
+    sˌoʊ mˌæθɪmɐtˈɪʃənz dˈɪd ðə wˈʌn θˈɪŋ ðeɪ kˈʊd: ðeɪ ɹˈæn ðə tʃˈɛkɚz. dˈʌzənz ʌv pˈiːpəl kəmpˈaɪld ɪt. ˌɪndᵻpˈɛndənt pɹˈoʊɡɹæmz ɹˌiːtʃˈɛkt ˈɛvɹi stˈɛp. ɐbˌaʊt ɐ dˈeɪ lˈeɪɾɚ, ðə ɡɹˈuːps bᵻhˌaɪnd lˈiːn ɐnˈaʊnst ðeɪ hæd fˈʊl kˈɑːnfɪdəns... ðə pɹˈuːf ɪz kɚɹˈɛkt.
+So what did Claude actually do? It did not solve this alone. For six weeks, Alpöge guided it, his expertise driving attempt after attempt.
+    sˌoʊ wʌt dˈɪd klˈɔːd ˈæktʃuːəli dˈuː? ɪt dɪdnˌɑːt sˈɑːlv ðɪs ɐlˈoʊn. fɔːɹ sˈɪks wˈiːks, ɑːlpəɡˈeɪ ɡˈaɪdᵻd ɪt, hɪz ˌɛkspɚtˈiːz dɹˈaɪvɪŋ ɐtˈɛmpt ˈæftɚɹ ɐtˈɛmpt.
+Claude suggested ideas, helped turn the argument into Lean code, and checked its own work with that same software, again and again.
+    klˈɔːd sədʒˈɛstᵻd aɪdˈiəz, hˈɛlpt tˈɜːn ðɪ ˈɑːɹɡjuːmənt ˌɪntʊ lˈiːn kˈoʊd, ænd tʃˈɛkt ɪts ˈoʊn wˈɜːk wɪð ðæt sˈeɪm sˈɔftwɛɹ, ɐɡˈɛn ænd ɐɡˈɛn.
+Alpöge wrote that some key suggestions came from Claude. And near the finish line, in his words... Claude far outpaced me.
+    ɑːlpəɡˈeɪ ɹˈoʊt ðæt sˌʌm kˈiː sədʒˈɛstʃənz kˈeɪm fɹʌm klˈɔːd. ænd nˌɪɹ ðə fˈɪnɪʃ lˈaɪn, ɪn hɪz wˈɜːdz... klˈɔːd fˈɑːɹ aʊtpˈeɪst mˌiː.
+Here's the twist. Just three months earlier, Anthropic reported that Claude had tried this same problem. It tested six hundred fifty ideas. None of them worked.
+    hˈɪɹz ðə twˈɪst. dʒˈʌst θɹˈiː mˈʌnθs ˈɜːlɪɚ, ænθɹˈɑːpɪk ɹᵻpˈɔːɹɾᵻd ðæt klˈɔːd hæd tɹˈaɪd ðɪs sˈeɪm pɹˈɑːbləm. ɪt tˈɛstᵻd sˈɪks hˈʌndɹɪd fˈɪfti aɪdˈiəz. nˈʌn ʌv ðˌɛm wˈɜːkt.
+But there's a catch. Checked is not the same as understood. Does Alpöge understand his own proof? In his words: not yet.
+    bˌʌt ðɛɹz ɐ kˈætʃ. tʃˈɛkt ɪz nˌɑːt ðə sˈeɪm æz ˌʌndɚstˈʊd. dˈʌz ɑːlpəɡˈeɪ ˌʌndɚstˈænd hɪz ˈoʊn pɹˈuːf? ɪn hɪz wˈɜːdz: nˌɑːt jˈɛt.
+Early write-ups say it borrows a strategy that cracked a simpler cousin of this problem decades ago. But the full argument is still being untangled.
+    ˈɜːli ɹˈaɪtˌʌps sˈeɪ ɪt bˈɑːɹoʊz ɐ stɹˈæɾədʒi ðæt kɹˈækt ɐ sˈɪmplɚ kˈʌzən ʌv ðɪs pɹˈɑːbləm dˈɛkeɪdz ɐɡˈoʊ. bˌʌt ðə fˈʊl ˈɑːɹɡjuːmənt ɪz stˈɪl bˌiːɪŋ ʌntˈæŋɡəld.
+Five days later, the proof had been squeezed down to about seventy-six thousand lines of code. And mathematicians are now working to turn it into ideas a human can follow.
+    fˈaɪv dˈeɪz lˈeɪɾɚ, ðə pɹˈuːf hɐdbɪn skwˈiːzd dˌaʊn tʊ ɐbˌaʊt sˈɛvəntisˈɪks θˈaʊzənd lˈaɪnz ʌv kˈoʊd. ænd mˌæθɪmɐtˈɪʃənz ɑːɹ nˈaʊ wˈɜːkɪŋ tə tˈɜːn ɪɾ ˌɪntʊ aɪdˈiəz ɐ hjˈuːmən kæn fˈɑːloʊ.
+As Andrew Sutherland of MIT put it: we know now that the Riemann hypothesis is true. But an argument other mathematicians can understand? By that standard, he says, we don't have a proof yet. And for some mathematicians, understanding is the whole point.
+    æz ˈændɹuː sˈʌðɜːlənd ʌv ˌɛmˌaɪtˈiː pˈʊt ɪt: wiː nˈoʊ nˈaʊ ðætðə ɹˈiːmən haɪpˈɑːθəsˌɪs ɪz tɹˈuː. bˌʌt ɐn ˈɑːɹɡjuːmənt ˈʌðɚ mˌæθɪmɐtˈɪʃənz kæn ˌʌndɚstˈænd? baɪ ðæt stˈændɚd, hiː sˈɛz, wiː dˈoʊnt hæv ɐ pɹˈuːf jˈɛt. ænd fɔːɹ sˌʌm mˌæθɪmɐtˈɪʃənz, ˌʌndɚstˈændɪŋ ɪz ðə hˈoʊl pˈɔɪnt.
+So, is the Riemann hypothesis solved? Checked by computers: yes. Understood by humans: not yet.
+    sˈoʊ, ɪz ðə ɹˈiːmən haɪpˈɑːθəsˌɪs sˈɑːlvd? tʃˈɛkt baɪ kəmpjˈuːɾɚz: jˈɛs. ˌʌndɚstˈʊd baɪ hjˈuːmənz: nˌɑːt jˈɛt.
+And the million dollars? So far, nobody gets it. The rules require a published proof, at least two years of waiting, and broad acceptance by mathematicians. The Clay Institute called the announcement a moment of enormous historic significance... and said the road to human understanding will be arduous.
+    ænd ðə mˈɪliən dˈɑːlɚz? sˈoʊ fˌɑːɹ, nˈoʊbɑːdi ɡˈɛts ɪt. ðə ɹˈuːlz ɹᵻkwˈaɪɚɹ ɐ pˈʌblɪʃt pɹˈuːf, æt lˈiːst tˈuː jˈɪɹz ʌv wˈeɪɾɪŋ, ænd bɹˈɔːd ɐksˈɛptəns baɪ mˌæθɪmɐtˈɪʃənz. ðə klˈeɪ ˈɪnstɪtˌuːt kˈɔːld ðɪ ɐnˈaʊnsmənt ɐ mˈoʊmənt ʌv ɪnˈɔːɹməs hɪstˈɔːɹɪk sɪɡnˈɪfɪkəns... ænd sˈɛd ðə ɹˈoʊd tə hjˈuːmən ˌʌndɚstˈændɪŋ wɪl biː ˈɑːɹdjuːəs.
+Send this to the smartest person you know, and ask them one question.
+    sˈɛnd ðɪs tə ðə smˈɑːɹɾɪst pˈɜːsən juː nˈoʊ, ænd ˈæsk ðˌɛm wˈʌn kwˈɛstʃən.
+Would you trust a proof that no human has fully read? Yes, or no?
+    wʊd juː tɹˈʌst ɐ pɹˈuːf ðæt nˈoʊ hjˈuːmən hɐz fˈʊli ɹˈɛd? jˈɛs, ɔːɹ nˈoʊ?
+And if this proof holds, the primes were following Riemann's rule... all along.
+    ænd ɪf ðɪs pɹˈuːf hˈoʊldz, ðə pɹˈaɪmz wɜː fˈɑːloʊɪŋ ɹˈiːmənz ɹˈuːl... ˈɔːl ɐlˈɔŋ.

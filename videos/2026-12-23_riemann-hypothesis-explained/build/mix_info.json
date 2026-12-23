@@ -1,0 +1,13 @@
+{
+ "duration": 291.93333333333334,
+ "impact_at": 179.841625,
+ "sound_effects": [
+  "one low impact right after the checkers' verdict (\"...the proof is correct.\")"
+ ],
+ "whoosh_or_transition_effects": 0,
+ "voice": "Kokoro am_puck",
+ "voice_peak": 0.9300000667572021,
+ "bed_peak": 0.05,
+ "impact_peak": 0.6154850016184037,
+ "bed_to_voice_rms_db": -23.499127117298812
+}

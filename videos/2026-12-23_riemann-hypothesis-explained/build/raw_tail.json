@@ -1,0 +1,312 @@
+[
+ {
+  "key": "hook",
+  "raw_len": 13.525,
+  "kept": [
+   0.19270833333333334,
+   12.792291666666667
+  ],
+  "max_abs_removed_head": 6.623854005738394e-06,
+  "max_abs_removed_tail": 0.004359540529549122
+ },
+ {
+  "key": "hook2",
+  "raw_len": 4.1,
+  "kept": [
+   0.16491666666666666,
+   3.582333333333333
+  ],
+  "max_abs_removed_head": 7.076843303366331e-06,
+  "max_abs_removed_tail": 0.00428640516474843
+ },
+ {
+  "key": "tease",
+  "raw_len": 11.25,
+  "kept": [
+   0.17733333333333334,
+   10.517125
+  ],
+  "max_abs_removed_head": 5.511698418558808e-06,
+  "max_abs_removed_tail": 0.004340416751801968
+ },
+ {
+  "key": "primes",
+  "raw_len": 14.0,
+  "kept": [
+   0.187625,
+   13.2255
+  ],
+  "max_abs_removed_head": 5.790780505776638e-06,
+  "max_abs_removed_tail": 0.005539220757782459
+ },
+ {
+  "key": "random",
+  "raw_len": 7.725,
+  "kept": [
+   0.173875,
+   7.019416666666666
+  ],
+  "max_abs_removed_head": 9.991074421122903e-07,
+  "max_abs_removed_tail": 0.004015165846794844
+ },
+ {
+  "key": "gauss",
+  "raw_len": 17.05,
+  "kept": [
+   0.163,
+   16.307791666666667
+  ],
+  "max_abs_removed_head": 3.1886218039289815e-06,
+  "max_abs_removed_tail": 0.0038114653434604406
+ },
+ {
+  "key": "riemann",
+  "raw_len": 10.375,
+  "kept": [
+   0.1915,
+   9.585875
+  ],
+  "max_abs_removed_head": 4.0357704165217e-06,
+  "max_abs_removed_tail": 0.004209870006889105
+ },
+ {
+  "key": "land",
+  "raw_len": 8.15,
+  "kept": [
+   0.16945833333333332,
+   7.486083333333333
+  ],
+  "max_abs_removed_head": 2.3624922960152617e-06,
+  "max_abs_removed_tail": 0.005097360350191593
+ },
+ {
+  "key": "waves",
+  "raw_len": 13.975,
+  "kept": [
+   0.19129166666666667,
+   13.239291666666666
+  ],
+  "max_abs_removed_head": 7.452770660165697e-06,
+  "max_abs_removed_tail": 0.005054192617535591
+ },
+ {
+  "key": "hyp",
+  "raw_len": 10.15,
+  "kept": [
+   0.18641666666666667,
+   9.403916666666667
+  ],
+  "max_abs_removed_head": 4.9042782848118804e-06,
+  "max_abs_removed_tail": 0.004908863455057144
+ },
+ {
+  "key": "plain",
+  "raw_len": 10.4,
+  "kept": [
+   0.17979166666666666,
+   9.677833333333334
+  ],
+  "max_abs_removed_head": 2.802402605084353e-06,
+  "max_abs_removed_tail": 0.004317409358918667
+ },
+ {
+  "key": "check",
+  "raw_len": 5.65,
+  "kept": [
+   0.14829166666666665,
+   5.082708333333334
+  ],
+  "max_abs_removed_head": 1.5302535985028953e-06,
+  "max_abs_removed_tail": 0.005092197097837925
+ },
+ {
+  "key": "never",
+  "raw_len": 7.4,
+  "kept": [
+   0.17166666666666666,
+   6.723875
+  ],
+  "max_abs_removed_head": 1.974269252968952e-06,
+  "max_abs_removed_tail": 0.004673968069255352
+ },
+ {
+  "key": "stakes",
+  "raw_len": 10.2,
+  "kept": [
+   0.17879166666666665,
+   9.493708333333334
+  ],
+  "max_abs_removed_head": 4.255030944477767e-06,
+  "max_abs_removed_tail": 0.003653388237580657
+ },
+ {
+  "key": "nov20",
+  "raw_len": 15.15,
+  "kept": [
+   0.18783333333333332,
+   14.448583333333334
+  ],
+  "max_abs_removed_head": 5.892738954571541e-06,
+  "max_abs_removed_tail": 0.003876663977280259
+ },
+ {
+  "key": "lean",
+  "raw_len": 11.475,
+  "kept": [
+   0.1975,
+   10.634583333333333
+  ],
+  "max_abs_removed_head": 4.24872268922627e-06,
+  "max_abs_removed_tail": 0.004775519482791424
+ },
+ {
+  "key": "scale",
+  "raw_len": 5.05,
+  "kept": [
+   0.163875,
+   4.500333333333334
+  ],
+  "max_abs_removed_head": 1.645011366235849e-06,
+  "max_abs_removed_tail": 0.005630821455270052
+ },
+ {
+  "key": "verify",
+  "raw_len": 15.05,
+  "kept": [
+   0.17691666666666667,
+   14.344833333333334
+  ],
+  "max_abs_removed_head": 5.3529752221948e-06,
+  "max_abs_removed_tail": 0.004518868401646614
+ },
+ {
+  "key": "claude1",
+  "raw_len": 9.3,
+  "kept": [
+   0.160875,
+   8.586125
+  ],
+  "max_abs_removed_head": 1.632271050766576e-06,
+  "max_abs_removed_tail": 0.004371941089630127
+ },
+ {
+  "key": "claude2",
+  "raw_len": 8.525,
+  "kept": [
+   0.169,
+   7.786583333333334
+  ],
+  "max_abs_removed_head": 1.239716880263586e-06,
+  "max_abs_removed_tail": 0.0041574751958251
+ },
+ {
+  "key": "claude3",
+  "raw_len": 8.125,
+  "kept": [
+   0.17679166666666668,
+   7.441708333333334
+  ],
+  "max_abs_removed_head": 1.935908812811249e-06,
+  "max_abs_removed_tail": 0.004528068471699953
+ },
+ {
+  "key": "aug",
+  "raw_len": 9.975,
+  "kept": [
+   0.19095833333333334,
+   9.311083333333332
+  ],
+  "max_abs_removed_head": 3.1837093956710305e-06,
+  "max_abs_removed_tail": 0.004802322015166283
+ },
+ {
+  "key": "catch",
+  "raw_len": 7.55,
+  "kept": [
+   0.173875,
+   6.761833333333334
+  ],
+  "max_abs_removed_head": 1.6566888234592625e-06,
+  "max_abs_removed_tail": 0.004259366542100906
+ },
+ {
+  "key": "how",
+  "raw_len": 9.65,
+  "kept": [
+   0.19233333333333333,
+   8.946
+  ],
+  "max_abs_removed_head": 3.7947370401525404e-06,
+  "max_abs_removed_tail": 0.0039013433270156384
+ },
+ {
+  "key": "shrink",
+  "raw_len": 11.125,
+  "kept": [
+   0.19475,
+   10.310916666666667
+  ],
+  "max_abs_removed_head": 6.552036666107597e-06,
+  "max_abs_removed_tail": 0.00437865499407053
+ },
+ {
+  "key": "mit",
+  "raw_len": 15.5,
+  "kept": [
+   0.19158333333333333,
+   14.7385
+  ],
+  "max_abs_removed_head": 4.312315013521584e-06,
+  "max_abs_removed_tail": 0.0036222890485078096
+ },
+ {
+  "key": "v1",
+  "raw_len": 6.925,
+  "kept": [
+   0.1615,
+   6.186875
+  ],
+  "max_abs_removed_head": 1.3886357237424818e-06,
+  "max_abs_removed_tail": 0.0050941393710672855
+ },
+ {
+  "key": "prize",
+  "raw_len": 17.6,
+  "kept": [
+   0.19016666666666668,
+   16.936083333333332
+  ],
+  "max_abs_removed_head": 4.165842710790457e-06,
+  "max_abs_removed_tail": 0.00355535582639277
+ },
+ {
+  "key": "share",
+  "raw_len": 4.375,
+  "kept": [
+   0.15441666666666667,
+   3.8365
+  ],
+  "max_abs_removed_head": 1.6350151099686627e-06,
+  "max_abs_removed_tail": 0.004703850485384464
+ },
+ {
+  "key": "comment",
+  "raw_len": 4.425,
+  "kept": [
+   0.1655,
+   3.874416666666667
+  ],
+  "max_abs_removed_head": 4.897149665339384e-06,
+  "max_abs_removed_tail": 0.0049575744196772575
+ },
+ {
+  "key": "outro",
+  "raw_len": 4.9,
+  "kept": [
+   0.16433333333333333,
+   4.347416666666667
+  ],
+  "max_abs_removed_head": 1.1239723107792088e-06,
+  "max_abs_removed_tail": 0.004898130893707275
+ }
+]

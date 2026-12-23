@@ -1,0 +1,10 @@
+Line-count bars (measured in the final video):
+  original bar: 1500 px wide (drawn 1500) = 15,531,759 lines of code
+  compact sliver: drawn 7.38 px wide in the rendered frame (should be 7.35 px = 76,149 lines of code; it is drawn in 1/8-pixel steps) -> ratio 203x, true 204.0x
+  the same sliver measured in the final mp4 (after H.264 compression): 7.38 px of cyan
+Six-week timeline (Oct 6 -> Nov 20, 2026 = 45 days on 1,260 px, i.e. 28 px per day):
+  gold span measured 334 to 1475 px = 40.8 days (should be 41: Oct 6 -> Nov 16); the white end ticks, 6 px wide and centred on 330 and 1478 px, cover the last 3 px at each end: tick centre to tick centre = 1,148 px = 41.0 days
+Prime staircase chart (gauss scene): x = 230 + n / N * 1460 px, y = 890 - count / (1.08 * max) * 600 px; both curves use the same mapping (linear axes).
+Riemann-formula chart (waves scene): x = 170 + (x - 2) / 98 * 1580 px, y = 900 - value / 26.5 * 650 px (linear axes, x from 2 to 100).
+Error chart (plain scene): x logarithmic from 10 to 1,000,000; y linear, 0 to 570 (the bound reaches 549.7 at one million; the real error there is 129.5).
+Zeros-checked bars (check scene): logarithmic lengths, labelled as such on screen.
