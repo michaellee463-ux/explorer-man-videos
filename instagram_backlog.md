@@ -27,3 +27,5 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-20 | videos/2026-11-07_drive-to-the-sun | How Long Would It Take to DRIVE to the Sun? 🚗☀️ (catch-up, 0:52, scheduled 11:00 ET; Metricool 476900636) |
 | 2026-12-21 | videos/2026-11-08_lightning-vs-sun | Lightning vs. the Sun's Surface: Which Is HOTTER? ⚡☀️ (catch-up, 0:32, scheduled 11:00 ET; Metricool 478369129) |
 | 2026-12-22 | videos/2026-11-09_all-earths-water-one-ball | All of Earth's Water in ONE Ball Is Shockingly Small 🌍💧 (catch-up, 0:31, scheduled 11:00 ET; Metricool 480291330) |
+| 2026-12-23 | videos/2026-12-23_riemann-hypothesis-explained | Riemann Hypothesis SOLVED? 🤯 What Claude AI Actually Did (Plain English) (new video, 16:00 ET; Metricool 482195524) |
+| 2026-12-23 | videos/2026-11-10_voyager-one-light-day | Voyager 1 Is About to Be 1 LIGHT-DAY From Earth 🚀🤯 (catch-up, 0:41, scheduled 11:00 ET) |
