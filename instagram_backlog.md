@@ -31,3 +31,4 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-23 | videos/2026-11-10_voyager-one-light-day | Voyager 1 Is About to Be 1 LIGHT-DAY From Earth 🚀🤯 (catch-up, 0:41, scheduled 11:00 ET; Metricool 482217156) |
 | 2026-12-24 | videos/2026-11-11_journey-to-earths-center | How Deep Have We REALLY Dug? Journey to the Center of the Earth (catch-up, long-form 3:43, scheduled 11:00 ET; Metricool 484072624) |
 | 2026-12-25 | videos/2026-11-12_you-vs-blue-whale-heart | You vs. a Blue Whale's Heart 🐋❤️ (catch-up, 0:33, scheduled 11:00 ET; Metricool 485447549) |
+| 2026-12-26 | videos/2026-11-12_strep-throat-heart | How a Sore Throat Can Damage Your HEART ❤️🦠 (catch-up, 0:40 Puck-voice version, scheduled 11:00 ET) |
