@@ -34,4 +34,4 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-26 | videos/2026-11-12_strep-throat-heart | How a Sore Throat Can Damage Your HEART ❤️🦠 (catch-up, 0:40 Puck-voice version, scheduled 11:00 ET; Metricool 486654814) |
 | 2026-12-27 | videos/2026-11-13_starship-biggest-rocket | How Big Is Starship, REALLY? 🚀 (catch-up, scheduled 11:00 ET; Metricool 488066014) |
 | 2026-12-28 | videos/2026-11-14_leonids-sand-grain | What Happens When Sand Hits Earth at 44 Miles PER SECOND? 🌠 (catch-up, 1:09, scheduled 11:00 ET; Metricool 489812661) |
-| 2026-12-29 | videos/2026-11-15_humanity-in-a-sugar-cube | You vs. a Sugar Cube: All 8 Billion of Us Fit Inside 🤯 (catch-up, 1:03, scheduled 11:00 ET) |
+| 2026-12-29 | videos/2026-11-15_humanity-in-a-sugar-cube | You vs. a Sugar Cube: All 8 Billion of Us Fit Inside 🤯 (catch-up, 1:03, scheduled 11:00 ET; Metricool 491912948) |
