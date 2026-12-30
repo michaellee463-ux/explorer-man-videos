@@ -1,0 +1,13 @@
+{
+ "duration": 260.1,
+ "impact_at": 68.9787,
+ "sound_effects": [
+  "one low impact right after \"...you need this.\""
+ ],
+ "whoosh_or_transition_effects": 0,
+ "voice": "Kokoro am_puck",
+ "integrated_lufs": -16.0,
+ "peak": 0.755,
+ "bed_under_voice_db": -24.5,
+ "gap_after_reveal_s": 1.0
+}

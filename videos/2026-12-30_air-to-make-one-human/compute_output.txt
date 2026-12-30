@@ -1,0 +1,49 @@
+== 1. the person
+listed elements 70.078 kg; O+C+H+N = 67.8 kg = 96.9 % of 70 kg; the rest = 2.2 kg (3.1 %)
+atoms 6.720e+27; share by atoms: {'O': '24.09%', 'C': '11.94%', 'H': '62.23%', 'N': '1.15%', 'Ca': '0.22%', 'P': '0.23%', 'K': '0.03%', 'S': '0.04%', 'Na': '0.04%', 'Cl': '0.02%', 'Mg': '0.01%', 'Fe': '0.00%'}  O+C+H+N = 99.41 %
+   after N: 1.8 kg = 2.6 % of the body mass
+   after O: 44.8 kg = 64.0 % of the body mass
+   after H: 51.8 kg = 74.0 % of the body mass
+   after C: 67.8 kg = 96.9 % of the body mass
+== 2. the air (20 C, 1 atm, 50 % RH)
+saturation vapour pressure 2333 Pa; water vapour 8.62 g/m3; density of the air 1.1990 kg/m3; CO2 0.776 g/m3 (carbon 0.2118 g/m3)
+water vapour = 1.15 % of the molecules; out of 10,000 dry-air molecules: N2 7808, O2 2095, Ar 93, CO2 4.3
+== 3. machine 1: sort the atoms that are already there
+nitrogen from N2               1.8 kg / 898.8801 g per m3 =       2.00 m3 = cube   1.26 m =    4.1 ft; mass of that air          2 kg
+oxygen from O2                43.0 kg / 275.4156 g per m3 =     156.13 m3 = cube   5.38 m =   17.7 ft; mass of that air        187 kg
+hydrogen from water vapour     7.0 kg /   0.9647 g per m3 =   7,256.41 m3 = cube  19.36 m =   63.5 ft; mass of that air      8,701 kg
+carbon from CO2               16.0 kg /   0.2118 g per m3 =  75,533.00 m3 = cube  42.27 m =  138.7 ft; mass of that air     90,566 kg
+   water needed for the hydrogen: 62.6 kg; CO2 needed for the carbon: 58.6 kg
+   (hydrogen at 20 C and 30 % humidity: 12,094 m3)
+   (hydrogen at 25 C and 70 % humidity: 3,891 m3)
+   (hydrogen at 30 C and 80 % humidity: 2,584 m3)
+BIGGEST CUBE = carbon: 75,533 m3 = 42.3 m = 139 ft; Olympic pools (2,500 m3) 30.2; tonnes of air 91; Statue of Liberty (heel to torch 46.05 m) 92 %; floors at 3.3 m 12.8; US floors at 11 ft 12.6
+   breathing 15.7 m3/day: 4,811 days = 13.2 years
+   breathing 16.0 m3/day: 4,721 days = 12.9 years
+   volume ratio carbon cube / nitrogen cube = 37,720
+   ideal (thermodynamic) minimum work to pull that CO2 out of the air, RT ln(1/x): 7.0 kWh
+== 4. machine 2: rebuild the nuclei
+70 kg of air = 58.4 m3 = cube 3.88 m = 12.7 ft; floor area with an 8 ft (2.44 m) ceiling 23.9 m2 = 258 sq ft = about 16.1 x 16.1 ft; volume ratio machine 1 / machine 2 = 1,294
+dry air: protons 49.9 % of the nucleons (human 54.9 %); mass gained 33.5 g -> minimum energy 3.01e+15 J = 0.72 million tonnes of TNT = 48 x Hiroshima (15 kt)
+air at 50 % humidity: protons 50.0 % of the nucleons (human 54.9 %); mass gained 33.2 g -> minimum energy 2.99e+15 J = 0.71 million tonnes of TNT = 48 x Hiroshima (15 kt)
+   dry: 0.84 TWh; world electricity 2025 = 10,730 TWh / 33.8 % = 31,746 TWh a year -> 14 minutes of the whole world; a 1 GW power plant: 35 days
+   50 % RH: 0.83 TWh; world electricity 2025 = 10,730 TWh / 33.8 % = 31,746 TWh a year -> 14 minutes of the whole world; a 1 GW power plant: 35 days
+   energy to take a nucleus completely apart, MeV per nucleon: {'H from O-16 (16 H per O)': 7.59, 'H from N-14 (14 H per N)': 7.08}
+   hydrogen alone: 4.18e+27 atoms x 8 MeV = 5.36e+15 J
+   Rutherford: N-14 + He-4 -> O-17 + H-1, Q = -1.192 MeV; protons 7 + 2 = 8 + 1; nucleons 14 + 4 = 17 + 1
+== 5. carbon-14: nitrogen from the air turned into carbon
+   1.64 atoms/cm2/s -> 8.37e+18 atoms/s = 6.1 kg a year
+   1.88 atoms/cm2/s -> 9.59e+18 atoms/s = 7.0 kg a year
+   carbon atoms in the body 8.02e+26; C-14 atoms at 1.2e-12: 9.63e+14; decays per second 3,710
+== 6. building time
+IBM: 35 atoms in 22 h -> 5.02e+23 years = 3.64e+13 x the age of the universe
+one billion atoms per second: 2.22e+11 years = 16.1 x the age of the universe
+one trillion atoms per second: 2.22e+08 years
+== 7. breathing it back out
+2.3 lb CO2 a day = 1.043 kg = 285 g of carbon a day; 16 kg in 56 days
+== 8. how many people are in the sky
+atmosphere carbon 912 Gt (2.124 Gt per ppm) / 16 kg = 5.70e+13 people; / 8.3 billion = 6,864 x everyone alive
+== 9. other checks for the pictures
+statue 46.05 m = 151 ft; 1.75 m person beside a 1.26 m cube = 72 % of the height (chest); hydrogen cube / 3.2 m per storey = 6.1 storeys
+the biggest cube contains enough of all four: True {'N': 2.0, 'O': 156.1, 'H': 7256.4, 'C': 75533.0}
+C-14 decays: HPS gives 3.08 kBq for a 70 kg person = 3,080 per second; from 16 kg of carbon 3,710 per second

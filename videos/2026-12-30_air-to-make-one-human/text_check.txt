@@ -1,0 +1,58 @@
+frames checked: 2602; different texts: 445
+--- outside the safe frame
+--- overlapping texts
+  'CARBON' x '10,000': 60.7-60.7 s (1 frames)
+  'CARBON' x 'MOLECULES OF AIR': 60.7-60.7 s (1 frames)
+  'CARBON' x '(dry air)': 60.7-60.7 s (1 frames)
+  '3,000+' x 'C': 242.7-242.8 s (2 frames)
+  'carbon atoms in you' x 'Carbon-14': 242.7-242.8 s (2 frames)
+--- texts of 4+ words shown for less than 3.0 s (longest stretch at 60 %+ opacity)
+  2.4 s  'you probably ate something it made'  at 19.8; 100% of its words are spoken then
+  1.2 s  'OF AIR, FOR ONE PERSON'  at 77.3; 75% of its words are spoken then
+  1.2 s  '13 YEARS OF AIR'  at 81.3; 50% of its words are spoken then
+  2.3 s  'about 1,300× less air'  at 122.2; 75% of its words are spoken then
+  2.7 s  'MOVE ATOMS ONE BY ONE?'  at 168.0; 100% of its words are spoken then
+  0.2 s  '1 of 35 atoms'  at 170.5; 0% of its words are spoken then
+  0.1 s  '2 of 35 atoms'  at 170.7; 0% of its words are spoken then
+  0.2 s  '3 of 35 atoms'  at 170.8; 0% of its words are spoken then
+  0.2 s  '4 of 35 atoms'  at 171.0; 0% of its words are spoken then
+  0.1 s  '5 of 35 atoms'  at 171.2; 0% of its words are spoken then
+  0.2 s  '6 of 35 atoms'  at 171.3; 0% of its words are spoken then
+  0.1 s  '7 of 35 atoms'  at 171.5; 0% of its words are spoken then
+  0.2 s  '8 of 35 atoms'  at 171.6; 0% of its words are spoken then
+  0.2 s  '9 of 35 atoms'  at 171.8; 0% of its words are spoken then
+  0.1 s  '10 of 35 atoms'  at 172.0; 0% of its words are spoken then
+  0.2 s  '11 of 35 atoms'  at 172.1; 0% of its words are spoken then
+  0.1 s  '12 of 35 atoms'  at 172.3; 0% of its words are spoken then
+  0.2 s  '13 of 35 atoms'  at 172.4; 0% of its words are spoken then
+  0.1 s  '14 of 35 atoms'  at 172.6; 0% of its words are spoken then
+  0.2 s  '15 of 35 atoms'  at 172.7; 0% of its words are spoken then
+  0.2 s  '16 of 35 atoms'  at 172.9; 0% of its words are spoken then
+  0.1 s  '17 of 35 atoms'  at 173.1; 0% of its words are spoken then
+  0.2 s  '18 of 35 atoms'  at 173.2; 0% of its words are spoken then
+  0.1 s  '19 of 35 atoms'  at 173.4; 0% of its words are spoken then
+  0.2 s  '20 of 35 atoms'  at 173.5; 0% of its words are spoken then
+  0.2 s  '21 of 35 atoms'  at 173.7; 0% of its words are spoken then
+  0.1 s  '22 of 35 atoms'  at 173.9; 0% of its words are spoken then
+  0.2 s  '23 of 35 atoms'  at 174.0; 0% of its words are spoken then
+  0.1 s  '24 of 35 atoms'  at 174.2; 0% of its words are spoken then
+  0.2 s  '25 of 35 atoms'  at 174.3; 0% of its words are spoken then
+  0.2 s  '26 of 35 atoms'  at 174.5; 0% of its words are spoken then
+  0.1 s  '27 of 35 atoms'  at 174.7; 0% of its words are spoken then
+  0.2 s  '28 of 35 atoms'  at 174.8; 0% of its words are spoken then
+  0.1 s  '29 of 35 atoms'  at 175.0; 0% of its words are spoken then
+  0.2 s  '30 of 35 atoms'  at 175.1; 100% of its words are spoken then
+  0.2 s  '31 of 35 atoms'  at 175.3; 100% of its words are spoken then
+  0.1 s  '32 of 35 atoms'  at 175.5; 100% of its words are spoken then
+  0.2 s  '33 of 35 atoms'  at 175.6; 100% of its words are spoken then
+  0.1 s  '34 of 35 atoms'  at 175.8; 100% of its words are spoken then
+  2.1 s  '35 of 35 atoms'  at 175.9; 100% of its words are spoken then
+  1.7 s  'THE AGE OF THE UNIVERSE'  at 181.6; 100% of its words are spoken then
+  2.4 s  'NO KNOWN LAW SAYS NO'  at 203.9; 100% of its words are spoken then
+  2.4 s  'YOU EAT THE PLANT'  at 226.8; 100% of its words are spoken then
+  1.5 s  '(or something that ate the plant)'  at 227.7; 100% of its words are spoken then
+  1.8 s  'WAS ONCE IN THE SKY'  at 231.6; 100% of its words are spoken then
+  1.8 s  'carbon atoms in you'  at 241.1; 100% of its words are spoken then
+  1.4 s  'technically, we all are'  at 249.2; 100% of its words are spoken then
+  2.1 s  'WOULD IT BE YOU?'  at 253.8; 100% of its words are spoken then
+problems: 35

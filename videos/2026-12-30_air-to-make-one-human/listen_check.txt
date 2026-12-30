@@ -1,0 +1,46 @@
+hook     heard: 97% of your body could be made out of thin air. The same atoms are floating around you right now.
+hook2    heard: So how much air would it take to make one human, a room full, a house full, a stadium?
+tease    heard: Let's build the machine and find out. Fair warning, the last 3% is a nightmare and a working version of this machine already exists. You probably ate something it made today.
+sorter   heard: Machine 1 is a sorter, it can't change atoms, it just pulls the ones it needs out of the air and stacks them into one person, 154 pounds.
+         differences (script | heard): "A" | "one"
+nit      heard: First nitrogen, you only need about 2 kilos and air is mostly nitrogen, so it takes a cube of air that comes up to your chest.
+oxy      heard: Next oxygen 43 kilos more than half of you. Now the cube is almost 18 feet tall.
+hyd      heard: Hydrogen is harder. In air it hides in the water vapor. At 50% humidity that takes a cube about six stories tall.
+carb     heard: And then there's carbon, the backbone of life. You need 16 kilos. But in the air, carbon hides inside carbon dioxide. And out of every 10,000 molecules of air, only about 4 are carbon dioxide.
+cube     heard: So to find the carbon for one human, you need this.
+cube2    heard: About seventy-five thousand cubic meters of air, a cube almost as tall as the Statue of Liberty, thirty Olympic pools for one person.
+breath   heard: If you had to breathe it all in yourself, it would take about 13 years.
+stop     heard: So are we done 97% of a human and then the machine stops?
+miss     heard: Because the last 3% isn't in the air. No calcium, no bones, no phosphorus, no DNA, no iron, your blood can't carry oxygen. Apart from a few specks of dust, air just doesn't have them.
+alch     heard: So we need machine 2. Machine 2 doesn't sort atoms, it changes them.
+secret   heard: Here's the secret, every atom is made of the same parts. 7 protons, that's nitrogen, 8, oxygen, 20, calcium, change the number of protons and you change the element.
+bed      heard: And now you don't need a tower of air, you need your own weight in air, and that is one bedroom.
+real     heard: Is that even real? Yes. In 1919 Ernest Rutherford reported that he had broken nitrogen atoms by firing particles at them. What was left behind? Oxygen.
+cosmic   heard: Nature does it too. High above your head, cosmic rays turn a few kilos of the air's nitrogen into carbon every year. Some of it is inside you right now.
+bill     heard: But here's the bill. You're full of hydrogen and the core of a hydrogen atom is one single proton. To get that many, the machine has to tear bigger atoms apart.
+bill2    heard: Even a perfect machine would need the energy of about 48 Hiroshima bombs, for one person.
+asm      heard: Say you pay it, now you have to put about seven octillion atoms in the right places. That's a seven with twenty-seven zeros.
+ibm      heard: Can you even move atoms one at a time? Yes. In 1989, two scientists at IBM spelled three letters with 35 atoms. It took 22 hours.
+ibm2     heard: At that speed, one human would take 36 trillion times the age of the universe.
+law      heard: So does physics forbid it? In 1959 Richard Feynman gave his answer. The principles of physics, as far as I can see, do not speak against the possibility of maneuvering things atom by atom.
+clone    heard: There is one hard limit. Quantum physics won't let you perfectly copy the unknown state of even one atom, so an exact duplicate of you is out. But a human, no known law of physics says no.
+cell     heard: We're just nowhere close. In July 2026, scientists announced the first cell built from scratch that can grow and divide. It's a huge step and even they say, it isn't alive.
+plant    heard: But I told you this machine already exists. It's called a plant.
+plant2   heard: A leaf pulls carbon dioxide out of the air and uses sunlight to turn it into food. You eat the plant or something that ate the plant. Nearly every carbon atom in your body was once floating in the sky.
+back     heard: And you give it back in about two months you breathe out as much carbon as your whole body contains.
+decay    heard: Every second about 3,000 carbon atoms inside you even turn back into nitrogen, the main ingredient of air.
+share    heard: So send this to someone who's full of hot air. Technically, we all are.
+ask      heard: And tell me, if a machine built a copy of you out of thin air, would it be you, yes or no?
+outro    heard: Take a breath, you're not just using the air, you're borrowing it.
+lines with differences: 1 of 33
+bed2     heard: 16 feet by 16 feet, about 1300 times less air.
+         differences (script | heard): "thirteen" | "one thousand three"
+lines with differences: 1 of 34
+cosmic   heard: Nature does it too. High above your head. Cosmic rays turn six or seven kilos of the air's nitrogen into carbon every year. Some of it is inside you right now.
+law      heard: So does physics forbid it? In 1959, Richard Feynman gave his answer. The principles of physics, as far as I can see, do not speak against the possibility of maneuvering things atom by atom.
+clone    heard: There is one hard limit. Quantum physics won't let you perfectly copy the unknown state of even one atom. So an exact copy of you is out. But a human, no known law of physics says no.
+plant2   heard: A leaf pulls carbon dioxide out of the air and uses sunlight to turn it into food. You eat the plant or something that ate the plant. Nearly every carbon atom in your body was once floating in the sky.
+decay    heard: Every second more than 3,000 carbon atoms inside you even turn back into nitrogen, the main ingredient of air.
+lines with differences: 0 of 34
+cosmic   heard: Nature does it too. High above you, cosmic rays turn six or seven kilos of the air's nitrogen into carbon every year. Some of it is inside you right now.
+lines with differences: 0 of 34
