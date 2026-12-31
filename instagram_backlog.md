@@ -37,3 +37,5 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-29 | videos/2026-11-15_humanity-in-a-sugar-cube | You vs. a Sugar Cube: All 8 Billion of Us Fit Inside 🤯 (catch-up, 1:03, scheduled 11:00 ET; Metricool 491912948) |
 | 2026-12-30 | videos/2026-12-30_air-to-make-one-human | How Much AIR Do You Need to Make One HUMAN? 🤯 (new video, 16:00 ET; Metricool 493856276) |
 | 2026-12-30 | videos/2026-11-16_mars-jupiter-illusion | Mars and Jupiter Look Like They're Touching… They're 368 Million Miles Apart 🤯 (catch-up, 1:11, scheduled 11:00 ET; Metricool 493959977) |
+| 2026-12-31 | videos/2026-12-31_new-year-60-seconds | What the Universe Does in the 60-Second New Year's Eve Ball Drop 🎆🤯 (new video, 16:00 ET; Metricool 495818485) |
+| 2026-12-31 | videos/2026-11-16_earth-black-hole-marble | What If Earth Became a Black Hole? 🌍🕳️ (catch-up, 1:11, scheduled 11:00 ET) |
