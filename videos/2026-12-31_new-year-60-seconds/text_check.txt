@@ -1,0 +1,5 @@
+frames checked: 684; different texts: 560
+--- outside the safe frame
+--- overlapping texts
+--- texts of 4+ words shown for less than 3.0 s (longest stretch at 60 %+ opacity)
+problems: 0

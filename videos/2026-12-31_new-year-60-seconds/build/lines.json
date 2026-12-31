@@ -1,0 +1,87 @@
+[
+ {
+  "key": "hook",
+  "say": "The New Year's ball takes sixty seconds to drop. Watch what the universe does before it lands.",
+  "pause": 0.35
+ },
+ {
+  "key": "light",
+  "say": "In just over one second, its light could already be at the Moon.",
+  "pause": 0.35
+ },
+ {
+  "key": "light2",
+  "say": "And by zero? Forty-seven times farther.",
+  "pause": 0.4
+ },
+ {
+  "key": "blood",
+  "say": "Meanwhile, your body builds about a hundred and twenty million new red blood cells.",
+  "pause": 0.4
+ },
+ {
+  "key": "ghost",
+  "say": "And thousands of trillions of ghost particles, called neutrinos, fly straight through you. You feel nothing.",
+  "pause": 0.4
+ },
+ {
+  "key": "baby",
+  "say": "Around the world, about two hundred and fifty babies are born.",
+  "pause": 0.35
+ },
+ {
+  "key": "tease",
+  "say": "Keep watching that clock. The craziest number comes last.",
+  "pause": 0.4
+ },
+ {
+  "key": "spin",
+  "say": "A star no more than twenty miles wide spins almost forty-three thousand times.",
+  "pause": 0.4
+ },
+ {
+  "key": "hole",
+  "say": "One monster black hole swallows about two hundred Earths' worth of gas. And we're seeing it as it was twelve billion years ago.",
+  "pause": 0.4
+ },
+ {
+  "key": "nova",
+  "say": "And by our best rough estimate, around two thousand stars explode. The universe has fireworks too.",
+  "pause": 0.45
+ },
+ {
+  "key": "sun",
+  "say": "But the winner is the star you see every day. In these sixty seconds, our Sun gives off enough energy to power all of humanity...",
+  "pause": 0.3
+ },
+ {
+  "key": "sun2",
+  "say": "for more than thirty-five million years.",
+  "pause": 0.5
+ },
+ {
+  "key": "c3",
+  "say": "Three.",
+  "pause": 0.2
+ },
+ {
+  "key": "c2",
+  "say": "Two.",
+  "pause": 0.2
+ },
+ {
+  "key": "c1",
+  "say": "One.",
+  "pause": 0.2
+ },
+ {
+  "key": "zero",
+  "say": "Happy New Year!",
+  "pause": 0.5
+ },
+ {
+  "key": "ask",
+  "say": "Which one blew your mind? And look: the next sixty seconds already started.",
+  "pause": 0.2
+ }
+]

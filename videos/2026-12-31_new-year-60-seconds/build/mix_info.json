@@ -1,0 +1,12 @@
+{
+ "duration": 68.4,
+ "impact_at": 62.4,
+ "sound_effects": [
+  "one low impact at zero"
+ ],
+ "whoosh_or_transition_effects": 0,
+ "voice": "Kokoro am_puck",
+ "integrated_lufs": -16.01,
+ "peak": 0.87,
+ "bed_under_voice_db": -21.5
+}

@@ -1,0 +1,959 @@
+{
+ "total": 68.4,
+ "nframes": 2052,
+ "fps": 30,
+ "T0": 2.4,
+ "lines": [
+  {
+   "key": "hook",
+   "say": "The New Year's ball takes sixty seconds to drop. Watch what the universe does before it lands.",
+   "file": "aud_0.wav",
+   "t0": 0.03,
+   "start": 0.09,
+   "end": 5.2125,
+   "dur": 5.3625,
+   "words": [
+    [
+     "The",
+     0.03
+    ],
+    [
+     "New",
+     0.19
+    ],
+    [
+     "Year's",
+     0.43
+    ],
+    [
+     "ball",
+     0.67
+    ],
+    [
+     "takes",
+     1.07
+    ],
+    [
+     "sixty",
+     1.31
+    ],
+    [
+     "seconds",
+     1.71
+    ],
+    [
+     "to",
+     2.03
+    ],
+    [
+     "drop.",
+     2.19
+    ],
+    [
+     "Watch",
+     2.83
+    ],
+    [
+     "what",
+     3.15
+    ],
+    [
+     "the",
+     3.39
+    ],
+    [
+     "universe",
+     3.55
+    ],
+    [
+     "does",
+     4.11
+    ],
+    [
+     "before",
+     4.35
+    ],
+    [
+     "it",
+     4.59
+    ],
+    [
+     "lands.",
+     4.75
+    ]
+   ]
+  },
+  {
+   "key": "light",
+   "say": "In just over one second, its light could already be at the Moon.",
+   "file": "aud_1.wav",
+   "t0": 5.5025,
+   "start": 5.5625,
+   "end": 8.6052,
+   "dur": 3.2826666666666666,
+   "words": [
+    [
+     "In",
+     5.503
+    ],
+    [
+     "just",
+     5.743
+    ],
+    [
+     "over",
+     5.903
+    ],
+    [
+     "one",
+     6.143
+    ],
+    [
+     "second,",
+     6.383
+    ],
+    [
+     "its",
+     6.863
+    ],
+    [
+     "light",
+     7.103
+    ],
+    [
+     "could",
+     7.423
+    ],
+    [
+     "already",
+     7.583
+    ],
+    [
+     "be",
+     7.903
+    ],
+    [
+     "at",
+     8.063
+    ],
+    [
+     "the",
+     8.223
+    ],
+    [
+     "Moon.",
+     8.383
+    ]
+   ]
+  },
+  {
+   "key": "light2",
+   "say": "And by zero? Forty-seven times farther.",
+   "file": "aud_2.wav",
+   "t0": 9.0167,
+   "start": 9.0767,
+   "end": 11.1723,
+   "dur": 2.335625,
+   "words": [
+    [
+     "And",
+     9.017
+    ],
+    [
+     "by",
+     9.257
+    ],
+    [
+     "zero?",
+     9.417
+    ],
+    [
+     "Forty",
+     9.897
+    ],
+    [
+     "seven",
+     9.897
+    ],
+    [
+     "times",
+     10.457
+    ],
+    [
+     "farther.",
+     10.777
+    ]
+   ]
+  },
+  {
+   "key": "blood",
+   "say": "Meanwhile, your body builds about a hundred and twenty million new red blood cells.",
+   "file": "aud_3.wav",
+   "t0": 11.6337,
+   "start": 11.6938,
+   "end": 15.9799,
+   "dur": 4.526125,
+   "words": [
+    [
+     "Meanwhile,",
+     11.634
+    ],
+    [
+     "your",
+     12.274
+    ],
+    [
+     "body",
+     12.434
+    ],
+    [
+     "builds",
+     12.754
+    ],
+    [
+     "about",
+     13.074
+    ],
+    [
+     "a",
+     13.314
+    ],
+    [
+     "hundred",
+     13.314
+    ],
+    [
+     "and",
+     13.314
+    ],
+    [
+     "twenty",
+     13.314
+    ],
+    [
+     "million",
+     14.354
+    ],
+    [
+     "new",
+     14.674
+    ],
+    [
+     "red",
+     14.914
+    ],
+    [
+     "blood",
+     15.234
+    ],
+    [
+     "cells.",
+     15.634
+    ]
+   ]
+  },
+  {
+   "key": "ghost",
+   "say": "And thousands of trillions of ghost particles, called neutrinos, fly straight through you. You feel nothing.",
+   "file": "aud_4.wav",
+   "t0": 16.4413,
+   "start": 16.5013,
+   "end": 21.9134,
+   "dur": 5.652166666666667,
+   "words": [
+    [
+     "And",
+     16.441
+    ],
+    [
+     "thousands",
+     16.761
+    ],
+    [
+     "of",
+     17.081
+    ],
+    [
+     "trillions",
+     17.241
+    ],
+    [
+     "of",
+     17.641
+    ],
+    [
+     "ghost",
+     17.801
+    ],
+    [
+     "particles,",
+     18.201
+    ],
+    [
+     "called",
+     18.841
+    ],
+    [
+     "neutrinos,",
+     19.001
+    ],
+    [
+     "fly",
+     19.801
+    ],
+    [
+     "straight",
+     20.121
+    ],
+    [
+     "through",
+     20.521
+    ],
+    [
+     "you.",
+     20.681
+    ],
+    [
+     "You",
+     21.161
+    ],
+    [
+     "feel",
+     21.321
+    ],
+    [
+     "nothing.",
+     21.561
+    ]
+   ]
+  },
+  {
+   "key": "baby",
+   "say": "Around the world, about two hundred and fifty babies are born.",
+   "file": "aud_5.wav",
+   "t0": 22.3748,
+   "start": 22.4348,
+   "end": 25.5712,
+   "dur": 3.376375,
+   "words": [
+    [
+     "Around",
+     22.375
+    ],
+    [
+     "the",
+     22.775
+    ],
+    [
+     "world,",
+     22.935
+    ],
+    [
+     "about",
+     23.255
+    ],
+    [
+     "two",
+     23.495
+    ],
+    [
+     "hundred",
+     23.495
+    ],
+    [
+     "and",
+     23.495
+    ],
+    [
+     "fifty",
+     23.495
+    ],
+    [
+     "babies",
+     24.615
+    ],
+    [
+     "are",
+     25.095
+    ],
+    [
+     "born.",
+     25.255
+    ]
+   ]
+  },
+  {
+   "key": "tease",
+   "say": "Keep watching that clock. The craziest number comes last.",
+   "file": "aud_6.wav",
+   "t0": 25.9824,
+   "start": 26.0426,
+   "end": 28.8948,
+   "dur": 3.1021666666666667,
+   "words": [
+    [
+     "Keep",
+     25.982
+    ],
+    [
+     "watching",
+     26.302
+    ],
+    [
+     "that",
+     26.702
+    ],
+    [
+     "clock.",
+     26.862
+    ],
+    [
+     "The",
+     27.342
+    ],
+    [
+     "craziest",
+     27.422
+    ],
+    [
+     "number",
+     27.982
+    ],
+    [
+     "comes",
+     28.222
+    ],
+    [
+     "last.",
+     28.702
+    ]
+   ]
+  },
+  {
+   "key": "spin",
+   "say": "A star no more than twenty miles wide spins almost forty-three thousand times.",
+   "file": "aud_7.wav",
+   "t0": 29.3537,
+   "start": 29.4162,
+   "end": 33.9359,
+   "dur": 4.763375,
+   "words": [
+    [
+     "A",
+     29.354
+    ],
+    [
+     "star",
+     29.594
+    ],
+    [
+     "no",
+     29.914
+    ],
+    [
+     "more",
+     30.074
+    ],
+    [
+     "than",
+     30.314
+    ],
+    [
+     "twenty",
+     30.474
+    ],
+    [
+     "miles",
+     30.794
+    ],
+    [
+     "wide",
+     31.194
+    ],
+    [
+     "spins",
+     31.514
+    ],
+    [
+     "almost",
+     31.994
+    ],
+    [
+     "forty",
+     32.394
+    ],
+    [
+     "three",
+     32.394
+    ],
+    [
+     "thousand",
+     32.394
+    ],
+    [
+     "times.",
+     33.674
+    ]
+   ]
+  },
+  {
+   "key": "hole",
+   "say": "One monster black hole swallows about two hundred Earths' worth of gas. And we're seeing it as it was twelve billion years ago.",
+   "file": "aud_8.wav",
+   "t0": 34.3973,
+   "start": 34.4573,
+   "end": 41.5203,
+   "dur": 7.302958333333334,
+   "words": [
+    [
+     "One",
+     34.397
+    ],
+    [
+     "monster",
+     34.717
+    ],
+    [
+     "black",
+     35.117
+    ],
+    [
+     "hole",
+     35.437
+    ],
+    [
+     "swallows",
+     35.837
+    ],
+    [
+     "about",
+     36.477
+    ],
+    [
+     "two",
+     36.717
+    ],
+    [
+     "hundred",
+     36.717
+    ],
+    [
+     "Earths'",
+     37.357
+    ],
+    [
+     "worth",
+     37.837
+    ],
+    [
+     "of",
+     38.077
+    ],
+    [
+     "gas.",
+     38.237
+    ],
+    [
+     "And",
+     38.797
+    ],
+    [
+     "we're",
+     38.957
+    ],
+    [
+     "seeing",
+     39.197
+    ],
+    [
+     "it",
+     39.437
+    ],
+    [
+     "as",
+     39.597
+    ],
+    [
+     "it",
+     39.757
+    ],
+    [
+     "was",
+     39.917
+    ],
+    [
+     "twelve",
+     40.077
+    ],
+    [
+     "billion",
+     40.477
+    ],
+    [
+     "years",
+     40.957
+    ],
+    [
+     "ago.",
+     41.277
+    ]
+   ]
+  },
+  {
+   "key": "nova",
+   "say": "And by our best rough estimate, around two thousand stars explode. The universe has fireworks too.",
+   "file": "aud_9.wav",
+   "t0": 41.9817,
+   "start": 42.0417,
+   "end": 47.6639,
+   "dur": 5.862166666666667,
+   "words": [
+    [
+     "And",
+     41.982
+    ],
+    [
+     "by",
+     42.222
+    ],
+    [
+     "our",
+     42.382
+    ],
+    [
+     "best",
+     42.462
+    ],
+    [
+     "rough",
+     42.782
+    ],
+    [
+     "estimate,",
+     43.022
+    ],
+    [
+     "around",
+     43.662
+    ],
+    [
+     "two",
+     43.902
+    ],
+    [
+     "thousand",
+     43.902
+    ],
+    [
+     "stars",
+     44.622
+    ],
+    [
+     "explode.",
+     45.022
+    ],
+    [
+     "The",
+     45.822
+    ],
+    [
+     "universe",
+     45.982
+    ],
+    [
+     "has",
+     46.462
+    ],
+    [
+     "fireworks",
+     46.702
+    ],
+    [
+     "too.",
+     47.502
+    ]
+   ]
+  },
+  {
+   "key": "sun",
+   "say": "But the winner is the star you see every day. In these sixty seconds, our Sun gives off enough energy to power all of humanity...",
+   "file": "aud_10.wav",
+   "t0": 48.1754,
+   "start": 48.2354,
+   "end": 55.3945,
+   "dur": 7.3990833333333335,
+   "words": [
+    [
+     "But",
+     48.175
+    ],
+    [
+     "the",
+     48.335
+    ],
+    [
+     "winner",
+     48.415
+    ],
+    [
+     "is",
+     48.895
+    ],
+    [
+     "the",
+     49.055
+    ],
+    [
+     "star",
+     49.215
+    ],
+    [
+     "you",
+     49.615
+    ],
+    [
+     "see",
+     49.775
+    ],
+    [
+     "every",
+     50.015
+    ],
+    [
+     "day.",
+     50.255
+    ],
+    [
+     "In",
+     50.815
+    ],
+    [
+     "these",
+     50.975
+    ],
+    [
+     "sixty",
+     51.215
+    ],
+    [
+     "seconds,",
+     51.615
+    ],
+    [
+     "our",
+     52.175
+    ],
+    [
+     "Sun",
+     52.335
+    ],
+    [
+     "gives",
+     52.655
+    ],
+    [
+     "off",
+     52.895
+    ],
+    [
+     "enough",
+     53.055
+    ],
+    [
+     "energy",
+     53.375
+    ],
+    [
+     "to",
+     53.775
+    ],
+    [
+     "power",
+     54.015
+    ],
+    [
+     "all",
+     54.415
+    ],
+    [
+     "of",
+     54.655
+    ],
+    [
+     "humanity",
+     54.815
+    ]
+   ]
+  },
+  {
+   "key": "sun2",
+   "say": "for more than thirty-five million years.",
+   "file": "aud_11.wav",
+   "t0": 55.7559,
+   "start": 55.8159,
+   "end": 57.5,
+   "dur": 1.9240416666666667,
+   "words": [
+    [
+     "for",
+     55.836
+    ],
+    [
+     "more",
+     55.996
+    ],
+    [
+     "than",
+     56.076
+    ],
+    [
+     "thirty",
+     56.236
+    ],
+    [
+     "five",
+     56.236
+    ],
+    [
+     "million",
+     56.796
+    ],
+    [
+     "years.",
+     57.276
+    ]
+   ]
+  },
+  {
+   "key": "c3",
+   "say": "Three.",
+   "file": "aud_12.wav",
+   "t0": 59.34,
+   "start": 59.4,
+   "end": 59.8603,
+   "dur": 0.70025,
+   "words": [
+    [
+     "Three.",
+     59.58
+    ]
+   ]
+  },
+  {
+   "key": "c2",
+   "say": "Two.",
+   "file": "aud_13.wav",
+   "t0": 60.34,
+   "start": 60.4,
+   "end": 60.855,
+   "dur": 0.695,
+   "words": [
+    [
+     "Two.",
+     60.5
+    ]
+   ]
+  },
+  {
+   "key": "c1",
+   "say": "One.",
+   "file": "aud_14.wav",
+   "t0": 61.34,
+   "start": 61.4,
+   "end": 61.8116,
+   "dur": 0.6515833333333333,
+   "words": [
+    [
+     "One.",
+     61.5
+    ]
+   ]
+  },
+  {
+   "key": "zero",
+   "say": "Happy New Year!",
+   "file": "aud_15.wav",
+   "t0": 62.34,
+   "start": 62.4,
+   "end": 63.1249,
+   "dur": 0.964875,
+   "words": [
+    [
+     "Happy",
+     62.34
+    ],
+    [
+     "New",
+     62.74
+    ],
+    [
+     "Year!",
+     62.9
+    ]
+   ]
+  },
+  {
+   "key": "ask",
+   "say": "Which one blew your mind? And look: the next sixty seconds already started.",
+   "file": "aud_16.wav",
+   "t0": 63.6149,
+   "start": 63.6749,
+   "end": 67.4637,
+   "dur": 4.02875,
+   "words": [
+    [
+     "Which",
+     63.615
+    ],
+    [
+     "one",
+     63.855
+    ],
+    [
+     "blew",
+     64.095
+    ],
+    [
+     "your",
+     64.335
+    ],
+    [
+     "mind?",
+     64.495
+    ],
+    [
+     "And",
+     64.815
+    ],
+    [
+     "look:",
+     65.055
+    ],
+    [
+     "the",
+     65.375
+    ],
+    [
+     "next",
+     65.535
+    ],
+    [
+     "sixty",
+     65.775
+    ],
+    [
+     "seconds",
+     66.175
+    ],
+    [
+     "already",
+     66.655
+    ],
+    [
+     "started.",
+     67.135
+    ]
+   ]
+  }
+ ]
+}

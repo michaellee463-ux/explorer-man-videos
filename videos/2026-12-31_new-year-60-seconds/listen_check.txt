@@ -1,0 +1,20 @@
+hook     heard: The New Year's ball takes 60 seconds to drop. Watch what the universe does before it lands.
+light    heard: In just over one second, its light could already be at the moon.
+light2   heard: and by zero forty-seven times farther.
+blood    heard: Meanwhile, your body builds about 120 million new red blood cells.
+         differences (script | heard): "a" | "one"; "and" | ""
+ghost    heard: And thousands of trillions of ghost particles called neutrinos fly straight through you, you feel nothing.
+baby     heard: Around the world, about 250 babies are born.
+         differences (script | heard): "and" | ""
+tease    heard: Keep watching that clock, the craziest number comes last.
+spin     heard: A star no more than 20 miles wide spins almost 43,000 times.
+hole     heard: One monster black hole swallows about 200 Earths' worth of gas, and we're seeing it as it was 12 billion years ago.
+nova     heard: And by our best rough estimate, around 2,000 stars explode. The universe has fireworks too.
+sun      heard: But the winner is the star you see every day. In these 60 seconds, our sun gives off enough energy to power all of humanity.
+sun2     heard: for more than 35 million years.
+c3       heard: Three.
+c2       heard: Two
+c1       heard: One
+zero     heard: Happy New Year!
+ask      heard: Which one blew your mind and look, the next sixty seconds already started.
+lines with differences: 2 of 17

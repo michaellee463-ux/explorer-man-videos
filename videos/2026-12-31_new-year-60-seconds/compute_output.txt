@@ -1,0 +1,29 @@
+--- the ball
+139 ft in 60 s = 2.32 ft/s = 1.58 mph
+--- light
+Moon, average 384,400 km: 1.282 s (range 363,300-405,500 km: 1.21 - 1.35 s)
+in 60 s: 17.99 million km = 11.18 million miles = 46.8 Moon distances ( 44.4 to 49.5 )
+--- red blood cells
+2.0 million/s x 60 = 120.0 million; 2.4 million/s x 60 = 144.0 million
+--- neutrinos
+about 1e14/s x 60 = 6.0e+15 = 6,000 trillion; with 65e9 per cm2 per s x 6,000-8,000 cm2 = 3.9e+14 to 5.2e+14 per s -> 2.3e+16 to 3.1e+16 in 60 s
+low end: "tens of trillions" (DOE), 5e13 x 60 = 3.0e+15 = 3,000 trillion
+--- babies
+132 million a year -> 251.0 a minute
+132.5 million a year -> 251.9 a minute
+--- pulsar
+716.35 Hz x 60 = 42981 turns; radius < 16 km -> width < 32 km = 19.9 miles; drawn at 1 turn a second = 716 times slower
+--- black hole
+335 Suns a year (2026): 212 Earths a minute
+1 Sun a day (ESO 2024): 231 Earths a minute
+280 a year: 177 Earths a minute
+490 a year: 310 Earths a minute
+--- supernovae
+30/s -> 1800 ; 40/s -> 2400 ; the live counter uses 35/s -> 2100 ; extremes 1/s -> 60, 130/s -> 7800
+--- the Sun
+60 s x 3.828e26 W = 2.297e+28 J
+world energy 600 EJ a year -> 38.3 million years
+world energy 623 EJ a year -> 36.9 million years
+world energy 655 EJ a year -> 35.1 million years
+mass turned into light and heat: 0.256 x 10^12 kg = 256 million tonnes
+Sun / Earth width: 109.2
