@@ -1,0 +1,7 @@
+frames checked: 663; different texts: 188
+--- outside the safe frame
+--- overlapping texts
+--- texts of 4+ words shown for less than 3.0 s (longest stretch at 60 %+ opacity)
+  1.1 s  'MADE IN OUR SUN?'  at 41.2; 100% of its words are spoken then
+  2.0 s  'AT LEAST 3 EARTHS'  at 54.8; 50% of its words are spoken then
+problems: 1

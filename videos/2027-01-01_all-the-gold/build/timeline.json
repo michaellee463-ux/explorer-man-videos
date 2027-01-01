@@ -1,0 +1,974 @@
+{
+ "total": 66.23333333333333,
+ "nframes": 1987,
+ "fps": 30,
+ "lines": [
+  {
+   "key": "hook",
+   "say": "This is all the gold humans have ever mined. Every ring, every coin, every bar in every vault.",
+   "file": "aud_0.wav",
+   "t0": 0.04,
+   "start": 0.1,
+   "end": 5.6319,
+   "dur": 5.771833333333333,
+   "words": [
+    [
+     "This",
+     0.04
+    ],
+    [
+     "is",
+     0.28
+    ],
+    [
+     "all",
+     0.44
+    ],
+    [
+     "the",
+     0.6
+    ],
+    [
+     "gold",
+     0.76
+    ],
+    [
+     "humans",
+     1.08
+    ],
+    [
+     "have",
+     1.48
+    ],
+    [
+     "ever",
+     1.64
+    ],
+    [
+     "mined.",
+     1.88
+    ],
+    [
+     "Every",
+     2.6
+    ],
+    [
+     "ring,",
+     2.84
+    ],
+    [
+     "every",
+     3.4
+    ],
+    [
+     "coin,",
+     3.64
+    ],
+    [
+     "every",
+     4.2
+    ],
+    [
+     "bar",
+     4.44
+    ],
+    [
+     "in",
+     4.76
+    ],
+    [
+     "every",
+     5.0
+    ],
+    [
+     "vault.",
+     5.24
+    ]
+   ]
+  },
+  {
+   "key": "yard",
+   "say": "On a football field, it would stop at about the twenty-five-yard line, and stand seven stories tall.",
+   "file": "aud_1.wav",
+   "t0": 6.0219,
+   "start": 6.0819,
+   "end": 11.422,
+   "dur": 5.5800833333333335,
+   "words": [
+    [
+     "On",
+     6.022
+    ],
+    [
+     "a",
+     6.262
+    ],
+    [
+     "football",
+     6.342
+    ],
+    [
+     "field,",
+     6.742
+    ],
+    [
+     "it",
+     7.142
+    ],
+    [
+     "would",
+     7.302
+    ],
+    [
+     "stop",
+     7.462
+    ],
+    [
+     "at",
+     7.782
+    ],
+    [
+     "about",
+     8.022
+    ],
+    [
+     "the",
+     8.182
+    ],
+    [
+     "twenty",
+     8.342
+    ],
+    [
+     "five",
+     8.342
+    ],
+    [
+     "yard",
+     8.342
+    ],
+    [
+     "line,",
+     9.302
+    ],
+    [
+     "and",
+     9.622
+    ],
+    [
+     "stand",
+     9.862
+    ],
+    [
+     "seven",
+     10.182
+    ],
+    [
+     "stories",
+     10.582
+    ],
+    [
+     "tall.",
+     11.142
+    ]
+   ]
+  },
+  {
+   "key": "share",
+   "say": "Split it evenly, and your share is this: a cube smaller than a board game die, worth about three thousand dollars.",
+   "file": "aud_2.wav",
+   "t0": 11.812,
+   "start": 11.872,
+   "end": 18.0766,
+   "dur": 6.444583333333333,
+   "words": [
+    [
+     "Split",
+     11.812
+    ],
+    [
+     "it",
+     12.212
+    ],
+    [
+     "evenly,",
+     12.372
+    ],
+    [
+     "and",
+     12.852
+    ],
+    [
+     "your",
+     13.012
+    ],
+    [
+     "share",
+     13.172
+    ],
+    [
+     "is",
+     13.492
+    ],
+    [
+     "this:",
+     13.652
+    ],
+    [
+     "a",
+     14.052
+    ],
+    [
+     "cube",
+     14.212
+    ],
+    [
+     "smaller",
+     14.612
+    ],
+    [
+     "than",
+     14.932
+    ],
+    [
+     "a",
+     15.092
+    ],
+    [
+     "board",
+     15.172
+    ],
+    [
+     "game",
+     15.492
+    ],
+    [
+     "die,",
+     15.812
+    ],
+    [
+     "worth",
+     16.292
+    ],
+    [
+     "about",
+     16.532
+    ],
+    [
+     "three",
+     16.852
+    ],
+    [
+     "thousand",
+     16.852
+    ],
+    [
+     "dollars.",
+     16.852
+    ]
+   ]
+  },
+  {
+   "key": "keep",
+   "say": "Keep it, or sell it?",
+   "file": "aud_3.wav",
+   "t0": 18.3166,
+   "start": 18.3766,
+   "end": 19.3098,
+   "dur": 1.1772083333333334,
+   "words": [
+    [
+     "Keep",
+     18.317
+    ],
+    [
+     "it,",
+     18.637
+    ],
+    [
+     "or",
+     18.797
+    ],
+    [
+     "sell",
+     18.957
+    ],
+    [
+     "it?",
+     19.197
+    ]
+   ]
+  },
+  {
+   "key": "tease",
+   "say": "But we've barely scratched the surface. Literally.",
+   "file": "aud_4.wav",
+   "t0": 19.6998,
+   "start": 19.7598,
+   "end": 22.1351,
+   "dur": 2.615291666666667,
+   "words": [
+    [
+     "But",
+     19.7
+    ],
+    [
+     "we've",
+     19.86
+    ],
+    [
+     "barely",
+     20.1
+    ],
+    [
+     "scratched",
+     20.34
+    ],
+    [
+     "the",
+     20.74
+    ],
+    [
+     "surface.",
+     20.9
+    ],
+    [
+     "Literally.",
+     21.62
+    ]
+   ]
+  },
+  {
+   "key": "core",
+   "say": "When Earth was young and molten, more than ninety-nine percent of its gold sank into the core, eighteen hundred miles under your feet.",
+   "file": "aud_5.wav",
+   "t0": 22.5251,
+   "start": 22.5851,
+   "end": 29.6963,
+   "dur": 7.351166666666667,
+   "words": [
+    [
+     "When",
+     22.525
+    ],
+    [
+     "Earth",
+     22.765
+    ],
+    [
+     "was",
+     23.085
+    ],
+    [
+     "young",
+     23.245
+    ],
+    [
+     "and",
+     23.565
+    ],
+    [
+     "molten,",
+     23.725
+    ],
+    [
+     "more",
+     24.365
+    ],
+    [
+     "than",
+     24.525
+    ],
+    [
+     "ninety",
+     24.765
+    ],
+    [
+     "nine",
+     24.765
+    ],
+    [
+     "percent",
+     24.765
+    ],
+    [
+     "of",
+     25.805
+    ],
+    [
+     "its",
+     25.965
+    ],
+    [
+     "gold",
+     26.125
+    ],
+    [
+     "sank",
+     26.445
+    ],
+    [
+     "into",
+     26.765
+    ],
+    [
+     "the",
+     27.005
+    ],
+    [
+     "core,",
+     27.085
+    ],
+    [
+     "eighteen",
+     27.645
+    ],
+    [
+     "hundred",
+     27.645
+    ],
+    [
+     "miles",
+     28.365
+    ],
+    [
+     "under",
+     28.925
+    ],
+    [
+     "your",
+     29.165
+    ],
+    [
+     "feet.",
+     29.405
+    ]
+   ]
+  },
+  {
+   "key": "cube",
+   "say": "Pull it all out, and the cube would be almost twenty-three miles wide, and four times taller than Mount Everest.",
+   "file": "aud_6.wav",
+   "t0": 30.0363,
+   "start": 30.0963,
+   "end": 35.8937,
+   "dur": 6.037375,
+   "words": [
+    [
+     "Pull",
+     30.036
+    ],
+    [
+     "it",
+     30.356
+    ],
+    [
+     "all",
+     30.516
+    ],
+    [
+     "out,",
+     30.676
+    ],
+    [
+     "and",
+     30.916
+    ],
+    [
+     "the",
+     31.076
+    ],
+    [
+     "cube",
+     31.156
+    ],
+    [
+     "would",
+     31.556
+    ],
+    [
+     "be",
+     31.716
+    ],
+    [
+     "almost",
+     31.796
+    ],
+    [
+     "twenty",
+     32.116
+    ],
+    [
+     "three",
+     32.116
+    ],
+    [
+     "miles",
+     32.676
+    ],
+    [
+     "wide,",
+     33.156
+    ],
+    [
+     "and",
+     33.556
+    ],
+    [
+     "four",
+     33.796
+    ],
+    [
+     "times",
+     34.116
+    ],
+    [
+     "taller",
+     34.436
+    ],
+    [
+     "than",
+     34.836
+    ],
+    [
+     "Mount",
+     34.996
+    ],
+    [
+     "Everest.",
+     35.316
+    ]
+   ]
+  },
+  {
+   "key": "times",
+   "say": "That's about four billion times more gold than we've ever mined.",
+   "file": "aud_7.wav",
+   "t0": 36.2837,
+   "start": 36.3437,
+   "end": 39.6082,
+   "dur": 3.516,
+   "words": [
+    [
+     "That's",
+     36.284
+    ],
+    [
+     "about",
+     36.604
+    ],
+    [
+     "four",
+     36.844
+    ],
+    [
+     "billion",
+     37.244
+    ],
+    [
+     "times",
+     37.644
+    ],
+    [
+     "more",
+     37.964
+    ],
+    [
+     "gold",
+     38.204
+    ],
+    [
+     "than",
+     38.604
+    ],
+    [
+     "we've",
+     38.764
+    ],
+    [
+     "ever",
+     38.924
+    ],
+    [
+     "mined.",
+     39.164
+    ]
+   ]
+  },
+  {
+   "key": "origin",
+   "say": "But Earth made none of it. Neither did our Sun.",
+   "file": "aud_8.wav",
+   "t0": 40.0482,
+   "start": 40.1082,
+   "end": 42.1014,
+   "dur": 2.2331666666666665,
+   "words": [
+    [
+     "But",
+     40.048
+    ],
+    [
+     "Earth",
+     40.288
+    ],
+    [
+     "made",
+     40.528
+    ],
+    [
+     "none",
+     40.688
+    ],
+    [
+     "of",
+     40.848
+    ],
+    [
+     "it.",
+     40.928
+    ],
+    [
+     "Neither",
+     41.168
+    ],
+    [
+     "did",
+     41.488
+    ],
+    [
+     "our",
+     41.648
+    ],
+    [
+     "Sun.",
+     41.888
+    ]
+   ]
+  },
+  {
+   "key": "crash",
+   "say": "In twenty seventeen, we watched two dead stars crash into each other, a hundred and thirty million light-years away.",
+   "file": "aud_9.wav",
+   "t0": 42.4152,
+   "start": 42.4752,
+   "end": 49.2113,
+   "dur": 6.976083333333333,
+   "words": [
+    [
+     "In",
+     42.415
+    ],
+    [
+     "twenty",
+     42.655
+    ],
+    [
+     "seventeen,",
+     42.655
+    ],
+    [
+     "we",
+     43.535
+    ],
+    [
+     "watched",
+     43.695
+    ],
+    [
+     "two",
+     44.015
+    ],
+    [
+     "dead",
+     44.255
+    ],
+    [
+     "stars",
+     44.575
+    ],
+    [
+     "crash",
+     45.055
+    ],
+    [
+     "into",
+     45.455
+    ],
+    [
+     "each",
+     45.615
+    ],
+    [
+     "other,",
+     45.935
+    ],
+    [
+     "a",
+     46.855
+    ],
+    [
+     "hundred",
+     46.855
+    ],
+    [
+     "and",
+     46.855
+    ],
+    [
+     "thirty",
+     46.855
+    ],
+    [
+     "million",
+     47.895
+    ],
+    [
+     "light",
+     48.215
+    ],
+    [
+     "years",
+     48.615
+    ],
+    [
+     "away.",
+     48.935
+    ]
+   ]
+  },
+  {
+   "key": "ball",
+   "say": "By one careful estimate, that crash forged enough gold to outweigh the whole Earth... at least three times over.",
+   "file": "aud_10.wav",
+   "t0": 49.6613,
+   "start": 49.7213,
+   "end": 55.9038,
+   "dur": 6.4225,
+   "words": [
+    [
+     "By",
+     49.661
+    ],
+    [
+     "one",
+     49.901
+    ],
+    [
+     "careful",
+     50.141
+    ],
+    [
+     "estimate,",
+     50.621
+    ],
+    [
+     "that",
+     51.181
+    ],
+    [
+     "crash",
+     51.421
+    ],
+    [
+     "forged",
+     51.901
+    ],
+    [
+     "enough",
+     52.301
+    ],
+    [
+     "gold",
+     52.541
+    ],
+    [
+     "to",
+     52.861
+    ],
+    [
+     "outweigh",
+     53.021
+    ],
+    [
+     "the",
+     53.501
+    ],
+    [
+     "whole",
+     53.661
+    ],
+    [
+     "Earth",
+     53.901
+    ],
+    [
+     "at",
+     54.541
+    ],
+    [
+     "least",
+     54.701
+    ],
+    [
+     "three",
+     54.941
+    ],
+    [
+     "times",
+     55.261
+    ],
+    [
+     "over.",
+     55.741
+    ]
+   ]
+  },
+  {
+   "key": "older",
+   "say": "And the gold on your finger is even older: older than the planet you're standing on.",
+   "file": "aud_11.wav",
+   "t0": 56.8938,
+   "start": 56.9538,
+   "end": 61.1212,
+   "dur": 4.407625,
+   "words": [
+    [
+     "And",
+     56.894
+    ],
+    [
+     "the",
+     57.054
+    ],
+    [
+     "gold",
+     57.214
+    ],
+    [
+     "on",
+     57.454
+    ],
+    [
+     "your",
+     57.614
+    ],
+    [
+     "finger",
+     57.774
+    ],
+    [
+     "is",
+     58.094
+    ],
+    [
+     "even",
+     58.334
+    ],
+    [
+     "older:",
+     58.574
+    ],
+    [
+     "older",
+     59.214
+    ],
+    [
+     "than",
+     59.614
+    ],
+    [
+     "the",
+     59.774
+    ],
+    [
+     "planet",
+     59.854
+    ],
+    [
+     "you're",
+     60.254
+    ],
+    [
+     "standing",
+     60.494
+    ],
+    [
+     "on.",
+     60.974
+    ]
+   ]
+  },
+  {
+   "key": "loop",
+   "say": "Forged in space, mostly lost to the core, and after thousands of years of digging...",
+   "file": "aud_12.wav",
+   "t0": 61.6782,
+   "start": 61.7382,
+   "end": 66.0015,
+   "dur": 4.503208333333333,
+   "words": [
+    [
+     "Forged",
+     61.758
+    ],
+    [
+     "in",
+     62.238
+    ],
+    [
+     "space,",
+     62.398
+    ],
+    [
+     "mostly",
+     62.798
+    ],
+    [
+     "lost",
+     63.198
+    ],
+    [
+     "to",
+     63.518
+    ],
+    [
+     "the",
+     63.678
+    ],
+    [
+     "core,",
+     63.758
+    ],
+    [
+     "and",
+     64.158
+    ],
+    [
+     "after",
+     64.398
+    ],
+    [
+     "thousands",
+     64.638
+    ],
+    [
+     "of",
+     65.118
+    ],
+    [
+     "years",
+     65.278
+    ],
+    [
+     "of",
+     65.438
+    ],
+    [
+     "digging",
+     65.598
+    ]
+   ]
+  }
+ ]
+}

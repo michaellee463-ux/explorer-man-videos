@@ -1,0 +1,4 @@
+1 Earth masses: normal density 8394 km = 0.66 Earth widths; squeezed by its own gravity 6648 km = 0.52 (3.4 TPa at the centre)
+3 Earth masses: normal density 12107 km = 0.95 Earth widths; squeezed by its own gravity 8568 km = 0.67 (12.4 TPa at the centre)
+10 Earth masses: normal density 18085 km = 1.42 Earth widths; squeezed by its own gravity 11184 km = 0.88 (43.7 TPa at the centre)
+13 Earth masses: normal density 19738 km = 1.55 Earth widths; squeezed by its own gravity 11976 km = 0.94 (53.1 TPa at the centre)

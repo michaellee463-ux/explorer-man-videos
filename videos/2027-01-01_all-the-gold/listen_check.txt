@@ -1,0 +1,26 @@
+hook     heard: This is all the gold humans have ever mined. Every ring, every coin, every bar in every vault.
+yard     heard: On a football field, it would stop at about the 25-yard line and stand seven stories tall.
+share    heard: Split it evenly and your share is this, a cube smaller than a board game die worth about$3,000.
+         differences (script | heard): "dollars." | ""
+keep     heard: Keep it or sell it.
+tease    heard: But we've barely scratched the surface, literally.
+core     heard: When earth was young and molten, more than 99% of its gold sank into the core, 1800 miles under your feet.
+         differences (script | heard): "eighteen" | "one thousand eight"
+cube     heard: Pull it all out and the cube would be almost 23 miles wide and 4 times taller than Mount Everest.
+times    heard: That's about four billion times more gold than we've ever mined.
+origin   heard: But Earth didn't make any of it. Our sun can't either.
+crash    heard: In 2017, we watched two dead stars crash into each other, 130 million light years away.
+         differences (script | heard): "a" | "one"; "and" | ""
+ball     heard: Even by a low estimate, that one crash forged enough gold to make a solid ball, nearly as wide as Earth.
+older    heard: So the gold on your finger is older than the planet you're standing on.
+loop     heard: forged in space buried in the core and after thousands of years of digging.
+lines with differences: 3 of 13
+origin   heard: But Earth didn't make any of it. Our Sun didn't either.
+lines with differences: 0 of 13
+ball     heard: Even by a low estimate, that one crash forged enough gold to outweigh the whole earth, three times over.
+lines with differences: 0 of 13
+origin   heard: But earth made none of it, neither did our sun.
+ball     heard: By one careful estimate that crash forged enough gold to outweigh the whole earth, at least three times over.
+older    heard: And the gold on your finger is even older, older than the planet you're standing on.
+loop     heard: Forged in space mostly lost to the core and after thousands of years of digging.
+lines with differences: 0 of 13

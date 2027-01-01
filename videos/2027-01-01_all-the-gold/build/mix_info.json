@@ -1,0 +1,21 @@
+{
+ "duration": 66.23333333333333,
+ "impact_at": 46.235,
+ "word_before": [
+  "other,",
+  45.935
+ ],
+ "word_after": [
+  "a",
+  46.855
+ ],
+ "voice_peak_from_60ms_before_impact_to_next_word": 0.0009,
+ "sound_effects": [
+  "one low impact when the stars meet"
+ ],
+ "whoosh_or_transition_effects": 0,
+ "voice": "Kokoro am_puck",
+ "integrated_lufs": -16.01,
+ "peak": 0.87,
+ "bed_under_voice_db": -21.5
+}
