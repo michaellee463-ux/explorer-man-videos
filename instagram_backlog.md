@@ -39,3 +39,5 @@ Source of truth is Metricool's post history (brand 7928588); this file is rebuil
 | 2026-12-30 | videos/2026-11-16_mars-jupiter-illusion | Mars and Jupiter Look Like They're Touching… They're 368 Million Miles Apart 🤯 (catch-up, 1:11, scheduled 11:00 ET; Metricool 493959977) |
 | 2026-12-31 | videos/2026-12-31_new-year-60-seconds | What the Universe Does in the 60-Second New Year's Eve Ball Drop 🎆🤯 (new video, 16:00 ET; Metricool 495818485) |
 | 2026-12-31 | videos/2026-11-16_earth-black-hole-marble | What If Earth Became a Black Hole? 🌍🕳️ (catch-up, 1:11, scheduled 11:00 ET) |
+| 2027-01-01 | videos/2027-01-01_all-the-gold | All the Gold EVER Mined Fits in This Cube 🤯 How Much Gold Is in the World? (new video, 16:00 ET; Metricool 497500272) |
+| 2027-01-01 | videos/2026-11-17_how-fast-are-you-moving | How Fast Are You Moving RIGHT NOW? (Sitting Perfectly Still) 🤯 (catch-up, 1:09, scheduled 11:00 ET) |
