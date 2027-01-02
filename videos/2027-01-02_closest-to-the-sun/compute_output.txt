@@ -1,0 +1,15 @@
+peri2027 UTC 2027-01-03T02:32:44.367Z | km 147104592 mi 91406555 | km/s 30.293 mph 67764
+aph2027 UTC 2027-07-05T05:05:48.976Z | km 152100480 mi 94510857 | km/s 29.304 mph 65551
+aph2026 UTC 2026-07-06T17:30:33.904Z | km 152087774 mi 94502961 | km/s 29.291 mph 65522
+astronomy-engine perihelion: 2027-01-03T02:07:42.684Z 91406349
+GAP 4995889 km 3104301 mi; Moon distances 13.0 ; Earth widths 392.1
+if July = 100 steps, January = 96.72 -> steps 3.28
+sunlight Jan vs Jul +% 6.91  Jul vs Jan -% 6.46 ; Sun looks wider by % 3.4
+speed difference mph 2212
+N winter 2026-12-21T20:50:22.187Z -> 2027-03-20T20:24:43.453Z 88.98
+spring 92.74 summer 93.66 autumn 89.86
+summer - winter days 4.68
+Jan 2 lat 40.7 decl -22.85 noon Sun height 26.4 deg; beam spread over x 2.25 ; daylight h (geometric) 9.17 ; daily-mean sunlight top of air W/m2 155.6
+Jul 5 lat 40.7 decl 22.8 noon Sun height 72.1 deg; beam spread over x 1.05 ; daylight h (geometric) 14.83 ; daily-mean sunlight top of air W/m2 478.6
+beam spread ratio Jan/Jul 2.14 ; sunlight per day, Jan as share of Jul 0.325 without distance effect 0.304
+drift: 1 day per 58 y -> half a year in 10592 y; climatic precession mean period ~21,700 y, half 10850.0

@@ -1,0 +1,14 @@
+hook     heard: On January 2nd, Earth is closer to the sun than it will be all year, so why are you freezing?
+         differences (script | heard): "second," | "two nd"
+gap      heard: We're 3 million miles closer than in July, you could fit 390 Earths in that gap.
+         differences (script | heard): "and" | ""
+steps    heard: But if July were 100 steps away, today is still 97, so the sunlight gets just 7% stronger.
+         differences (script | heard): "a" | "one"
+tilt     heard: Tilt beats that easily. In New York the low winter sun smears the same beam over twice as much ground and the day is over five hours shorter.
+twist    heard: Case closed, not quite, right now it's summer down south, yet average the whole planet and Earth is still about seven degrees colder in January than in July.
+land     heard: Why? In July the sun beats down on the half with most of the land and land heats up fast. In January, it's the ocean's turn and water warms slowly.
+speed    heard: One bonus, closer means faster so Earth races through northern winter and it's almost five days shorter than summer.
+drift    heard: But this date is slowly drifting. Ten thousand years ago earth came closest in summer. That stronger sun pulled rain deep into the Sahara and the desert turned green.
+lakes    heard: Lakes grass even hippos.
+loop     heard: In another ten thousand years summer gets its turn again, but for now.
+lines with differences: 3 of 10

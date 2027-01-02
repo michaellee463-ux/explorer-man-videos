@@ -1,0 +1,21 @@
+{
+ "duration": 69.36666666666666,
+ "impact_at": 61.874,
+ "word_before": [
+  "desert",
+  61.324
+ ],
+ "word_after": [
+  "turned",
+  62.314
+ ],
+ "voice_peak_from_60ms_before_impact_to_next_word": 0.0028,
+ "sound_effects": [
+  "one low impact before \"turned green\""
+ ],
+ "whoosh_or_transition_effects": 0,
+ "voice": "Kokoro am_puck",
+ "integrated_lufs": -16.01,
+ "peak": 0.87,
+ "bed_under_voice_db": -21.5
+}

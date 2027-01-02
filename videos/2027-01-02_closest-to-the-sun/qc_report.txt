@@ -1,0 +1,8 @@
+size 90.1 MB | h264 1080x1920 30/1 yuv420p bt709 | 2081 frames | video 69.37 s | audio aac 48000 Hz 2 ch 69.37 s | 10187 kbps
+last spoken word ends 69.13 s, audio ends 69.37 s -> 0.23 s of room
+level while the last word is spoken -18.2 dB, after it -41.1 dB (bed only): the last word has fully ended
+the last narration clip (with its 0.18 s quiet tail) ends at 69.31 s, inside the 69.37 s of sound: nothing is cut off
+black stretches: none
+frozen stretches: none
+silences over 1.2 s: none
+Summary: Integrated loudness: I: -16.0 LUFS Threshold: -26.3 LUFS Loudness range: LRA: 4.5 LU Threshold: -36.3 LUFS LRA low: -18.6 LUFS LRA high: -14.2 LUFS True peak: Peak: -1.1 dBFS

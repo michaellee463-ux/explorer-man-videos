@@ -1,0 +1,8 @@
+frames checked: 694; different texts: 262
+--- outside the safe frame
+--- overlapping texts
+--- texts of 4+ words shown for less than 3.0 s (longest stretch at 60 %+ opacity)
+  2.4 s  'closer than in July'  at 5.9; 100% of its words are spoken then
+  2.9 s  'THE SAHARA WAS GREEN'  at 62.4; 25% of its words are spoken then
+  1.5 s  'LAKES · GRASS · HIPPOS'  at 63.8; 100% of its words are spoken then
+problems: 1
